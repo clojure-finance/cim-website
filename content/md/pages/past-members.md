@@ -215,7 +215,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Justin-Huang.jpg"/>
         <h3 class="team-member-name">Justin HUANG Yiyang</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <p class="team-member-description">Justin H. is an undergraduate in Quantitative Finance. He is passionate about closely following market trends, participating in different projects, and gaining exposure to various asset classes and finance practitioners. He has shouldered different responsibilities across front desks and middle offices at well-known Chinese investment banks. Being detail-oriented, flexible, and open, Justin wishes to be an active part of the Centre for Investment Management, where he hopes to accumulate a well-rounded set of technical skills, market sense, and experience in all kinds of industry practices.</p>
         <div class="team-member-pad"></div>
@@ -223,7 +223,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Kayla-Tarliman.jpg"/>
         <h3 class="team-member-name">Kayla TARLIMAN</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Publicity Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
         <p class="team-member-description">Kayla Tarliman is a driven business student with a keen interest in investing. She worked under the publicity team as a Junior Portfolio Manager at CIM. Apart from that, she has experience in analyzing multiple investments as well as managing her own portfolio.</p>
         <div class="team-member-pad"></div>
@@ -231,7 +231,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Lin-Ronghan.jpg"/>
         <h3 class="team-member-name">Kevin LIN Ronghan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team deputy-head</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>  
         <p class="team-member-description">Kevin Lin is the deputy leader in the Data Analysis Division of the CIM. He is a quantitative finance student with a double major in mathematics and a minor in computer science. His research ambitions are focused on advancing risk management strategies and developing innovative quantitative investment techniques.</p>
         <div class="team-member-pad"></div>
@@ -263,7 +263,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Xu-Mingyuan.JPG"/>
         <h3 class="team-member-name">Leo XU Mingyuan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Publicity Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <p class="team-member-description">Leo Xu joined the CIM in December 2023 as a junior portfolio manager. He is an undergraduate student at the University of Hong Kong Business School, majoring in Business Analytics and Asset Management. As the team head of the Industrials division, he works with his team to cover industrial equities in China and globally, focusing on corporate fundamentals and macro analysis are essential in formulating trading strategies. Leo aims to enter the primary market upon graduation.</p>
         <div class="team-member-pad"></div>
