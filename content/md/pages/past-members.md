@@ -191,7 +191,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Issam_Wang.jpeg"/>
         <h3 class="team-member-name">Sam WANG Issam</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
         <p class="team-member-description">A junior portfolio manager at CIM, Sam is a Quantitative Finance student with an intended second major in Mathematics. He is a passionate math enthusiast, constantly fascinated by the logic behind financial markets. His interest lies in the application of mathematics and statistics in quantitative research of financial firms. Although still relatively new to quantitative, macro, and fundamental analysis, he looks forward to engaging with others and expanding his knowledge in the field.</p>
         <div class="team-member-pad"></div>
@@ -239,7 +239,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Peter-Liu.jpg"/>
         <h3 class="team-member-name">Peter LIU Hong Zhi</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <p class="team-member-description">Liu Peter Hong Zhi is a BEng(DS&E) student who currently works as a junior portfolio manager at CIM. He is a member of the web development team and enjoys coding, particularly in the areas of data analysis, web development, and machine learning. Despite having limited experience, Liu Peter Hong Zhi is intrigued by the financial market and is eager to expand his knowledge and learn more about the finance industry. He is excited about the opportunity to gain experience in investment through CIM.</p>
         <div class="team-member-pad"></div>
@@ -247,7 +247,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Prityush-Jhaveri.jpg"/>
         <h3 class="team-member-name">Prityush JHAVERI</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Head of Data Analysis 2023-24</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
         <p class="team-member-description">Prityush leads the Data Analysis Team at CIM and is currently enrolled in the Global Engineering and Business Program at HKU, working towards a Dual Degree in Finance and Industrial Engineering. His curiosity and passion for knowledge span a diverse array of subjects; he delves into the effects of macroeconomic trends on global financial markets and explores the rich tapestry of eastern philosophy and its historical roots. With a keen interest in how theoretical concepts apply to real-world scenarios, Prityush is always on the lookout for opportunities to apply his learning in practical settings, particularly in areas that bridge the gap between engineering innovations and business strategy.</p>
         <div class="team-member-pad"></div>
@@ -255,7 +255,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Simon-Zhou.JPG"/>
         <h3 class="team-member-name">Simon ZHOU Xuyang</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Deputy Head of Web Development 2023-24</h2>
      <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Simon Zhou is the deputy leader of the web development team. He is a freshman majoring in accounting data analytics, possessing a strong passion for the banking sector. In the CIM program, he focuses on researching the equities from the US TMT industry, and his strong analytic skills have made him well prepared to step into the world of finance.</p>
         <div class="team-member-pad"></div>
