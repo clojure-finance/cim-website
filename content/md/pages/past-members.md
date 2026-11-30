@@ -300,7 +300,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Phillip-Ting.jpg"/>
         <h3 class="team-member-name">Philip TING Tak Lung</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Publicity Team Member</h2>
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <p class="team-member-description">Philip is an Accounting and Finance student and a student ambassador at HKU Business School. Apart from his role as a senior portfolio manager at the CIM program, he is also part of the publicity team. He has years of investment experience and is interested in macro investing, portfolio management, and multi-asset allocation.</p>
         <div class="team-member-pad"></div>
@@ -308,7 +308,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Li-Chengpu.jpg"/>
         <h3 class="team-member-name">Leo LI Chengpu</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <p class="team-member-description">Li Chengpu is a student from BSc(QFin), also with a double major in Computer Science. Chengpu currently serves as a senior portfolio manager at CIM and is also a part of the Data Analysis Team. Chengpu focuses on equity research and investment in the US and China Telecommunication Industry. Joining in CIM, he hopes to learn how to design better investment strategies based on big data analysis through programming. Chengpu regards CIM as a valuable place for him to improve his investment skills and market sense.</p>
         <div class="team-member-pad"></div>
@@ -316,7 +316,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Yang-Runqi.jpeg"/>
         <h3 class="team-member-name">Jason YANG Runqi</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <p class="team-member-description">Yang Runqi, a student in the BEng + BBA double degree program, majors in Computer Science and Finance, with a minor in Computational Mathematics. As a Senior Portfolio Manager at CIM, Yang Runqi demonstrates a strong interest in the intersection of computer science and finance. The opportunity to utilize Clojure for financial market analysis is an exciting endeavor. Yang Runqi eagerly anticipates engaging in discussions with like-minded individuals to exchange knowledge in the related field.</p>
         <div class="team-member-pad"></div>
