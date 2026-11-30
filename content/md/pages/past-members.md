@@ -8,7 +8,7 @@
 
 <div class="our-team">
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Larina-Qu.jpg"/>
+        <img class="team-member-pfp" src="../../img/past-members-pic/Larina-Qu.jpg"/>
         <h3 class="team-member-name">Larina QU Hongru</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Head of Data Analysis 2025-26</h2>
         <h4 class="team-member-group">Industry Group: Healthcare</h4>
@@ -16,7 +16,7 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Louise-Danielle.jpg"/>
+        <img class="team-member-pfp" src="../../img/past-members-pic/Louise-Danielle.jpg"/>
         <h3 class="team-member-name">Louise Danielle SUGIARTO</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Web Development 2025-26</h2>
         <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
@@ -24,7 +24,7 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Kelvin-Yue.jpg"/>
+        <img class="team-member-pfp" src="../../img/past-members-pic/Kelvin-Yue.jpg"/>
         <h3 class="team-member-name">Kelvin YUE Hohin</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member 2025-26</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
@@ -96,7 +96,7 @@
          <div class="team-member-pad"></div>
      </div>
      <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Rachel-Hu.jpg"/>
+        <img class="team-member-pfp" src="../../img/past-members-pic/Rachel-Hu.jpg"/>
         <h3 class="team-member-name">Rachel HU Xinyue</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
