@@ -59,24 +59,6 @@
         <p class="team-member-description">Kelvin Yue is a student pursuing Economics & Finance at HKU. By joining CIM, he aims to develop a comprehensive understanding of various industries and make well-informed investment decisions through collaboration. His investment approach is grounded in meticulous research, analyzing companies' operations, macro-environment, fundamentals, and technicals. Committed to continuous learning, Kelvin strives to stay ahead in the ever-evolving world of finance.</p>
         <div class="team-member-pad"></div>
     </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Sophia-Cheng.jpg"/>
-        <h3 class="team-member-name">Sophia CHENG Ka Ki</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Energy</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Sophia is a Data Science student pursuing a second major in Finance. She is committed to exploring financial markets and investment management through a data-driven and analytical approach. Her interests lie in developing quantitative research skills and utilizing machine learning techniques to generate investment insights and optimize portfolio performance.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Selina-Deng.jpg"/>
-        <h3 class="team-member-name">Selina DENG Jiahui</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Deng Jiahui is an economics and finance student with a strong interest in macro investing, portfolio management, and multi-asset allocation. She gains practical experience as a senior portfolio manager at CIM and through her own A-share investments. Her goal is to continuously integrate academic learning with hands-on practice to enhance her analytical and investment capabilities.</p>
-        <div class="team-member-pad"></div>
-    </div>
      <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Aryan-Gupta-Manchanda.jpeg"/>
         <h3 class="team-member-name">Aryan GUPTA MANCHANDA</h3>

@@ -253,11 +253,29 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Selina-Deng.jpg"/>
+        <h3 class="team-member-name">Selina DENG Jiahui</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
+        <p class="team-member-description">Deng Jiahui is an economics and finance student with a strong interest in macro investing, portfolio management, and multi-asset allocation. She gains practical experience as a senior portfolio manager at CIM and through her own A-share investments. Her goal is to continuously integrate academic learning with hands-on practice to enhance her analytical and investment capabilities.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Simon-Zhou.JPG"/>
         <h3 class="team-member-name">Simon ZHOU Xuyang</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
      <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Simon Zhou is the deputy leader of the web development team. He is a freshman majoring in accounting data analytics, possessing a strong passion for the banking sector. In the CIM program, he focuses on researching the equities from the US TMT industry, and his strong analytic skills have made him well prepared to step into the world of finance.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Sophia-Cheng.jpg"/>
+        <h3 class="team-member-name">Sophia CHENG Ka Ki</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h4 class="team-member-group">Industry Group: Energy</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
+        <p class="team-member-description">Sophia is a Data Science student pursuing a second major in Finance. She is committed to exploring financial markets and investment management through a data-driven and analytical approach. Her interests lie in developing quantitative research skills and utilizing machine learning techniques to generate investment insights and optimize portfolio performance.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
