@@ -1,8 +1,8 @@
 {:title "Past Members"
- :layout :page
- :page-index 1
- :navbar? true
- :to-root "../.."}
+:layout :page
+:page-index 1
+:navbar? true
+:to-root "../.."}
 
 ## Joined Academic Year 2024-25
 
@@ -144,6 +144,30 @@
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
         <p class="team-member-description">David Lu Zhiyuan is a Computer Engineering student with a minor in Finance. Zhiyuan currently serves as a junior portfolio manager at CIM and is also a part of the research group. With strong analytical and problem-solving skills from his engineering background, he is eager to apply quantitative approaches to investment research and financial modelling. Through CIM, he hopes to refine his market analysis skills, gain exposure to different asset classes, and build a solid foundation for a future career in finance.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Joey-Lai.jpg"/>
+        <h3 class="team-member-name">Joey LAI In I</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Web Development Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <p class="team-member-description">Joey Lai In I is a student pursuing a Bachelor of Engineering in Computer Science. She has a strong passion for problem-solving, especially in artificial intelligence and robotics. Additionally, Joey is intrigued by the stock and finance markets and is eager to delve into these areas through data analysis. At present, she is part of the web development team at CIM, where she enjoys coding and collaborating with her peers. Joey is enthusiastic about broadening her understanding of the finance industry and gaining hands-on experience in investment.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Jonward-Xu.jpeg"/>
+        <h3 class="team-member-name">Jonward XU Wenxuan</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Energy</h4>
+        <p class="team-member-description">Jonward XU Wenxuan is a student taking the double degree programme in Business Administration and Law. Jonward is now a senior portfolio manager in CIM. Jonward joined CIM because of his interest in investment and asset management, and is now responsible for managing portfolios (mostly of the energy industry), designing macro investment strategies and using programming to predict the stock price.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Justin-Chung.jpg"/>
+        <h3 class="team-member-name">Justin CHUNG Lok Yin</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Utilities</h4>
+        <p class="team-member-description">Justin CHUNG Lok Yin, BFin (AMPB), specializes in the Utilities sector and Indian market research for CIM. With internships in Raffles Family Office, Safari Asia Asset Management and Teneo Financial Advisory, Justin has honed his analytical mindset and investment expertise. A proponent of value investing, fundamental analysis and long-termism, Justin welcomes opportunities to exchange experiences with new connections in the financial industry.</p>
         <div class="team-member-pad"></div>
     </div>
 </div>
