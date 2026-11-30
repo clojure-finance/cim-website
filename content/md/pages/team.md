@@ -78,15 +78,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/YIYANG-LU.jpg"/>
-        <h3 class="team-member-name">Louis LU Yiyang</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Financials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Louis LU Yiyang is a BEcon&Fin student with a double major in computer science. He is a part of CIM data analysis team. As a junior portfolio manager, he is mainly reponsible for investment of financials industry. Passionate about portfolio management and technology‑driven investing, he hopes to apply his analytical abilitie to real-world investment,   contributing to the CIM group's performances.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Aryan-Arora.png"/>
         <h3 class="team-member-name">Aryan ARORA</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -493,15 +484,6 @@
         <p class="team-member-description">Tiffany Zhang, a FinTech student at the University of Hong Kong and a Junior Portfolio Manager at CIM, is dedicated to the industrials industry. Functionally focused on research, she thrives on deep analytical tasks to uncover investment opportunities and support portfolio strategy. She is driven by a profound curiosity and a desire to learn continuously, aiming to build a career in investment management grounded in rigorous, research-based analysis.</p>
         <div class="team-member-pad"></div>
      </div>
-     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Lucy-Zhou.jpeg"/>
-        <h3 class="team-member-name">Lucy ZHOU Zihan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Lucy Zhou is an Economics and Finance student at the University of Hong Kong. As a junior portfolio manager at CIM, she is eager to learn how to conduct in-depth analysis of the stock market and enhance her investment management skills. Lucy is now a part of the research team and is also responsible for tracking industrial stocks. She is willing to integrate her knowledge of economics and finance with real-world stock market movements to contribute to the team, sharing her insights into the stock market and learning from others’ unique and profound perspectives.</p>
-        <div class="team-member-pad"></div>
-      </div>
       <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/April-Wang.JPG"/>
         <h3 class="team-member-name">April WANG Chang</h3>
