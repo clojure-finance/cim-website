@@ -8,6 +8,316 @@ These reports are prepared by students for educational purposes only and do not 
 
 ## Headlines
 
+<x-accordion summary="Week of 13/11/2026">
+
+_Published by Nicholas FEDLIM_
+
+### United States
+
+_Written by Jared LIM Chun Wei_
+
+#### Weekly Key Data:
+1.	Dow Jones Industrial Average: 52,347.55 (+2.07%)
+2.	S&P 500: 7,561.67 (+2.51%)
+3.	Nasdaq Composite: 25,136.27 (+2.27%)
+4.	Consumer prices (October, released Nov 10): Headline CPI (MoM): +0.4%, Core CPI (MoM): +0.3%
+5.	Producer prices (October, released Nov 13): Headline PPI (MoM): +0.3%, Core PPI (MoM): +0.3%
+
+#### Sector News:
+The PHLX Semiconductor Index gained 8.05% for the week to 10,146.32 despite falling 3.43% on Friday. On November 10, Anthropic disclosed in an amended IPO filing that seven technology companies, including NVIDIA, AMD and Broadcom, agreed to buy $26 billion in shares through a private placement conditional on the IPO closing and other terms.
+
+Markets continued to assess the policy outlook for AI infrastructure and energy permitting following the outcome of the November 3 U.S. midterm elections. State-level election results also highlighted closer policy focus over new data center approvals, water resource management, and local electricity grid capacity. 
+
+The Energy Select Sector SPDR ETF (XLE) gained 5.42% for the week to $64.96, even after the U.S. Energy Information Administration reported that commercial crude inventories rose 4.7 million barrels to 414.4 million in the week ended November 6. According to Xinhua, energy stocks were supported by a November 12 rebound in oil prices, with Brent crude rising 3.3% to $95.82 per barrel, driven by renewed supply concerns.
+
+#### Single Stock News:
+
+1. **NVIDIA (NVDA)**: NVIDIA fell 12.75% for the week to $162.85. The board accepted co-founder Jensen Huang’s resignation as president, CEO and director on November 11, effective immediately, and announced it November 12. CFO Colette Kress became interim CEO while retaining her finance role, and Harvey C. Jones became board chair. Prior to the announcement, the board had initiated an independent investigation.
+
+#### Sources:
+- Anthropic, PBC. (2026, November 10). *Amendment No. 2 to Form S-1 registration statement* (Registration statement). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)
+- NVIDIA Corporation. (2026, November 12). *NVIDIA announces CEO transition* (Press release). NVIDIA Newsroom. [https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition)
+- U.S. Bureau of Labor Statistics. (2026a, November 10). *Consumer Price Index—October 2026* (News release). [https://www.bls.gov/news.release/archives/cpi_11102026.htm](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
+- U.S. Bureau of Labor Statistics. (2026b, November 13). *Producer Price Indexes—October 2026* (News release). [https://www.bls.gov/news.release/archives/ppi_11132026.htm](https://www.bls.gov/news.release/archives/ppi_11132026.htm)
+- U.S. Energy Information Administration. (2026, November 10). *Short-Term Energy Outlook* (November 2026). [https://www.eia.gov/outlooks/steo/archives/nov26.pdf](https://www.eia.gov/outlooks/steo/archives/nov26.pdf)
+- Xinhua. (2026, November 13). *Crude futures settle higher*. [https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html](https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html)
+
+### Hong Kong and Mainland China
+
+_Written by Norah YU Jin Nuo_
+
+#### Weekly Key Data:
+1.	Hang Seng Index: 23,637.60 (−3.45%)
+2.	Hang Seng Tech Index: 3,813.19 (−6.50%)
+3.	Hang Seng China Enterprises Index: 7,937.53 (−4.07%)
+4.	Shanghai Composite Index: 3,634.35 (−0.41%)
+5.	CSI 300 Index: 4,016.29 (−0.94%)
+6.	ChiNext Index: 2,426.08 (−1.59%) 
+7.	Hong Kong Real GDP Growth (Q3 2026): +5.2% YoY, up from +4.2% in Q2
+8.	Hong Kong 2026 Real GDP Growth Forecast: +4.8%, up from the previous range of +3.5% to +4.5%
+9.	Mainland China CPI (October): +0.7% YoY and unchanged MoM
+10.	Mainland China PPI (October): +5.7% YoY, up from +5.0% in September
+
+#### Sector News:
+
+Hong Kong and Mainland equities diverged from global peers over the week ended November 13, with the Hang Seng Index falling 3.45% to 23,637.60 and the Hang Seng China Enterprises Index declining 4.07% to 7,937.53 even as U.S., Japanese, and European benchmarks rebounded. Losses were concentrated in the second half of the week as the NVIDIA developments prompted broad selling across regional technology stocks, according to RTHK. Specifically, the developments weighed on Hong Kong and Mainland AI software and model developers amid concerns over tighter U.S. chip-access restrictions, while pressuring Mainland optical-module and data-center hardware suppliers closely tied to U.S. hyperscaler demand.
+
+On the Mainland, the Shanghai Composite fell 0.59% to 3,634, the Shenzhen Component dropped 2.05% to 10,968, and the tech-heavy ChiNext Index sank 3.32% to 2,426 on Friday. Market breadth remained narrow across A-shares: film and cinema stocks were a rare bright spot, among only six of the 90 Tonghuashun industry indices that closed higher on Friday.
+
+#### Single Stock News:
+1. **Alibaba Group (9988.HK)**: Alibaba’s Hong Kong-listed shares were down 6.76% on 12 November. On 10 November, Alibaba disclosed a proposal to spin off its chip business, T-Head, and list it separately on the Main Board of the Hong Kong Stock Exchange.
+   
+2. **Semiconductor Manufacturing International Corporation (0981.HK)**: SMIC rose 6.45% during the week to HK$48.52. On 12 November, SMIC reported unaudited third-quarter revenue of US$3.19 billion, up 33.9% year on year and 6.1% quarter on quarter. Gross margin reached 29.9%, compared with 25.3% in the previous quarter and 22.0% a year earlier. 
+
+#### Sources:
+- RTHK. (2026, November 13). *Tech fallout weighs on HK, mainland markets*. [https://news.rthk.hk/rthk/en/component/k2/1877702-20261113.htm](https://news.rthk.hk/rthk/en/component/k2/1877702-20261113.htm)
+- Semiconductor Manufacturing International Corporation. (2026, November 12). *SMIC reports unaudited results for the three months ended September 30, 2026* (Press release). HKEXnews. [https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf)
+- Xinhua. (2026, November 9). *China's CPI up 0.7 pct in October*. State Council of the People's Republic of China. [https://english.www.gov.cn/archive/statistics/202611/09/content_WS6af16863c6d00ca5f9a0e2f0.html](https://english.www.gov.cn/archive/statistics/202611/09/content_WS6af16863c6d00ca5f9a0e2f0.html)
+- Zhen, S. (2026, November 12). *Semiconductors lift China stocks; Hong Kong falls as Alibaba weighs*. Reuters. [https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46T0BA:0-semiconductors-lift-china-stocks-hong-kong-falls-as-alibaba-weighs/](https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46T0BA:0-semiconductors-lift-china-stocks-hong-kong-falls-as-alibaba-weighs/)
+
+### Europe
+
+_Written by Doris LI Jialin_
+
+#### Weekly Key Data:
+1. EURO STOXX 50 Index: 6,386.86 (+3.51%)
+2. DAX (Germany): 26,749.95 (+3.60%)
+3. CAC 40 (France): 8,368.91 (+2.82%)
+4. FTSE 100 (UK): 10,902.56 (+2.14%)
+5. STOXX Europe 600 Index: 664.14 (+2.44%)
+6. Euro Area GDP: +0.4% QoQ (Q3 2026; seasonally adjusted flash estimate released on 13 November)
+
+#### Sector News:
+
+European stocks recorded weekly gains, with the STOXX Europe 600 rising 2.44% to 664.14. The benchmark closed 0.02% higher on Friday, after reaching an intraday record of 666.58 on Thursday. The EURO STOXX Banks index gained 4.23% over the week, compared with the broader benchmark’s 2.44% increase.
+
+Technology shares declined on Friday. The STOXX Europe 600 Technology index fell 1.25% to 1,009.57, compared with a 0.02% increase in the broader STOXX Europe 600 during the same session. The sector’s Friday decline came during a week in which the EURO STOXX 50, DAX, CAC 40 and FTSE 100 all advanced.
+
+#### Single Stock News:
+
+1. **Siemens AG (SIE.DE)**: The German industrial technology group released its fiscal 2026 fourth-quarter results on 12 November, with share prices up 5.51% during the week. Orders increased 58% year on year to €34.8 billion, while revenue rose 11% to €23.7 billion. The company reported order growth across its industrial businesses, with particularly strong contributions from Mobility and Smart Infrastructure. Siemens also raised its mid-term comparable annual revenue growth target to 7–11%, from 6–9%. Fourth-quarter industrial profit increased 22% to €3.9 billion.
+
+2. **Burberry Group (BRBY.L)**: The British luxury company released interim results on 12 November, with share prices up 6.95% during the week. Fiscal 2027 second-quarter comparable retail sales increased 4%, while first-half adjusted operating profit reached £62 million. Quarterly comparable sales rose 11% in the Americas and 5% in Greater China. First-half wholesale revenue increased 17% at constant exchange rates. The company reported growth outside its EMEIA region, where quarterly comparable retail sales declined.
+
+#### Sources:
+- Burberry. (2026, November 12). *Interim results for 26 weeks ended 26 September 2026* (Press release). [https://www.burberryplc.com/news/financial/2026/interim-results-for-26-weeks-ended-27-september-2026](https://www.burberryplc.com/news/financial/2026/interim-results-for-26-weeks-ended-27-september-2026)
+- Eurostat. (2026, November 13). *GDP and employment flash estimates for the third quarter of 2026* (News release). [https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap](https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap)
+- Reuters. (2026a, November 12). *Burberry’s entry-level luxury lures new buyers*. [https://www.reuters.com/business/retail-consumer/burberry-reports-second-quarter-sales-above-market-estimates-2026-11-12/](https://www.reuters.com/business/retail-consumer/burberry-reports-second-quarter-sales-above-market-estimates-2026-11-12/)
+- Reuters. (2026b, November 12). *Siemens lifts mid-term outlook as AI-driven data centre demand boosts orders*. [https://www.reuters.com/business/siemens-posts-q4-profit-above-forecasts-raises-mid-term-guidance-2026-11-12/](https://www.reuters.com/business/siemens-posts-q4-profit-above-forecasts-raises-mid-term-guidance-2026-11-12/)
+- Reuters. (2026c, November 13). *European shares retreat from record highs as AI uncertainty weighs*. [https://www.reuters.com/markets/europe/european-shares-retreat-record-highs-ai-uncertainty-weighs-2026-11-13/](https://www.reuters.com/markets/europe/european-shares-retreat-record-highs-ai-uncertainty-weighs-2026-11-13/)
+- Siemens. (2026, November 12). *Earnings release and financial results Q4 FY 2026* (Press release). [https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026)
+
+### Japan
+
+_Written by Drian Dwiputra BAGASKARA_
+
+#### Weekly Key Data:
+1.	Nikkei 225 Index: 61,142.35 (+6.46%)
+2.	TOPIX Index: 3,941.57 (+6.29%)
+3.	JPX-Nikkei Index 400: 35,760.98 (+6.14%)
+4.	USD/JPY Exchange Rate: ¥159.74 / $ (+0.76%)
+
+#### Sector News:
+
+The Nikkei 225 rose 6.46% over the week, recovering sharply from the prior week's selloff, while the TOPIX gained 6.29% and the JPX-Nikkei 400 rose 6.14%. The primary catalyst was a reversal in AI-related sentiment: after the prior week's concerns following the U.S. midterm elections, investors returned to technology and semiconductor names beginning 9 November, as near-term policy uncertainty eased. The yen's continued weakness toward the ¥160 / $ threshold — prompting verbal warnings from Japan's Ministry of Finance — provided an additional tailwind for export-oriented equities, while higher-than-expected U.S. October CPI data mid-week briefly weighed on sentiment before being superseded by renewed AI spending optimism following strong results from U.S. cloud infrastructure firm CoreWeave.
+
+The Information Technology and semiconductor-related sector was the week's clear outperformer, with the segment leading Nikkei gains across multiple sessions. Chip equipment manufacturers Advantest and Tokyo Electron were among the most actively bought names on Monday as institutional investors resumed buying following the prior week's oversold conditions. 
+
+The Financials sector also contributed to the weekly advance, supported by Japan's three megabanks reporting strong H1 FY2026 earnings and raising full-year guidance on 13 November. The Bank of Japan's rate normalization cycle — with the policy rate at 1.25% following a September hike — continued to expand net interest margins across the sector, with analysts broadly expecting an additional rate increase in December 2026. Japan's 10-year JGB yield rose toward 2.87% by week-end, up from 2.64% the prior Friday, reflecting tightening expectations. 
+
+The Industrials and defense-related names were the week's laggard within the broader recovery. Mitsubishi Heavy Industries (7011.T) declined 7.43% on Friday, ranking among the largest single-day decliners among Nikkei constituents despite the broader market's upward trajectory. The automotive sector also underperformed: Nissan Motor (7201.T) fell 5.04% on Thursday following its disclosure of a ¥39.7B net loss attributable to owners for H1 FY2026, an improvement from a ¥221.9B loss in the prior year period. 
+
+#### Single Stock News:
+1. **SoftBank Corp. (9434.T)**: SoftBank Corp. rose 1.14% on Friday and posted a net weekly gain, supported by strong H1 FY2026 earnings disclosed on November 9. The company reported revenue of ¥3.799T (+11.7% YoY) and operating income of ¥642.1B (+2.1% YoY). In light of the strong H1 performance, management raised its full-year FY2026 forecast to revenue of ¥7.9T, operating income of ¥1.16T, and net income of ¥610B — representing double-digit growth across all metrics versus FY2025 actuals.
+
+2. **Terumo Corporation (4543.T)**: Terumo fell 6.18% on Friday, following a significant downward revision to full-year guidance disclosed on 12 November. For H1 FY2026, the company reported revenue of ¥624.5B (+16.7% YoY) but profit attributable to owners declined to ¥54.6B from ¥76.9B in the prior year, with EPS falling to ¥37.02 from ¥52.12. Operating profit for the period was ¥70.8B, down 30% YoY, primarily due to ¥76B+ in impairment losses and expenses associated with the termination of a supply agreement with CSL Plasma and a voluntary product recall across the Aortic (TA) business unit. 
+
+#### Sources:
+- CoreWeave, Inc. (2026, November 10). *CoreWeave reports strong third quarter 2026 results* (Press release). CoreWeave Investor Relations. [https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx)
+- Mitsubishi UFJ Financial Group. (2026, November 13). *MUFG revises earnings target and dividend forecast* (Press release). [https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261113-001_en.pdf](https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261113-001_en.pdf)
+- SoftBank Corp. (2026, November 9). *Consolidated financial report for the six months ended September 30, 2026*. [https://www.softbank.jp/en/corp/set/data/ir/documents/financial_reports/fy2026/pdf/sbkk_financial_report_20261109_en.pdf](https://www.softbank.jp/en/corp/set/data/ir/documents/financial_reports/fy2026/pdf/sbkk_financial_report_20261109_en.pdf)
+- Terumo Corporation. (2026, November 12). *Notice concerning revisions to full-year consolidated financial guidance for fiscal year ending March 31, 2027* (FY2026) (Press release). [https://www.terumo.com/system/files/document/2026-11/Press%20Release_20261112_E.pdf](https://www.terumo.com/system/files/document/2026-11/Press%20Release_20261112_E.pdf)
+
+### India
+
+_Written by Aagam CHHALANI_
+
+#### Weekly Key Data:
+1.	Nifty 50: 25,144.30 (+0.46%)
+2.	BSE Sensex 30: 81,592.45 (+0.70%)
+3.	Nifty Bank: 61,034.10 (+3.30%)
+4.	Nifty Midcap 100: 61,889.50 (+2.12%)
+5.	Nifty Smallcap 100: 19,656.45 (+3.59%)
+6.	India VIX: 15.50 (−11.28%)
+
+#### Sector News:
+Indian equities extended their gains for a third consecutive week, with the Nifty 50 rising 0.46% and the Sensex gaining 0.70%. Strong foreign institutional buying remained a major support for the market, while broader markets outperformed the main indices. Mid-cap and small-cap stocks gained 2.12% and 3.59%, respectively. Public sector banks led sectoral gains—with the Nifty PSU Bank index rising 7.50% alongside a 9.6% gain in Nifty Oil & Gas and a 3.3% rise in Nifty Bank—as foreign institutional investors invested a net ₹33,343 crore (≈US$3.8 billion) into Indian shares. State-owned lenders, including Punjab National Bank, Bank of Baroda, Canara Bank, and Union Bank of India, advanced on strong quarterly profit growth, healthy credit expansion, and improved asset quality.
+
+However, inflation became a major concern. India's October retail inflation increased to 6.09%, exceeding the RBI's upper tolerance limit of 6% for the first time in two years. Notably, this marked the first breach under India's revised Consumer Price Index (CPI) series (base 2024). The previous breach above 6% occurred in October 2024 under the former series. Rising food prices were the primary driver of the October reading, with food inflation climbing to 8.94% from 7.74% in the prior month. 
+
+Late-week oil price volatility and technology weakness also weighed on sentiment toward Friday's close. While Brent crude finished the week lower overall amid broader supply surplus expectations, it jumped 3.3% on Thursday to settle at US$95.82 per barrel. According to Xinhua, that sharp late-week rebound dampened investor sentiment given India's reliance on imported crude. Meanwhile, the Nifty IT index fell 3.2%, ending a six-week winning streak as investors rotated away from AI-related technology stocks.
+
+#### Single Stock News:
+1. **State Bank of India (SBIN.NS)**: State Bank of India gained 6% during the week. Strong quarterly results and continued strength across the banking sector supported the stock.
+
+2. **Paytm (PAYTM.NS)**: Paytm reached a record high, with share prices up 8.11% during the week, after receiving preliminary RBI approval for its payments business to issue prepaid products. The development strengthened investor sentiment toward the company's financial-services operations.
+
+#### Sources:
+- ETBFSI. (2026, November 14). *BFSI stocks in a week: Bank Nifty retreats; PNB, PB Fintech, Paytm among top weekly gainers*. The Economic Times. [https://bfsi.economictimes.indiatimes.com/articles/bfsi-stocks-in-a-week-bank-nifty-retreats-pnb-pb-fintech-paytm-among-top-weekly-gainers/135809681](https://bfsi.economictimes.indiatimes.com/articles/bfsi-stocks-in-a-week-bank-nifty-retreats-pnb-pb-fintech-paytm-among-top-weekly-gainers/135809681)
+- Press Information Bureau. (2026, November 12). *Press release of Consumer Price Index on base 2024=100 for October, 2026* (Press release). Government of India. [https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335416&reg=6&lang=1](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335416&reg=6&lang=1)
+- Xinhua. (2026, November 13). *Crude futures settle higher*. [https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html](https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html)
+
+</x-accordion>
+
+<x-accordion summary="Week of 02-06/11/2026">
+
+_Published by Nicholas FEDLIM_
+
+### United States
+
+_Written by Romy WU Zhengfeng_
+
+#### Weekly Key Data:
+1. S&P 500: 7,376.86 (−2.68% weekly)
+2. Nasdaq Composite: 24,579.43 (−3.37% weekly)
+3. Dow Jones Industrial Average: 51,285.73 (−0.94% weekly)
+4. US CPI MoM, September: +0.6% (August: +0.4%)
+5. US core CPI MoM, September: +0.3% (August: +0.3%)
+6. US GDP QoQ annualised, Q3 2026: +3.4% (Q2: +2.2%)
+7. US JOLTS job openings, September: 7.523 million (August: 7.190 million)
+
+#### Sector News:
+
+US stocks ended a volatile week lower. Following Tuesday’s US midterm elections, markets staged a broad relief rally on Wednesday, with the Dow up 3.0% and the S&P 500 gaining 1.6%. The reversal on Thursday saw the Nasdaq fall 5.5%, its worst single-day drop since April 2025, led by heavy selling in AI and semiconductor names as investors reassessed the outlook for AI infrastructure spending after the midterm elections, alongside a weak forecast from Qualcomm. Friday brought only partial stabilisation; the S&P 500 lost 2.7% over the week and the 10-year Treasury yield eased about 7 basis points to 4.86%.
+
+Technology was among the weakest-performing sectors, with XLK falling 8.2%; energy declined more sharply, with XLE losing 12.0%. Semiconductor shares sold off sharply on Thursday; AMD fell 17.3%, Nvidia 9.3% and Broadcom 10.4% on Thursday. Energy also fell as WTI crude declined about 13% over the week to approximately US$91 per barrel, weighing on ExxonMobil (−11.4%) and Chevron (−9.7%). Communication services gained 4.9% (XLC), consumer discretionary 1.9%, financials 1.2%, real estate 1.9% and consumer staples 0.7%; healthcare was nearly flat (−0.04%).
+
+#### Single Stock News:
+
+1. **Amazon (AMZN)**: Shares rose 7.9% over the week. Q3 2026 net sales reached US$201.9 billion (+12.1% YoY), operating income grew 61.1% to US$28.1 billion and net income was US$20.7 billion, with diluted EPS of US$1.89.
+
+#### Sources:
+- [https://www.investing.com/news/economy-news/oil-and-data-centre-stocks-sink-after-us-midterms-5002057](https://www.investing.com/news/economy-news/oil-and-data-centre-stocks-sink-after-us-midterms-5002057)
+- [https://www.fidelity.com/news/article/us-markets/202611051023RTRSNEWSCOMBINED_L6N46M12A_1](https://www.fidelity.com/news/article/us-markets/202611051023RTRSNEWSCOMBINED_L6N46M12A_1)
+
+### Europe
+
+_Written by Leo YANG Fengming_
+
+#### Weekly Key Data:
+1. Euro Stoxx 50: 6,170.49 (+0.64% weekly)
+2. DAX (Germany): 25,820.36 (+0.01% weekly)
+3. CAC 40 (France): 8,139.00 (+2.13% weekly)
+4. FTSE 100 (UK): 10,673.94 (−0.52% weekly)
+5. Euro-area inflation, October 2026 flash estimate: +4.0% YoY
+6. Bank of England Bank Rate: raised 25 basis points to 4.00% on 5 November 2026
+
+#### Sector News:
+
+European markets ended a volatile week mixed: the CAC 40 gained 2.13% and Euro Stoxx 50 advanced 0.64%, while the DAX was nearly flat and FTSE 100 declined 0.52%. Banking and renewable energy stocks rallied midweek following the outcome of the US midterm elections. The Euro STOXX Banks index rose 4.6% on Wednesday as investors rotated into lenders; clean-energy shares also strengthened amid a changing US policy outlook.
+
+Technology stocks faced pressure amid uncertainty over the US policy outlook for AI infrastructure, elevated valuations and doubts over returns from AI investment. ASML and Infineon were among semiconductor names under selling pressure.
+
+#### Single Stock News:
+
+1. **Novo Nordisk (NOVO-B.CO)**:
+Copenhagen-listed shares gained 5.6% on Wednesday after the company raised its full-year outlook. Third-quarter adjusted operating profit grew 27% at constant exchange rates, supported by GLP-1 treatments. However, reported operating profit fell 9% at constant exchange rates, reflecting non-cash impairment charges.
+
+#### Sources:
+- [https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-04112026-ap](https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-04112026-ap)
+- [https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026/](https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/november-2026/)
+- [https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=919765](https://www.novonordisk.com/content/nncorp/global/en/news-and-media/news-and-ir-materials/news-details.html?id=919765)
+
+### Hong Kong & Mainland China
+
+_Written by Rebant PATODI_
+
+#### Weekly Key Data:
+1. SSE Composite: 3,649.18 (+1.39% weekly)
+2. Shenzhen Component: 11,175.78 (+3.16% weekly)
+3. ChiNext: 2,465.23 (+2.14% weekly)
+4. CSI 300: 4,054.28 (+1.73% weekly)
+5. STAR 50: 1,253.20 (+7.96% weekly)
+6. Hang Seng Index: 24,481.86 (+5.10% weekly)
+7. Hang Seng TECH: 4,078.23 (approximately +8.6% weekly)
+8. Hang Seng China Enterprises Index: 8,274.10 (+5.24% weekly)
+9. China CPI, September 2026: +0.9% YoY; PPI: +5.0% YoY
+10. China Q3 2026 GDP: +4.5% YoY (Q2: +4.3%)
+11. China official manufacturing PMI, October: 49.3 (September: 50.1)
+12. Hong Kong retail sales, September: +6.4% YoY to HK$33.4 billion
+13. One-month HIBOR: 2.59% (−0.09 percentage points weekly)
+14. Hong Kong unemployment: 3.9% (July–September); CPI: +1.9% YoY (September)
+
+#### Sector News:
+
+Hong Kong and mainland markets rose over the week despite Friday’s technology-led pullback. The Hang Seng advanced 5.10% and the STAR 50 rose 7.96%. On 4 November the People’s Bank of China lowered the rate on its share-buyback and shareholding-increase relending facility by 25 basis points to 1%. A State Council report supported a stabilisation role for Central Huijin, and a State Council executive meeting called for improving capital-market stabilisation mechanisms.
+
+AI hardware led the midweek rebound: the Hang Seng TECH index rose 5.55% on Thursday, with NetEase, Xiaomi, Alibaba and Tencent (0700.HK) among the gainers. On Friday, Hang Seng TECH dropped 1.83%, ChiNext 3.96% and STAR 50 2.60%, following an overnight sell-off in US AI hardware stocks.
+
+#### Single Stock News:
+1. **Li Ning (2331.HK)**: Declared a special dividend of RMB2.32 (approximately HK$2.71) per share on 5 November, totalling about RMB6.0 billion. Shares rose more than 5% on Friday. The ex-dividend date is 18 November, record date 23 November and payment date 1 December.
+
+2. **Voyah (7489.HK)**: Reported 13,030 vehicle deliveries in October and 128,511 in January–October (+13% YoY). Shares gained 2.52% on Thursday.
+
+#### Sources:
+- [https://news.rthk.hk/rthk/en/component/k2/1876843-20261106.htm](https://news.rthk.hk/rthk/en/component/k2/1876843-20261106.htm)
+- [https://www.sse.com.cn/aboutus/mediacenter/conference/c/10837029/files/6173403a067e4165b85131e235667847.pdf](https://www.sse.com.cn/aboutus/mediacenter/conference/c/10837029/files/6173403a067e4165b85131e235667847.pdf)
+
+### Japan
+
+_Written by Prisha SINGLA_
+
+#### Weekly Key Data:
+1. Nikkei 225: 57,434.77 (−9.25% weekly)
+2. TOPIX: 3,707.99 (−6.48% weekly)
+3. Unemployment rate, September 2026: 2.4%
+4. CPI YoY, September 2026: +2.1%
+5. GDP QoQ annualised, Q2 2026: +1.4%
+6. Retail sales YoY, September 2026: +2.3%
+
+#### Sector News:
+
+Japanese equities suffered a sharp decline over the full week, with the Nikkei 225 down 9.25%—its worst weekly performance since March 2020—and TOPIX down 6.48%. The downturn followed a reassessment of the outlook for AI and data-centre investment after the US midterm elections, which added policy uncertainty for the sector, alongside weakness in US semiconductor shares. Friday intensified the weekly slide: the Nikkei lost 5.96% that day alone. Rohm fell 15%, Kioxia more than 8% and SoftBank Group 10% during Friday’s session.
+
+Major trading houses offered a counterpoint. Mitsubishi Corporation and Mitsui & Co. raised full-year net-profit forecasts by 9% and 14%, respectively, on 4 November; Mitsubishi also announced a share-buyback programme worth up to ¥1 trillion.
+
+#### Single Stock News:
+1. **Toyota Motor (7203.T)**: First-half net income grew 26.1% YoY, and Toyota increased its full-year net profit forecast to ¥3.57 trillion from ¥3.25 trillion despite reducing its revenue forecast.
+
+2. **Mitsubishi Heavy Industries (7011.T)**: First-half revenue increased ¥409.5 billion YoY to ¥2.52 trillion and business profit reached ¥249.3 billion. The full-year business-profit forecast increased 38.8% to ¥600 billion, and the revenue forecast rose to ¥6 trillion.\
+
+#### Sources:
+- [https://s.kabutan.jp/news/n202611061433/](https://s.kabutan.jp/news/n202611061433/)
+- [https://www.mhi.com/finance/library/result/](https://www.mhi.com/finance/library/result/)
+
+### India
+
+_Written by Estel WEI Shuxian_
+
+#### Weekly Key Data:
+1. NIFTY 50: 25,030.35 (+8.58% weekly)
+2. SENSEX 30: 81,028.02 (+8.82% weekly)
+3. Composite PMI, October: 56.2 (+0.3)
+4. Manufacturing PMI, October: 54.7 (−0.4)
+5. Services PMI, October: 55.8 (+0.6)
+
+#### Sector News:
+
+Indian equities rallied about 8.6% over the week, driven by renewed foreign investor inflows, Brent crude’s fall of more than 16% and a firmer rupee. The NIFTY Bank index closed at 59,086.00 (+8.04% weekly), while financials rose approximately 10.4% and HDFC Bank and ICICI Bank recorded their strongest weekly gains in roughly six years.
+
+As background, HDFC Bank’s October results showed net interest income growth of 9.7% YoY and a reduction in its reported gross non-performing assets (NPA) ratio from 1.24% at 30 September 2025 to 1.11% at 30 September 2026. ICICI Bank’s October report showed 22.8% YoY domestic-loan growth. SBI reported Q2 net profit of ₹23,038 crore (about US$2.45 billion) and net interest income of ₹49,143 crore (about US$5.23 billion), increases of 14.28% and 14.69% YoY, respectively.
+
+#### Single Stock News:
+1. **Reliance Industries (RELIANCE.NS)**:
+Shares gained 13.3% over the week. In its 30 October quarterly earnings release, consolidated revenue reached ₹362,268 crore (₹3.62 lakh crore; approximately US$38.6 billion), up 27.8% YoY. EBITDA rose 23.9% to ₹62,409 crore (about US$6.65 billion), while profit after tax grew 33.8% to ₹29,550 crore (about US$3.15 billion). Oil-to-Chemicals EBITDA reached ₹25,203 crore (about US$2.68 billion), up 67.9%, and Digital Services EBITDA reached ₹22,223 crore (about US$2.37 billion), up 17.7%. USD equivalents use ₹93.91 per US$1.
+
+#### Sources:
+- [https://www.reuters.com/world/india/indian-stocks-set-pullback-after-sharp-rally-oil-slide-foreign-inflows-2026-11-06/](https://www.reuters.com/world/india/indian-stocks-set-pullback-after-sharp-rally-oil-slide-foreign-inflows-2026-11-06/)
+- [https://www.sec.gov/Archives/edgar/data/1144967/000119312526424680/d166042dex99.htm](https://www.sec.gov/Archives/edgar/data/1144967/000119312526424680/d166042dex99.htm)
+- [https://www.ril.com/sites/default/files/2026-10/SE_30102026_MR.pdf](https://www.ril.com/sites/default/files/2026-10/SE_30102026_MR.pdf)
+
+</x-accordion>
+
 <x-accordion summary="Week of 27/03/2026">
 
 _Published by Joey LAI In I_
@@ -35,24 +345,25 @@ _Written by Charles SHI Qiyuan_
 
 #### Sector News:
 
-Energy & Utilities
+1. Energy & Utilities
 
 The energy and utilities sectors continued to decouple from traditional defensive proxies, increasingly trading as essential infrastructure for AI data centers. While broader markets faced downward pressure, sentiment was bolstered by reports of long-term power purchase agreements (PPAs) between major hyper-scalers and nuclear power operators. Companies such as Vistra (VST) and Constellation Energy (CEG) maintained relative strength as investors prioritized 24/7 carbon-free baseload power, while Small Modular Reactor (SMR) developers like Oklo (OKLO) saw heightened interest following news of intensified coordination between technology firms and utility providers to secure dedicated energy grids.
-Industrials: Aerospace & Defense
+
+2. Industrials: Aerospace & Defense
 
 The industrial sector exhibited a stark divergence between defense contractors and commercial aerospace, driven by shifting risk premiums and input cost volatility. Defense names, including Lockheed Martin (LMT) and Northrop Grumman (NOC), acted as a primary hedge against global uncertainty, seeing positive price action as market participants priced in sustained procurement cycles. Conversely, commercial aviation and logistics sub-sectors faced significant pressure; surging jet fuel prices and a softening 0.7% GDP growth rate weighed on carrier margins, with United Airlines (UAL) and Delta Air Lines (DAL) experiencing sharp weekly declines.
 
-Financials
+3. Financials
 
 The financial sector underperformed the broader market as the intersection of sticky inflation (Core PCE at 0.4%) and a rising unemployment rate (4.4%) created a challenging backdrop for credit and lending. Large-cap banks and regional lenders faced selling pressure as investors adjusted expectations for net interest income (NII) growth, fearing that higher funding costs could persist while loan demand softens due to the cooling economic outlook. The KBW Bank Index retreated significantly, with market attention shifting toward credit provisions and delinquency trends, leading to a defensive rotation toward insurance stocks and high-quality asset managers.
 
 #### Single Stock News:
 
-Apellis Pharmaceuticals (APLS)
+1. Apellis Pharmaceuticals (APLS)
 
 Shares of Apellis Pharmaceuticals (APLS) surged 35% on Tuesday following the announcement of a definitive agreement to be acquired by Biogen (BIIB) for approximately $5.6 billion. The cash deal, priced at $41 per share plus a contingent value right (CVR), sent ripples through the immunology space, lifting peers like Ionis Pharmaceuticals (IONS) and Alnylam (ALNY). Analysts noted that the acquisition strategically bolsters Biogen’s rare disease portfolio with the addition of FDA-approved therapies EMPAVELI and SYFOVRE. Market participants viewed the high premium as a strong validation of the complement-targeted therapy market, sparking renewed optimism for M&A activity across the mid-cap biotech sector amid a broader risk-off environment.
 
-Vertiv Holdings (VRT)
+2. Vertiv Holdings (VRT)
 
 Shares of Vertiv Holdings (VRT) climbed 8.4% this week, hitting a new all-time high as the market pivoted focus toward the physical cooling requirements of "Gigawatt-scale" AI data centers. The rally was triggered by a bullish report from Goldman Sachs, which highlighted Vertiv as a primary beneficiary of the rapid transition from air cooling to liquid immersion cooling necessitated by Nvidia’s GB300 platform. Unverified industry reports suggested that Vertiv has secured multi-year exclusivity as a preferred thermal management partner for a major "Sovereign AI" project in the Middle East. The news propelled related liquid-cooling and power-infrastructure names, including nVent Electric (NVT) and Eaton (ETN), as investors increasingly treat cooling capacity as the next major bottleneck in the AI hardware supercycle. 
 
@@ -76,7 +387,8 @@ The semiconductor sector experienced a sharp correction during the week of March
 
 #### Single Stock News:
 
-Shandong Hi-Tech Spring Material (301292.SZ)
+1. Shandong Hi-Tech Spring Material (301292.SZ)
+
 Shares of Shandong Hi-Tech Spring Material (301292.SZ) delivered a notable weekly performance, surging 51.02% to close at 96.29 and reaching a new record high. This sharp rally was underpinned by shifting market expectations regarding a cyclical reversal in the lithium battery materials industry. As a leading global producer of electrolyte solvents, Hi-Tech Spring benefited from a significant influx of speculative capital anticipating a bottoming-out of upstream material prices. The stock's breakout was further supported by its strategic alignment with national supply chain security initiatives for the new energy sector. Combined with a notable surge in trading volume, the price action reflects a robust thematic re-rating as investors seek high-beta opportunities within the energy transition supply chain.
  
 ### HKSAR
@@ -96,14 +408,15 @@ _Written by Ling GUO Yuling_
 
 #### Sector News:
 
-Technology (Platforms & Hardware)
+1. Technology (Platforms & Hardware)
+
 During the week ending March 27, 2026, the Hong Kong technology sector exhibited a resilient recovery, with the Hang Seng Tech Index edging up approximately 0.35%, modestly outperforming the broader benchmark. As global interest rate volatility stabilized, risk appetite returned to high-growth names, particularly large-scale platform companies with proven earnings resilience. Market leadership was concentrated in firms specializing in Cloud Computing and AI Infrastructure, as investors rotated into "Large Model" and "Enterprise Digitalization" themes that offer visible cash flows and disciplined cost management. Share buyback activities among industry leaders further supported valuation floors following a period of compression.
 
 In contrast, the hardware and semiconductor segments saw more bifurcated performance. While cyclical consumer hardware remained under pressure due to a gradual end-demand recovery, stocks tied to Structural AI and High-Performance Computing (HPC) attracted selective capital inflows. Investors remained cautious regarding global macro headwinds, including exchange-rate fluctuations and evolving export controls, preferring names with direct exposure to the global AI capex cycle over traditional hardware cycles. Overall, the sector maintains a "high volatility, structural opportunity" profile, driven by mainland policy support and the ongoing earnings recovery trajectory of major platform players.
 
 #### Single Stock News:
 
-Tencent Holdings (0700.HK)
+1. Tencent Holdings (0700.HK)
 
 Tencent Holdings demonstrated significant relative strength during the final week of March 2026, consistently outperforming the broader Hang Seng Index as it traded in the upper quartile of its 52-week range. The stock's valuation center remains firmly supported by a robust capital allocation framework, characterized by a HKD 100 billion+ annual buyback program and a stable dividend policy. Investors reacted positively to the company's 2025 full-year results, which highlighted a 14-15% YoY growth in Value-Added Services (VAS) and domestic gaming, driven by the successful scaling of new titles and the sustained monetization of Video Accounts (Weixin Channels) and e-commerce-related advertising.
 
@@ -124,28 +437,34 @@ _Written by Diana LIU Haolin_
 
 #### Sector News:
 
-Industrials & Autos: Cyclical sectors significantly outperformed as the Eurozone Manufacturing PMI climbed to 51.2, marking a firm return to expansion. A relatively weaker Euro boosted the price competitiveness of German and French exporters, driving a rotation into high-beta industrials as global demand showed signs of stabilizing.
+1. Industrials & Autos:
+   
+Cyclical sectors significantly outperformed as the Eurozone Manufacturing PMI climbed to 51.2, marking a firm return to expansion. A relatively weaker Euro boosted the price competitiveness of German and French exporters, driving a rotation into high-beta industrials as global demand showed signs of stabilizing.
 Energy & Resources: The energy sector maintained its upward trajectory, though gains moderated from previous peaks. With Brent crude prices stabilizing at elevated levels, the market focused on the robust free-cash-flow generation of majors like Shell and TotalEnergies, while mining stocks in London saw some pressure from fluctuating base metal prices.
 
-Financials: Financials traded with a mixed bias. While the headline inflation hit the 2.0% target, bolstering expectations for an ECB rate cut, the underlying stickiness in core inflation continued to support bank net interest margins. However, upside was capped by investor caution regarding decelerating loan growth and potential credit risks.
+2. Financials:
+
+Financials traded with a mixed bias. While the headline inflation hit the 2.0% target, bolstering expectations for an ECB rate cut, the underlying stickiness in core inflation continued to support bank net interest margins. However, upside was capped by investor caution regarding decelerating loan growth and potential credit risks.
 Technology: The technology landscape was defined by structural divergence. Semiconductor equipment leaders, notably ASML, rebounded on the back of the global AI infrastructure super-cycle. In contrast, broader software and SaaS names remained sensitive to long-term bond yield fluctuations and ongoing valuation scrutiny.
 
-Consumer & Luxury: Consumer and luxury stocks staged a modest recovery, underpinned by improving demand forecasts from the Asia-Pacific region. Following recent policy support signals from China, investors began to re-evaluate the sector’s growth potential, focusing on the resilient pricing power of top-tier heritage brands.
+3. Consumer & Luxury:
+
+Consumer and luxury stocks staged a modest recovery, underpinned by improving demand forecasts from the Asia-Pacific region. Following recent policy support signals from China, investors began to re-evaluate the sector’s growth potential, focusing on the resilient pricing power of top-tier heritage brands.
 
 #### Single Stock News:
 
-SAP SE (SAP.DE)
+1. SAP SE (SAP.DE)
 
 Shares rose ~6% this week after the company reaffirmed its strong cloud revenue outlook and continued momentum in AI-driven enterprise solutions. Investors reacted positively to margin expansion guidance and robust backlog visibility, supporting SAP's leadership in the regional software sector.
 
-ASML Holding (ASML.AS)
+2. ASML Holding (ASML.AS)
 
 Shares gained ~5% driven by renewed optimism in the semiconductor cycle and surging long-term demand for AI chip production equipment. The stock benefited from improving global tech sentiment and its critical role in the next-generation lithography super-cycle.
 Volkswagen AG (VOW3.DE)
 
 Shares climbed ~4% as the company announced improved EV delivery targets and tangible progress in its cost-restructuring program. Market sentiment stabilized on expectations of better profitability in the electric vehicle segment amid a broader recovery in German industrial momentum.
 
-TotalEnergies SE (TTE.FP)
+3. TotalEnergies SE (TTE.FP)
 
 Shares remained broadly stable (+1%) as oil prices consolidated. The company reaffirmed its disciplined capital return policy, including consistent dividends and buybacks, maintaining investor confidence despite moderating short-term energy price momentum.
  
@@ -167,26 +486,30 @@ _Written by Vivien TAO Wei_
 
 #### Sector News:
 
-Macro & Equity Flows
+1. Macro & Equity Flows
 
 Geopolitical tensions in the Middle East triggered a broad-based selloff in Japanese equities, with the Nikkei 225 retreating to 52,463.27 (-1.46% WoW). Institutional flight was evident as foreign investors offloaded ¥1.51 trillion ($9.5 billion) in a single week—the heaviest selling pressure in 18 months. While the broader market suffered, energy and consumer defensives showed relative resilience against mounting stagflation risks.
 Energy & Utilities
 
 Energy stocks benefited from surging crude prices as Japan prioritized immediate supply security. In a significant policy reversal, the government allowed the restart of inefficient coal plants and tapped strategic reserves exclusively for domestic use. To mitigate Middle Eastern dependencies, Japan accelerated alternative sourcing agreements with the U.S. and Australia, while deepening energy infrastructure ties with Indonesia.
 
-Financials & Credit
+2. Financials & Credit
 
 The banking sector faced a dual challenge of rising input costs and shifting monetary expectations. With a BOJ rate hike for April 70% priced in, credit spreads widened to 46 basis points—the widest of the year. This volatility caused corporate bond issuance to plunge 60% YoY, as the "higher-for-longer" narrative made debt pricing increasingly precarious for regional lenders.
 
-Consumer & Automakers
+3. Consumer & Automakers
 
 A contrarian bid emerged in consumer defensives, with private equity giants Carlyle and Goldman Sachs increasing stakes in fast-food franchises like KFC and Burger King Japan, betting on a shift toward affordable dining amid 1.3% inflation. Conversely, automakers remained under heavy pressure. Toyota, Honda, and Nissan reported February sales declines as the industry faced a critical supply risk: 70% of Japan’s aluminum is sourced from the Middle East, leaving production schedules highly vulnerable to regional disruptions.
 
 #### Single Stock News:
 
-Toyota Motor Corp. (7203.T): Toyota is currently navigating a logistical crisis that extends far beyond rising fuel costs. The conflict in the Middle East threatens nearly 70% of the company's aluminum supply chain, forcing immediate production evaluations. While February sales dipped 2.3%, the primary headwind is the rerouting of shipments from the Strait of Hormuz to the Cape of Good Hope, which is expected to double delivery times to 100 days. This disruption is forcing a fundamental rethink of Toyota’s "Just-in-Time" logistics strategy in favor of regionalized sourcing.
+1. Toyota Motor Corp. (7203.T):
 
-Proterial Ltd. (Formerly Hitachi Metals): In contrast to the broader cautious sentiment, Proterial Ltd.—backed by Bain Capital—is positioning itself to benefit from shifting supply chain dynamics. As the largest rare-earth magnet manufacturer outside of China, the company is actively positioning itself to benefit from global supply-chain diversification trends and reduced single-country concentration risk. Proterial is currently exploring India’s $768 million incentive program to establish local production, strategically pivoting its manufacturing base to capture demand from supply chains shifting away from Chinese dependency. 
+Toyota is currently navigating a logistical crisis that extends far beyond rising fuel costs. The conflict in the Middle East threatens nearly 70% of the company's aluminum supply chain, forcing immediate production evaluations. While February sales dipped 2.3%, the primary headwind is the rerouting of shipments from the Strait of Hormuz to the Cape of Good Hope, which is expected to double delivery times to 100 days. This disruption is forcing a fundamental rethink of Toyota’s "Just-in-Time" logistics strategy in favor of regionalized sourcing.
+
+2. Proterial Ltd. (Formerly Hitachi Metals):
+
+In contrast to the broader cautious sentiment, Proterial Ltd.—backed by Bain Capital—is positioning itself to benefit from shifting supply chain dynamics. As the largest rare-earth magnet manufacturer outside of China, the company is actively positioning itself to benefit from global supply-chain diversification trends and reduced single-country concentration risk. Proterial is currently exploring India’s $768 million incentive program to establish local production, strategically pivoting its manufacturing base to capture demand from supply chains shifting away from Chinese dependency. 
 
 ### India
 
@@ -194,8 +517,8 @@ _Written by Adrian PING An_
 
 #### Weekly Key Data (Daily, Monthly, Yearly):
 
-NIFTY 50: 22,819.60 (-2.09%, -12.20%, -5.38%)
-SENSEX 30: 73,583.22 (-2.25%, -11.00%, -6.20%)
+1. NIFTY 50: 22,819.60 (-2.09%, -12.20%, -5.38%)
+2. SENSEX 30: 73,583.22 (-2.25%, -11.00%, -6.20%)
 
 #### Macro Indicators:
 
@@ -205,7 +528,9 @@ The Reserve Bank of India (RBI) reaffirmed its flexible inflation targeting fram
 
 #### Sector News:
 
-Oil & Gas / Upstream Energy: Against a broad market selloff, India’s upstream energy sector emerged as a significant relative outperformer during the week of March 23-27. The NIFTY Oil & Gas Index benefited from crude prices surging above $110 per barrel, directly expanding gross realizations for domestic explorers. ONGC stood out as a top gainer, advancing 0.6% on March 23 despite a 2.2% drop in the Nifty 50, and posting a cumulative two-week rally of approximately 11%. Oil India similarly gained roughly 7% over the same period.
+1. Oil & Gas / Upstream Energy:
+
+Against a broad market selloff, India’s upstream energy sector emerged as a significant relative outperformer during the week of March 23-27. The NIFTY Oil & Gas Index benefited from crude prices surging above $110 per barrel, directly expanding gross realizations for domestic explorers. ONGC stood out as a top gainer, advancing 0.6% on March 23 despite a 2.2% drop in the Nifty 50, and posting a cumulative two-week rally of approximately 11%. Oil India similarly gained roughly 7% over the same period.
 
 Investor sentiment was further bolstered by the government’s decision to refrain from imposing new windfall taxes, following the Oilfields Regulation and Development Amendment Act of January 2025. On the operational front, ONGC successfully commissioned gas production from its $1 billion Daman Upside Development Project on March 29. Consequently, institutional analysts, including Morgan Stanley, signaled a preference for upstream names like ONGC over gas utilities like GAIL, citing superior positioning against Middle East supply risks.
 
@@ -213,7 +538,7 @@ In contrast, the downstream segment faced significant headwinds. Oil marketing c
 
 #### Single Stock News:
 
-Oil & Natural Gas Corporation Ltd. (ONGC)
+1. Oil & Natural Gas Corporation Ltd. (ONGC)
 
 ONGC (ONGC.NS) emerged as a standout performer during the week of March 23–27, as elevated crude prices and regulatory clarity on windfall taxation positioned the stock as a primary beneficiary of Middle East geopolitical tensions. On March 23, while the broader Sensex plummeted over 1,500 points, ONGC posted a marginal gain, trading within a range of ₹266–277. With a market capitalization of approximately ₹3.58 lakh crore ($39.29 Billion USD), the stock is currently valued at a P/E of 9.5x and a P/B of 0.91x. Analyst sentiment remains constructive, with 19 of 31 analysts maintaining "Buy" ratings; CLSA and Macquarie hold "Outperform" targets of ₹415 and ₹300, respectively. JM Financial noted that every $1/bbl increase in crude realization translates to approximately 1.5–2% EPS accretion, directly quantifying the stock's sensitivity to the current environment.
 
@@ -234,21 +559,23 @@ _Written by Daisy DAI Yingxi_
 
 #### Sector News:
 
-Energy & Commodities: Supply Chain Realignment
+1. Energy & Commodities: Supply Chain Realignment
 
 Following disruptions in the Strait of Hormuz, Southeast Asian fuel importers structurally realigned supply chains to ensure regional energy security. Diesel imports from India to ASEAN surged to a seven-year high of approximately 1 million metric tons in March. This flow was driven by a narrowing East-West price spread, with front-month April swaps averaging a $20 per ton discount. Indian refiners, led by Reliance Industries (accounting for 90% of the volume), aggressively diverted cargoes East of Suez to fill the regional supply gap left by Middle Eastern constraints.
 
-Automotive: Accelerated EV Transition
+2. Automotive: Accelerated EV Transition
 
 The geopolitical oil price shock served as a direct demand catalyst for the Southeast Asian electric vehicle (EV) market. Dealerships in the Philippines, Vietnam, and Thailand reported exponential order growth as surging fuel costs incentivized immediate substitution away from internal combustion engines. VinFast recorded a fourfold increase in showroom traffic, while BYD observed localized sales spiking to four times typical weekly volumes. This trend favored EV-exposed equities, with Tesla (TSLA) gaining 2.71% and Ford (F) adding 1.92%, while legacy-heavy manufacturers like Nissan (NSANY) faced a 0.77% decline.
 
-Industrials & Renewables: Divergent Capital Flows
+3. Industrials & Renewables: Divergent Capital Flows
 
 The ASEAN renewable energy sector experienced conflicting dynamics this week. Inbound infrastructure investment from China accelerated, with China Energy Engineering Corporation (CEEC) commencing a 200MW solar project in Cambodia and securing a 1 billion RMB agreement for a 199.98MW project in Malaysia. Conversely, regional solar manufacturers faced tightening export headwinds as the U.S. enforced AD/CVD tariffs on exports from Cambodia, Malaysia, Thailand, and Vietnam. The anticipated 2026 inclusion of Indonesia and Laos in these trade measures is forcing a structural reassessment of the region's export-oriented green energy facilities.
 
 #### Single Stock News:
 
-VinFast Auto Ltd. (NASDAQ: VFS): VFS closed the week ending March 27 at $3.39, posting a 6.09% decline and highlighting a sharp divergence between cautious institutional sentiment and robust on-the-ground operational momentum. Despite the bearish price action, the Vietnamese EV manufacturer emerged as a primary beneficiary of the energy price shock rippling through the ASEAN region. The company reported a fourfold surge in domestic showroom traffic and accelerated delivery volumes in Hanoi, reaching 80 vehicles per week—double its historical average—as surging pump prices triggered a rapid consumer shift toward electric mobility.
+1. VinFast Auto Ltd. (NASDAQ: VFS):
+
+VFS closed the week ending March 27 at $3.39, posting a 6.09% decline and highlighting a sharp divergence between cautious institutional sentiment and robust on-the-ground operational momentum. Despite the bearish price action, the Vietnamese EV manufacturer emerged as a primary beneficiary of the energy price shock rippling through the ASEAN region. The company reported a fourfold surge in domestic showroom traffic and accelerated delivery volumes in Hanoi, reaching 80 vehicles per week—double its historical average—as surging pump prices triggered a rapid consumer shift toward electric mobility.
 
 While this localized demand spike provides critical near-term revenue visibility within its home market, the stock’s negative weekly finish reflects broader concerns regarding infrastructure and policy sustainability. Analysts caution that maintaining this momentum will require massive capital expenditures to address Southeast Asia’s currently inadequate charging networks. Furthermore, investors remain watchful of VinFast’s high cash-burn rate required for international expansion. Market participants noted that current EV sales tailwinds could quickly face headwinds if crude oil prices normalize or if regional government EV subsidies are phased out in the coming fiscal year.
 
