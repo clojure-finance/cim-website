@@ -8,6 +8,167 @@ These reports are prepared by students for educational purposes only and do not 
 
 ## Headlines
 
+<x-accordion summary="Week of 13/11/2026">
+
+_Published by Nicholas FEDLIM_
+
+### United States
+
+_Written by Jared LIM Chun Wei_
+
+#### Weekly Key Data:
+1.	Dow Jones Industrial Average: 52,347.55 (+2.07%)
+2.	S&P 500: 7,561.67 (+2.51%)
+3.	Nasdaq Composite: 25,136.27 (+2.27%)
+4.	Consumer prices (October, released Nov 10): Headline CPI (MoM): +0.4%, Core CPI (MoM): +0.3%
+5.	Producer prices (October, released Nov 13): Headline PPI (MoM): +0.3%, Core PPI (MoM): +0.3%
+
+#### Sector News:
+The PHLX Semiconductor Index gained 8.05% for the week to 10,146.32 despite falling 3.43% on Friday. On November 10, Anthropic disclosed in an amended IPO filing that seven technology companies, including NVIDIA, AMD and Broadcom, agreed to buy $26 billion in shares through a private placement conditional on the IPO closing and other terms.
+
+Markets continued to assess the policy outlook for AI infrastructure and energy permitting following the outcome of the November 3 U.S. midterm elections. State-level election results also highlighted closer policy focus over new data center approvals, water resource management, and local electricity grid capacity. 
+
+The Energy Select Sector SPDR ETF (XLE) gained 5.42% for the week to $64.96, even after the U.S. Energy Information Administration reported that commercial crude inventories rose 4.7 million barrels to 414.4 million in the week ended November 6. According to Xinhua, energy stocks were supported by a November 12 rebound in oil prices, with Brent crude rising 3.3% to $95.82 per barrel, driven by renewed supply concerns.
+
+#### Single Stock News:
+
+1. **NVIDIA (NVDA)**: NVIDIA fell 12.75% for the week to $162.85. The board accepted co-founder Jensen Huang’s resignation as president, CEO and director on November 11, effective immediately, and announced it November 12. CFO Colette Kress became interim CEO while retaining her finance role, and Harvey C. Jones became board chair. Prior to the announcement, the board had initiated an independent investigation.
+
+#### Sources:
+- Anthropic, PBC. (2026, November 10). *Amendment No. 2 to Form S-1 registration statement* (Registration statement). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm](https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm)
+- NVIDIA Corporation. (2026, November 12). *NVIDIA announces CEO transition* (Press release). NVIDIA Newsroom. [https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition)
+- U.S. Bureau of Labor Statistics. (2026a, November 10). *Consumer Price Index—October 2026* (News release). [https://www.bls.gov/news.release/archives/cpi_11102026.htm](https://www.bls.gov/news.release/archives/cpi_11102026.htm)
+- U.S. Bureau of Labor Statistics. (2026b, November 13). *Producer Price Indexes—October 2026* (News release). [https://www.bls.gov/news.release/archives/ppi_11132026.htm](https://www.bls.gov/news.release/archives/ppi_11132026.htm)
+- U.S. Energy Information Administration. (2026, November 10). *Short-Term Energy Outlook* (November 2026). [https://www.eia.gov/outlooks/steo/archives/nov26.pdf](https://www.eia.gov/outlooks/steo/archives/nov26.pdf)
+- Xinhua. (2026, November 13). *Crude futures settle higher*. [https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html](https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html)
+
+### Hong Kong and Mainland China
+
+_Written by Norah YU Jin Nuo_
+
+#### Weekly Key Data:
+1.	Hang Seng Index: 23,637.60 (−3.45%)
+2.	Hang Seng Tech Index: 3,813.19 (−6.50%)
+3.	Hang Seng China Enterprises Index: 7,937.53 (−4.07%)
+4.	Shanghai Composite Index: 3,634.35 (−0.41%)
+5.	CSI 300 Index: 4,016.29 (−0.94%)
+6.	ChiNext Index: 2,426.08 (−1.59%) 
+7.	Hong Kong Real GDP Growth (Q3 2026): +5.2% YoY, up from +4.2% in Q2
+8.	Hong Kong 2026 Real GDP Growth Forecast: +4.8%, up from the previous range of +3.5% to +4.5%
+9.	Mainland China CPI (October): +0.7% YoY and unchanged MoM
+10.	Mainland China PPI (October): +5.7% YoY, up from +5.0% in September
+
+#### Sector News:
+
+Hong Kong and Mainland equities diverged from global peers over the week ended November 13, with the Hang Seng Index falling 3.45% to 23,637.60 and the Hang Seng China Enterprises Index declining 4.07% to 7,937.53 even as U.S., Japanese, and European benchmarks rebounded. Losses were concentrated in the second half of the week as the NVIDIA developments prompted broad selling across regional technology stocks, according to RTHK. Specifically, the developments weighed on Hong Kong and Mainland AI software and model developers amid concerns over tighter U.S. chip-access restrictions, while pressuring Mainland optical-module and data-center hardware suppliers closely tied to U.S. hyperscaler demand.
+
+On the Mainland, the Shanghai Composite fell 0.59% to 3,634, the Shenzhen Component dropped 2.05% to 10,968, and the tech-heavy ChiNext Index sank 3.32% to 2,426 on Friday. Market breadth remained narrow across A-shares: film and cinema stocks were a rare bright spot, among only six of the 90 Tonghuashun industry indices that closed higher on Friday.
+
+#### Single Stock News:
+1. **Alibaba Group (9988.HK)**: Alibaba’s Hong Kong-listed shares were down 6.76% on 12 November. On 10 November, Alibaba disclosed a proposal to spin off its chip business, T-Head, and list it separately on the Main Board of the Hong Kong Stock Exchange.
+   
+2. **Semiconductor Manufacturing International Corporation (0981.HK)**: SMIC rose 6.45% during the week to HK$48.52. On 12 November, SMIC reported unaudited third-quarter revenue of US$3.19 billion, up 33.9% year on year and 6.1% quarter on quarter. Gross margin reached 29.9%, compared with 25.3% in the previous quarter and 22.0% a year earlier. 
+
+#### Sources:
+- RTHK. (2026, November 13). *Tech fallout weighs on HK, mainland markets*. [https://news.rthk.hk/rthk/en/component/k2/1877702-20261113.htm](https://news.rthk.hk/rthk/en/component/k2/1877702-20261113.htm)
+- Semiconductor Manufacturing International Corporation. (2026, November 12). *SMIC reports unaudited results for the three months ended September 30, 2026* (Press release). HKEXnews. [https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf)
+- Xinhua. (2026, November 9). *China's CPI up 0.7 pct in October*. State Council of the People's Republic of China. [https://english.www.gov.cn/archive/statistics/202611/09/content_WS6af16863c6d00ca5f9a0e2f0.html](https://english.www.gov.cn/archive/statistics/202611/09/content_WS6af16863c6d00ca5f9a0e2f0.html)
+- Zhen, S. (2026, November 12). *Semiconductors lift China stocks; Hong Kong falls as Alibaba weighs*. Reuters. [https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46T0BA:0-semiconductors-lift-china-stocks-hong-kong-falls-as-alibaba-weighs/](https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46T0BA:0-semiconductors-lift-china-stocks-hong-kong-falls-as-alibaba-weighs/)
+
+### Europe
+
+_Written by Doris LI Jialin_
+
+#### Weekly Key Data:
+1. EURO STOXX 50 Index: 6,386.86 (+3.51%)
+2. DAX (Germany): 26,749.95 (+3.60%)
+3. CAC 40 (France): 8,368.91 (+2.82%)
+4. FTSE 100 (UK): 10,902.56 (+2.14%)
+5. STOXX Europe 600 Index: 664.14 (+2.44%)
+6. Euro Area GDP: +0.4% QoQ (Q3 2026; seasonally adjusted flash estimate released on 13 November)
+
+#### Sector News:
+
+European stocks recorded weekly gains, with the STOXX Europe 600 rising 2.44% to 664.14. The benchmark closed 0.02% higher on Friday, after reaching an intraday record of 666.58 on Thursday. The EURO STOXX Banks index gained 4.23% over the week, compared with the broader benchmark’s 2.44% increase.
+
+Technology shares declined on Friday. The STOXX Europe 600 Technology index fell 1.25% to 1,009.57, compared with a 0.02% increase in the broader STOXX Europe 600 during the same session. The sector’s Friday decline came during a week in which the EURO STOXX 50, DAX, CAC 40 and FTSE 100 all advanced.
+
+#### Single Stock News:
+
+1. **Siemens AG (SIE.DE)**: The German industrial technology group released its fiscal 2026 fourth-quarter results on 12 November, with share prices up 5.51% during the week. Orders increased 58% year on year to €34.8 billion, while revenue rose 11% to €23.7 billion. The company reported order growth across its industrial businesses, with particularly strong contributions from Mobility and Smart Infrastructure. Siemens also raised its mid-term comparable annual revenue growth target to 7–11%, from 6–9%. Fourth-quarter industrial profit increased 22% to €3.9 billion.
+
+2. **Burberry Group (BRBY.L)**: The British luxury company released interim results on 12 November, with share prices up 6.95% during the week. Fiscal 2027 second-quarter comparable retail sales increased 4%, while first-half adjusted operating profit reached £62 million. Quarterly comparable sales rose 11% in the Americas and 5% in Greater China. First-half wholesale revenue increased 17% at constant exchange rates. The company reported growth outside its EMEIA region, where quarterly comparable retail sales declined.
+
+#### Sources:
+- Burberry. (2026, November 12). *Interim results for 26 weeks ended 26 September 2026* (Press release). [https://www.burberryplc.com/news/financial/2026/interim-results-for-26-weeks-ended-27-september-2026](https://www.burberryplc.com/news/financial/2026/interim-results-for-26-weeks-ended-27-september-2026)
+- Eurostat. (2026, November 13). *GDP and employment flash estimates for the third quarter of 2026* (News release). [https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap](https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-13112026-ap)
+- Reuters. (2026a, November 12). *Burberry’s entry-level luxury lures new buyers*. [https://www.reuters.com/business/retail-consumer/burberry-reports-second-quarter-sales-above-market-estimates-2026-11-12/](https://www.reuters.com/business/retail-consumer/burberry-reports-second-quarter-sales-above-market-estimates-2026-11-12/)
+- Reuters. (2026b, November 12). *Siemens lifts mid-term outlook as AI-driven data centre demand boosts orders*. [https://www.reuters.com/business/siemens-posts-q4-profit-above-forecasts-raises-mid-term-guidance-2026-11-12/](https://www.reuters.com/business/siemens-posts-q4-profit-above-forecasts-raises-mid-term-guidance-2026-11-12/)
+- Reuters. (2026c, November 13). *European shares retreat from record highs as AI uncertainty weighs*. [https://www.reuters.com/markets/europe/european-shares-retreat-record-highs-ai-uncertainty-weighs-2026-11-13/](https://www.reuters.com/markets/europe/european-shares-retreat-record-highs-ai-uncertainty-weighs-2026-11-13/)
+- Siemens. (2026, November 12). *Earnings release and financial results Q4 FY 2026* (Press release). [https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026)
+
+### Japan
+
+_Written by Drian Dwiputra BAGASKARA_
+
+#### Weekly Key Data:
+1.	Nikkei 225 Index: 61,142.35 (+6.46%)
+2.	TOPIX Index: 3,941.57 (+6.29%)
+3.	JPX-Nikkei Index 400: 35,760.98 (+6.14%)
+4.	USD/JPY Exchange Rate: ¥159.74 / $ (+0.76%)
+
+#### Sector News:
+
+The Nikkei 225 rose 6.46% over the week, recovering sharply from the prior week's selloff, while the TOPIX gained 6.29% and the JPX-Nikkei 400 rose 6.14%. The primary catalyst was a reversal in AI-related sentiment: after the prior week's concerns following the U.S. midterm elections, investors returned to technology and semiconductor names beginning 9 November, as near-term policy uncertainty eased. The yen's continued weakness toward the ¥160 / $ threshold — prompting verbal warnings from Japan's Ministry of Finance — provided an additional tailwind for export-oriented equities, while higher-than-expected U.S. October CPI data mid-week briefly weighed on sentiment before being superseded by renewed AI spending optimism following strong results from U.S. cloud infrastructure firm CoreWeave.
+
+The Information Technology and semiconductor-related sector was the week's clear outperformer, with the segment leading Nikkei gains across multiple sessions. Chip equipment manufacturers Advantest and Tokyo Electron were among the most actively bought names on Monday as institutional investors resumed buying following the prior week's oversold conditions. 
+
+The Financials sector also contributed to the weekly advance, supported by Japan's three megabanks reporting strong H1 FY2026 earnings and raising full-year guidance on 13 November. The Bank of Japan's rate normalization cycle — with the policy rate at 1.25% following a September hike — continued to expand net interest margins across the sector, with analysts broadly expecting an additional rate increase in December 2026. Japan's 10-year JGB yield rose toward 2.87% by week-end, up from 2.64% the prior Friday, reflecting tightening expectations. 
+
+The Industrials and defense-related names were the week's laggard within the broader recovery. Mitsubishi Heavy Industries (7011.T) declined 7.43% on Friday, ranking among the largest single-day decliners among Nikkei constituents despite the broader market's upward trajectory. The automotive sector also underperformed: Nissan Motor (7201.T) fell 5.04% on Thursday following its disclosure of a ¥39.7B net loss attributable to owners for H1 FY2026, an improvement from a ¥221.9B loss in the prior year period. 
+
+#### Single Stock News:
+1. **SoftBank Corp. (9434.T)**: SoftBank Corp. rose 1.14% on Friday and posted a net weekly gain, supported by strong H1 FY2026 earnings disclosed on November 9. The company reported revenue of ¥3.799T (+11.7% YoY) and operating income of ¥642.1B (+2.1% YoY). In light of the strong H1 performance, management raised its full-year FY2026 forecast to revenue of ¥7.9T, operating income of ¥1.16T, and net income of ¥610B — representing double-digit growth across all metrics versus FY2025 actuals.
+
+2. **Terumo Corporation (4543.T)**: Terumo fell 6.18% on Friday, following a significant downward revision to full-year guidance disclosed on 12 November. For H1 FY2026, the company reported revenue of ¥624.5B (+16.7% YoY) but profit attributable to owners declined to ¥54.6B from ¥76.9B in the prior year, with EPS falling to ¥37.02 from ¥52.12. Operating profit for the period was ¥70.8B, down 30% YoY, primarily due to ¥76B+ in impairment losses and expenses associated with the termination of a supply agreement with CSL Plasma and a voluntary product recall across the Aortic (TA) business unit. 
+
+#### Sources:
+- CoreWeave, Inc. (2026, November 10). *CoreWeave reports strong third quarter 2026 results* (Press release). CoreWeave Investor Relations. [https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx)
+- Mitsubishi UFJ Financial Group. (2026, November 13). *MUFG revises earnings target and dividend forecast* (Press release). [https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261113-001_en.pdf](https://www.mufg.jp/dam/pressrelease/2026/pdf/news-20261113-001_en.pdf)
+- SoftBank Corp. (2026, November 9). *Consolidated financial report for the six months ended September 30, 2026*. [https://www.softbank.jp/en/corp/set/data/ir/documents/financial_reports/fy2026/pdf/sbkk_financial_report_20261109_en.pdf](https://www.softbank.jp/en/corp/set/data/ir/documents/financial_reports/fy2026/pdf/sbkk_financial_report_20261109_en.pdf)
+- Terumo Corporation. (2026, November 12). *Notice concerning revisions to full-year consolidated financial guidance for fiscal year ending March 31, 2027* (FY2026) (Press release). [https://www.terumo.com/system/files/document/2026-11/Press%20Release_20261112_E.pdf](https://www.terumo.com/system/files/document/2026-11/Press%20Release_20261112_E.pdf)
+
+### India
+
+_Written by Aagam CHHALANI_
+
+#### Weekly Key Data:
+1.	Nifty 50: 25,144.30 (+0.46%)
+2.	BSE Sensex 30: 81,592.45 (+0.70%)
+3.	Nifty Bank: 61,034.10 (+3.30%)
+4.	Nifty Midcap 100: 61,889.50 (+2.12%)
+5.	Nifty Smallcap 100: 19,656.45 (+3.59%)
+6.	India VIX: 15.50 (−11.28%)
+
+#### Sector News:
+Indian equities extended their gains for a third consecutive week, with the Nifty 50 rising 0.46% and the Sensex gaining 0.70%. Strong foreign institutional buying remained a major support for the market, while broader markets outperformed the main indices. Mid-cap and small-cap stocks gained 2.12% and 3.59%, respectively. Public sector banks led sectoral gains—with the Nifty PSU Bank index rising 7.50% alongside a 9.6% gain in Nifty Oil & Gas and a 3.3% rise in Nifty Bank—as foreign institutional investors invested a net ₹33,343 crore (≈US$3.8 billion) into Indian shares. State-owned lenders, including Punjab National Bank, Bank of Baroda, Canara Bank, and Union Bank of India, advanced on strong quarterly profit growth, healthy credit expansion, and improved asset quality.
+
+However, inflation became a major concern. India's October retail inflation increased to 6.09%, exceeding the RBI's upper tolerance limit of 6% for the first time in two years. Notably, this marked the first breach under India's revised Consumer Price Index (CPI) series (base 2024). The previous breach above 6% occurred in October 2024 under the former series. Rising food prices were the primary driver of the October reading, with food inflation climbing to 8.94% from 7.74% in the prior month. 
+
+Late-week oil price volatility and technology weakness also weighed on sentiment toward Friday's close. While Brent crude finished the week lower overall amid broader supply surplus expectations, it jumped 3.3% on Thursday to settle at US$95.82 per barrel. According to Xinhua, that sharp late-week rebound dampened investor sentiment given India's reliance on imported crude. Meanwhile, the Nifty IT index fell 3.2%, ending a six-week winning streak as investors rotated away from AI-related technology stocks.
+
+#### Single Stock News:
+1. **State Bank of India (SBIN.NS)**: State Bank of India gained 6% during the week. Strong quarterly results and continued strength across the banking sector supported the stock.
+
+2. **Paytm (PAYTM.NS)**: Paytm reached a record high, with share prices up 8.11% during the week, after receiving preliminary RBI approval for its payments business to issue prepaid products. The development strengthened investor sentiment toward the company's financial-services operations.
+
+#### Sources:
+- ETBFSI. (2026, November 14). *BFSI stocks in a week: Bank Nifty retreats; PNB, PB Fintech, Paytm among top weekly gainers*. The Economic Times. [https://bfsi.economictimes.indiatimes.com/articles/bfsi-stocks-in-a-week-bank-nifty-retreats-pnb-pb-fintech-paytm-among-top-weekly-gainers/135809681](https://bfsi.economictimes.indiatimes.com/articles/bfsi-stocks-in-a-week-bank-nifty-retreats-pnb-pb-fintech-paytm-among-top-weekly-gainers/135809681)
+- Press Information Bureau. (2026, November 12). *Press release of Consumer Price Index on base 2024=100 for October, 2026* (Press release). Government of India. [https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335416&reg=6&lang=1](https://www.pib.gov.in/PressReleaseDetail.aspx?PRID=2335416&reg=6&lang=1)
+- Xinhua. (2026, November 13). *Crude futures settle higher*. [https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html](https://english.news.cn/20261113/382ec38ae9164b60ba58298b585b868c/c.html)
+
+</x-accordion>
+
 <x-accordion summary="Week of 02-06/11/2026">
 
 _Published by Nicholas FEDLIM_
