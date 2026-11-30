@@ -15,6 +15,24 @@
         <p class="team-member-description">Qu Hongru is currently a BEcon & Fin student and a part of the Data Analysis Team at CIM. Specializing in the US healthcare industry investment, she has been building her skills in industry research and stock pitching. With a keen interest in portfolio management, Qu Hongru is passionate about applying her analytical abilities to develop thoughtful investment strategies and contribute to the dynamic world of finance.</p>
         <div class="team-member-pad"></div>
     </div>
+        <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Allen-Jiang.jpg"/>
+        <h3 class="team-member-name">Allen JIANG Luning</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Data Analysis 2025-26</h2>
+        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
+        <p class="team-member-description">Allen is an Accounting Data Analytics student at the University of Hong Kong, with a keen interest in financial analysis. In her role as a junior portfolio manager and member of the data analytics team, she expects to develop her investment strategy with the support of data and analytical tools. Through this long-term program, she hopes to develop a better market sense and make more informed trading decisions in the future.</p>
+        <div class="team-member-pad"></div>
+    </div>
+        <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Ashley-Lee.JPG"/>
+        <h3 class="team-member-name">Ashley LEE Juyeon</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Head of Web Development 2025-26</h2>
+        <h4 class="team-member-group">Industry Group: Healthcare</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
+        <p class="team-member-description">Ashley Lee is a Computer Science student with a 2nd major in Finance. Her keen interests in both fields motivated her to join CIM, an interdisciplinary approach to technology and finance. Also part of the Web Development team, she currently explores both the financial and technical aspects of CIM. </p>
+        <div class="team-member-pad"></div>
+    </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Louise-Danielle.jpg"/>
         <h3 class="team-member-name">Louise Danielle SUGIARTO</h3>
@@ -22,6 +40,15 @@
         <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
         <p class="team-member-description">Louise is a student studying BEng(DS&E). She developed strong communication, analytical, and creative skills that she's eager to bring to the team. Her investment interest started in high school, and it gave her the courage to explore the field more deeply. She's always open to learning from every experience by utilizing any given opportunity.</p>
         <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+          <img class="team-member-pfp" src="../../img/past-members-pic/Charles-Shi.JPG"/>
+          <h3 class="team-member-name">Charles SHI Qiyuan</h3>
+          <h2 class="team-member-position">Senior Portfolio Manager, Head of Research 2025-26</h2>
+          <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
+          <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
+          <p class="team-member-description">Charles Shi, a student majoring in Economics and Finance, is driven by a passion for applying in-depth knowledge in investment analysis. As part of the Research Team, he maintains a high degree of sensitivity to the financial equities and to emerging markets, such as India. Constantly refined analysis skills enable him to efficiently extract key information from dynamic data, demonstrating the potential for capturing investment opportunities and making data-driven decisions.</p>
+          <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Kelvin-Yue.jpg"/>
@@ -260,10 +287,18 @@
         <p class="team-member-description">Kayla Tarliman is a driven business student with a keen interest in investing. She worked under the publicity team as a Junior Portfolio Manager at CIM. Apart from that, she has experience in analyzing multiple investments as well as managing her own portfolio.</p>
         <div class="team-member-pad"></div>
     </div>
+        <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Prityush-Jhaveri.jpg"/>
+        <h3 class="team-member-name">Prityush JHAVERI</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Head of Data Analysis 2023-24</h2>
+        <h4 class="team-member-group">Industry Group: Financials</h4>
+        <p class="team-member-description">Prityush leads the Data Analysis Team at CIM and is currently enrolled in the Global Engineering and Business Program at HKU, working towards a Dual Degree in Finance and Industrial Engineering. His curiosity and passion for knowledge span a diverse array of subjects; he delves into the effects of macroeconomic trends on global financial markets and explores the rich tapestry of eastern philosophy and its historical roots. With a keen interest in how theoretical concepts apply to real-world scenarios, Prityush is always on the lookout for opportunities to apply his learning in practical settings, particularly in areas that bridge the gap between engineering innovations and business strategy.</p>
+        <div class="team-member-pad"></div>
+    </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Lin-Ronghan.jpg"/>
         <h3 class="team-member-name">Kevin LIN Ronghan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team deputy-head</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Deputy Head of Data Analysis Team 2023-24</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>  
         <p class="team-member-description">Kevin Lin is the deputy leader in the Data Analysis Division of the CIM. He is a quantitative finance student with a double major in mathematics and a minor in computer science. His research ambitions are focused on advancing risk management strategies and developing innovative quantitative investment techniques.</p>
         <div class="team-member-pad"></div>
@@ -274,14 +309,6 @@
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <p class="team-member-description">Liu Peter Hong Zhi is a BEng(DS&E) student who currently works as a junior portfolio manager at CIM. He is a member of the web development team and enjoys coding, particularly in the areas of data analysis, web development, and machine learning. Despite having limited experience, Liu Peter Hong Zhi is intrigued by the financial market and is eager to expand his knowledge and learn more about the finance industry. He is excited about the opportunity to gain experience in investment through CIM.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Prityush-Jhaveri.jpg"/>
-        <h3 class="team-member-name">Prityush JHAVERI</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Head of Data Analysis 2023-24</h2>
-        <h4 class="team-member-group">Industry Group: Financials</h4>
-        <p class="team-member-description">Prityush leads the Data Analysis Team at CIM and is currently enrolled in the Global Engineering and Business Program at HKU, working towards a Dual Degree in Finance and Industrial Engineering. His curiosity and passion for knowledge span a diverse array of subjects; he delves into the effects of macroeconomic trends on global financial markets and explores the rich tapestry of eastern philosophy and its historical roots. With a keen interest in how theoretical concepts apply to real-world scenarios, Prityush is always on the lookout for opportunities to apply his learning in practical settings, particularly in areas that bridge the gap between engineering innovations and business strategy.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">

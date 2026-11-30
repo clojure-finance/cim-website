@@ -24,15 +24,6 @@
 
 <div class="our-team">
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Allen-Jiang.jpg"/>
-        <h3 class="team-member-name">Allen JIANG Luning</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Data Analysis 2025-26</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Allen is an Accounting Data Analytics student at the University of Hong Kong, with a keen interest in financial analysis. In her role as a junior portfolio manager and member of the data analytics team, she expects to develop her investment strategy with the support of data and analytical tools. Through this long-term program, she hopes to develop a better market sense and make more informed trading decisions in the future.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Jonward-Xu.jpeg"/>
         <h3 class="team-member-name">Jonward XU Wenxuan</h3>
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
@@ -318,15 +309,6 @@
 
 <div class="our-team">
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Ashley-Lee.JPG"/>
-        <h3 class="team-member-name">Ashley LEE Juyeon</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Head of Web Development 2025-26</h2>
-        <h4 class="team-member-group">Industry Group: Healthcare</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Ashley Lee is a Computer Science student with a 2nd major in Finance. Her keen interests in both fields motivated her to join CIM, an interdisciplinary approach to technology and finance. Also part of the Web Development team, she currently explores both the financial and technical aspects of CIM. </p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Joey-Lai.jpg"/>
         <h3 class="team-member-name">Joey LAI In I</h3>
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
@@ -458,15 +440,6 @@
 ## Research Team
 
 <div class="our-team">
-   <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Charles-Shi.JPG"/>
-          <h3 class="team-member-name">Charles SHI Qiyuan</h3>
-          <h2 class="team-member-position">Senior Portfolio Manager, Head of Research 2025-26</h2>
-          <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-          <p class="team-member-description">Charles Shi, a student majoring in Economics and Finance, is driven by a passion for applying in-depth knowledge in investment analysis. As part of the Research Team, he maintains a high degree of sensitivity to the financial equities and to emerging markets, such as India. Constantly refined analysis skills enable him to efficiently extract key information from dynamic data, demonstrating the potential for capturing investment opportunities and making data-driven decisions.</p>
-          <div class="team-member-pad"></div>
-    </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Justin-Chung.jpg"/>
         <h3 class="team-member-name">Justin CHUNG Lok Yin</h3>
