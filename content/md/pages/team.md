@@ -468,15 +468,6 @@
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Sarah-Leong.jpg"/>
-        <h3 class="team-member-name">Sarah LEONG Si Ian</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Research 2025-26</h2>
-        <h4 class="team-member-group">Industry Group: Financials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Sarah is a student majoring in Economics and Finance, passionate about acquiring practical skills in stock portfolio management and conducting thorough market research. With a solid business background, she aims to effectively integrate her theoretical knowledge into real-life scenarios while gaining valuable hands-on experience and insights in managing diverse investment portfolios.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Justin-Chung.jpg"/>
         <h3 class="team-member-name">Justin CHUNG Lok Yin</h3>
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
