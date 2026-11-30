@@ -441,15 +441,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/William-Zhang.png"/>
-        <h3 class="team-member-name">William ZHANG Jiahua</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Real Estate</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">William is currently a year one Quantitative Finance student at the University of Hong Kong. He is a junior portfolio manager in the research group, developing his research skills, with an interest in understanding the US stock market. William also aspires to practice portfolio risk management skills in his industry group, real estate, while exploring different investment tools such as derivatives and funds. With these hands-on experiences, he hopes to contribute to CIM by providing useful research insights shaped by his ability to tell a meaningful story from numbers and data.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Adrian-Ping.jpg"/>
         <h3 class="team-member-name">Adrian PING An</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -476,15 +467,6 @@
         <p class="team-member-description">Guo Yuling is currently a BEcon & Fin student and a member of the Research Team at CIM. With a solid background in industry research and stock pitching, she has developed a strong interest and practical experience in asset allocation and portfolio management through her participation in various finance-focused summer camps. These experiences have not only honed her analytical and strategic thinking skills but also deepened her passion for the dynamic field of investment management. Guo Yuling is eager to continue exploring opportunities in portfolio management and is committed to applying her expertise to contribute meaningfully to the finance industry.</p>
         <div class="team-member-pad"></div>
       </div> 
-      <div class="team-member">
-         <img class="team-member-pfp" src="../../img/team-members-pic/Vicky-Huang.jpg"/>
-         <h3 class="team-member-name">Vicky HUANG Lihan</h3>
-         <h2 class="team-member-position">Junior Portfolio Manager</h2> 
-         <h4 class="team-member-group">Industry Group: Utilities</h4>
-         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-         <p class="team-member-description">Huang Lihan is a dedicated BBA student specializing in Finance, with an interest in developing practical expertise in equity portfolio management and in-depth market analysis. Equipped with a solid foundation in business and finance, she aims to seamlessly apply academic insights to real-world investment scenarios. Through hands-on experience as a junior portfolio manager, Huang Lihan is committed to refining her analytical skills and deepening her understanding of managing diversified investment portfolios.</p>
-         <div class="team-member-pad"></div>
-     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Matthew-Szeto.jpeg"/>
         <h3 class="team-member-name">Matthew SZE-TO Chun Yin</h3>

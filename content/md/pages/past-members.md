@@ -16,19 +16,19 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/past-members-pic/Tiffany-Zhang.jpeg"/>
-        <h3 class="team-member-name">Tiffany ZHANG Difei</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <p class="team-member-description">Tiffany Zhang, a FinTech student at the University of Hong Kong and a Junior Portfolio Manager at CIM, is dedicated to the industrials industry. Functionally focused on research, she thrives on deep analytical tasks to uncover investment opportunities and support portfolio strategy. She is driven by a profound curiosity and a desire to learn continuously, aiming to build a career in investment management grounded in rigorous, research-based analysis.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/YIYANG-LU.jpg"/>
         <h3 class="team-member-name">Louis LU Yiyang</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
         <p class="team-member-description">Louis LU Yiyang is a BEcon&Fin student with a double major in computer science. He is a part of CIM data analysis team. As a junior portfolio manager, he is mainly reponsible for investment of financials industry. Passionate about portfolio management and technology‑driven investing, he hopes to apply his analytical abilitie to real-world investment,   contributing to the CIM group's performances.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Tiffany-Zhang.jpeg"/>
+        <h3 class="team-member-name">Tiffany ZHANG Difei</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Industrials</h4>
+        <p class="team-member-description">Tiffany Zhang, a FinTech student at the University of Hong Kong and a Junior Portfolio Manager at CIM, is dedicated to the industrials industry. Functionally focused on research, she thrives on deep analytical tasks to uncover investment opportunities and support portfolio strategy. She is driven by a profound curiosity and a desire to learn continuously, aiming to build a career in investment management grounded in rigorous, research-based analysis.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -39,6 +39,23 @@
         <p class="team-member-description">Lucy Zhou is an Economics and Finance student at the University of Hong Kong. As a junior portfolio manager at CIM, she is eager to learn how to conduct in-depth analysis of the stock market and enhance her investment management skills. Lucy is now a part of the research team and is also responsible for tracking industrial stocks. She is willing to integrate her knowledge of economics and finance with real-world stock market movements to contribute to the team, sharing her insights into the stock market and learning from others’ unique and profound perspectives.</p>
         <div class="team-member-pad"></div>
     </div>
+    <div class="team-member">
+         <img class="team-member-pfp" src="../../img/past-members-pic/Vicky-Huang.jpg"/>
+         <h3 class="team-member-name">Vicky HUANG Lihan</h3>
+         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2> 
+         <h4 class="team-member-group">Industry Group: Utilities</h4>
+         <p class="team-member-description">Huang Lihan is a dedicated BBA student specializing in Finance, with an interest in developing practical expertise in equity portfolio management and in-depth market analysis. Equipped with a solid foundation in business and finance, she aims to seamlessly apply academic insights to real-world investment scenarios. Through hands-on experience as a junior portfolio manager, Huang Lihan is committed to refining her analytical skills and deepening her understanding of managing diversified investment portfolios.</p>
+         <div class="team-member-pad"></div>
+     </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/William-Zhang.png"/>
+        <h3 class="team-member-name">William ZHANG Jiahua</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Real Estate</h4>
+        <p class="team-member-description">William is currently a year one Quantitative Finance student at the University of Hong Kong. He is a junior portfolio manager in the research group, developing his research skills, with an interest in understanding the US stock market. William also aspires to practice portfolio risk management skills in his industry group, real estate, while exploring different investment tools such as derivatives and funds. With these hands-on experiences, he hopes to contribute to CIM by providing useful research insights shaped by his ability to tell a meaningful story from numbers and data.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    
  </div>
 
 ## Joined Academic Year 2024-25
