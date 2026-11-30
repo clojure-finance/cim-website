@@ -79,7 +79,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Kelvin-Yue.jpg"/>
         <h3 class="team-member-name">Kelvin YUE Hohin</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member 2025-26</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <p class="team-member-description">Kelvin Yue is a student pursuing Economics & Finance at HKU. By joining CIM, he aims to develop a comprehensive understanding of various industries and make well-informed investment decisions through collaboration. His investment approach is grounded in meticulous research, analyzing companies' operations, macro-environment, fundamentals, and technicals. Committed to continuous learning, Kelvin strives to stay ahead in the ever-evolving world of finance.</p>
         <div class="team-member-pad"></div>

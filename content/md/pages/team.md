@@ -41,22 +41,40 @@
         <p class="team-member-description">Deng Jiahui is an economics and finance student with a strong interest in macro investing, portfolio management, and multi-asset allocation. She gains practical experience as a senior portfolio manager at CIM and through her own A-share investments. Her goal is to continuously integrate academic learning with hands-on practice to enhance her analytical and investment capabilities.</p>
         <div class="team-member-pad"></div>
     </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Rishabh-Khanna.jpeg"/>
+        <h3 class="team-member-name">Rishabh KHANNA</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Head of Data Analysis 2026-27</h2>
+        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
+        <p class="team-member-description">Rishabh Khanna is currently a Quantitative Finance student, driven by his passion and commitment towards gaining knowledge and creating consequential change. In his role as a Senior Portfolio Manager specialising in Materials Industry investment, he has built skills in monitoring industry fluctuations and applying fundamental and technical analysis to predict stock trends. As the Department Head of the Data Analysis Team, he hopes to work alongside like-minded peers to gain market experience and gain further strength working with specialised methodologies and programming to deduce market movements and optimise data-backed responses to take full advantage of investment opportunities.</p>
+        <div class="team-member-pad"></div>
+    </div>
      <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Aryan-Gupta-Manchanda.jpg"/>
         <h3 class="team-member-name">Aryan GUPTA MANCHANDA</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Data Analysis 2026-27</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Aryan is an Economics and Finance student. His interest in the intersection of financial markets and data motivated him to join CIM, an interdisciplinary approach to finance and analytics. As a member of the Data Analysis team, he applies data-driven methods and financial analysis to real-world problems, further developing both his analytical and financial understanding.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Rishabh-Khanna.jpeg"/>
-        <h3 class="team-member-name">Rishabh KHANNA</h3>
+        <img class="team-member-pfp" src="../../img/team-members-pic/Cici-Wang.jpg"/>
+        <h3 class="team-member-name">Cici WANG Siqi</h3>
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Rishabh Khanna is currently a Quantitative Finance student, driven by his passion and commitment towards gaining knowledge and creating consequential change. In his role as a Senior Portfolio Manager specialising in Materials Industry investment, he has built skills in monitoring industry fluctuations and applying fundamental and technical analysis to predict stock trends. As the Department Head of the Data Analysis Team, he hopes to work alongside like-minded peers to gain market experience and gain further strength working with specialised methodologies and programming to deduce market movements and optimise data-backed responses to take full advantage of investment opportunities.</p>
+        <p class="team-member-description">Cici is a student majoring in Economics and Finance at the University of Hong Kong, with a keen interest in financial analysis and investment. With an interdisciplinary background in business and computer science, and as a junior portfolio manager and a member in the data analysis team, she is interested in using programming and data analyzing skills to facilitate investment decision making and to gain insight into the developing new investment strategies.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Sophie-Ng.jpg"/>
+        <h3 class="team-member-name">Sophie NG Shui Yee</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
+        <p class="team-member-description">Sophie is a student double-majoring in Bachelor of Business Administration (International Business and Global Management) and Finance at the University of Hong Kong. Passionate about investments, Sophie has gained hands-on experience in M&A research analysis and stock trading through working at a brokerage firm. With a strong analytical and research background, Sophie is particularly interested in honing her skills on data analysis with Python and building different financial models to make more rational financial investments through quantitative means in the CIM.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -87,15 +105,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Sophie-Ng.jpg"/>
-        <h3 class="team-member-name">Sophie NG Shui Yee</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Sophie is a student double-majoring in Bachelor of Business Administration (International Business and Global Management) and Finance at the University of Hong Kong. Passionate about investments, Sophie has gained hands-on experience in M&A research analysis and stock trading through working at a brokerage firm. With a strong analytical and research background, Sophie is particularly interested in honing her skills on data analysis with Python and building different financial models to make more rational financial investments through quantitative means in the CIM.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Josephine-Christanty.jpg"/>
         <h3 class="team-member-name">Josephine Marcela CHRISTANTY</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -111,15 +120,6 @@
         <h4 class="team-member-group">Industry Group: Real Estate</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Jason Lin is a Fintech and Finance double major student at HKU. He is a junior portfolio manager in the data analysis group who specialises in real estate. By joining CIM, he hopes to broaden his understanding of diverse asset classes and sharpen his analytical skills through exposure to real‑world investment strategies. Jason aims to leverage this experience to enhance his portfolio management capabilities and contribute meaningfully to the team’s research and decision‑making processes.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Cici-Wang.jpg"/>
-        <h3 class="team-member-name">Cici WANG Siqi</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Cici is a student majoring in Economics and Finance at the University of Hong Kong, with a keen interest in financial analysis and investment. With an interdisciplinary background in business and computer science, and as a junior portfolio manager and a member in the data analysis team, she is interested in using programming and data analyzing skills to facilitate investment decision making and to gain insight into the developing new investment strategies.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -293,7 +293,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Nicholas-Fedlim.jpg"/>
         <h3 class="team-member-name">Nicholas FEDLIM</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Head of Web Development 2026-27</h2>
         <h4 class="team-member-group">Industry Group: Healthcare</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Nicholas Fedlim, a Data Science student pursuing a double major in Finance, is passionate about acquiring practical skills in stock portfolio management. As a Senior Portfolio Manager in CIM, he aims to bridge his theoretical knowledge with real-world investment scenarios. He further supports this data-driven mission on the Web Development team, where he applies his programming skills to maintain and enhance the CIM’s digital platforms. He is committed to bridging his technical expertise with financial awareness to contribute to the team's analytical rigor. </p>
@@ -302,7 +302,7 @@
      <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Sumon-Myat.jpg"/>
         <h3 class="team-member-name">Hannah MYAT Su Mon</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Web Development 2026-27</h2>
         <h4 class="team-member-group">Industry Group: Real Estate</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Hannah is pursuing a Bachelor of Engineering in Computer Science. With a strong interest in both technology and finance, she aims to apply her engineering and programming skills to data-driven financial analysis and investment. Currently serving as a junior portfolio manager and a member of web development team at CIM, she aims to broaden her understanding of finance, strengthen her analytical mindset, and gain practical experience in both investment and web development. </p>
@@ -390,7 +390,7 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/content/img/team-members-pic/Daniel-Deng-Yuan.jpg"/>
+        <img class="team-member-pfp" src="../../img/team-members-pic/Daniel-Deng-Yuan.jpg"/>
         <h3 class="team-member-name">Daniel Deng Yuan</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
@@ -414,9 +414,36 @@
 
 <div class="our-team">
     <div class="team-member">
+          <img class="team-member-pfp" src="../../img/team-members-pic/Jacky-Lui.jpg"/>
+          <h3 class="team-member-name">Jackie LUI Ching Ho</h3>
+          <h2 class="team-member-position">Senior Portfolio Manager, Head of Research 2026-27</h2>
+          <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
+          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
+          <p class="team-member-description">Jackie is an Accounting and Finance student who is passionate about investing and portfolio management. As Senior Portfolio Manager at CIM, he manages a consumer discretionary equity portfolio through in-depth fundamental and macro analysis. As Research Head, he leads the research team, reviewing weekly market news and investment insights and providing feedback to junior researchers to strengthen their quality. Combining hands-on portfolio management with research leadership, Jackie is well prepared for a career in the finance industry.</p>
+          <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Arman-Abilkassym.jpg"/>
+        <h3 class="team-member-name">Arman ABILKASSYM</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Research 2026-27</h2>
+        <h4 class="team-member-group">Industry Group: Industrials</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
+        <p class="team-member-description">Arman Abilkassym, a first-year Economics and Finance student, is actively pursuing his passion for investments as a Senior Portfolio Manager at CIM. He is keenly focused on bridging the gap between theoretical finance and practical application. By analyzing market trends, evaluating potential assets, and assisting in the management of investment portfolios, Arman is rapidly acquiring the skills and insights necessary for a successful career in financial markets.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Emilie-Pou.jpg"/>
+        <h3 class="team-member-name">Emilie POU Ho Yuet</h3>
+        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h4 class="team-member-group">Industry Group: Financials</h4>
+        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
+        <p class="team-member-description">Emilie is a motivated student taking the BBA(Law)&LLB double-degree program. She is interested in investment management and passionate to learn about the financial market. As a member of the research team, she is also constantly following news and trends in finance, as well as learning to be a better investor and portfolio manager.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Ka-Ying-Mabel-Lok.jpg"/>
         <h3 class="team-member-name">Mabel LOK Ka Ying</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Mabel is currently majoring in Asset Management and Private Banking, eager to explore the finance industry, with profolio management being a main focus.  By facing real-life market scenarios, she hopes to gain practical experience in researching and applying various investment strategies, and collect insights in investing in different industries on the stock market.</p>
@@ -447,15 +474,6 @@
         <h4 class="team-member-group">Industry Group: Real Estate</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">William is currently a year one Quantitative Finance student at the University of Hong Kong. He is a junior portfolio manager in the research group, developing his research skills, with an interest in understanding the US stock market. William also aspires to practice portfolio risk management skills in his industry group, real estate, while exploring different investment tools such as derivatives and funds. With these hands-on experiences, he hopes to contribute to CIM by providing useful research insights shaped by his ability to tell a meaningful story from numbers and data.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Emilie-Pou.jpg"/>
-        <h3 class="team-member-name">Emilie POU Ho Yuet</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Financials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Emilie is a motivated student taking the BBA(Law)&LLB double-degree program. She is interested in investment management and passionate to learn about the financial market. As a member of the research team, she is also constantly following news and trends in finance, as well as learning to be a better investor and portfolio manager.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -503,15 +521,6 @@
          <p class="team-member-description">Huang Lihan is a dedicated BBA student specializing in Finance, with an interest in developing practical expertise in equity portfolio management and in-depth market analysis. Equipped with a solid foundation in business and finance, she aims to seamlessly apply academic insights to real-world investment scenarios. Through hands-on experience as a junior portfolio manager, Huang Lihan is committed to refining her analytical skills and deepening her understanding of managing diversified investment portfolios.</p>
          <div class="team-member-pad"></div>
      </div>
-     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Arman-Abilkassym.jpg"/>
-        <h3 class="team-member-name">Arman ABILKASSYM</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Arman Abilkassym, a first-year Economics and Finance student, is actively pursuing his passion for investments as a Junior Portfolio Manager at CIM. He is keenly focused on bridging the gap between theoretical finance and practical application. By analyzing market trends, evaluating potential assets, and assisting in the management of investment portfolios, Arman is rapidly acquiring the skills and insights necessary for a successful career in financial markets.</p>
-        <div class="team-member-pad"></div>
-    </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Matthew-Szeto.jpeg"/>
         <h3 class="team-member-name">Matthew SZE-TO Chun Yin</h3>
@@ -546,15 +555,6 @@
           <h4 class="team-member-group">Industry Group: Financials</h4>
           <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
           <p class="team-member-description">Liu Haolin, Diana, a HKU BBA student major in Finance, is currently a Junior Portfolio Manager in the Research Team at the Center of Investment Management. She is interested in exploring how data and market trends shape investment decisions. By analyzing company fundamentals and economic indicators, she aims to develop a clearer understanding of portfolio construction and risk management. Through teamwork and research practice, she continues to strengthen her analytical mindset and interest in investment management.</p>
-          <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Jacky-Lui.jpg"/>
-          <h3 class="team-member-name">Jackie LUI Ching Ho</h3>
-          <h2 class="team-member-position">Senior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">Jackie is an Accounting and Finance student who is passionate about investing and portfolio management. As Senior Portfolio Manager at CIM, he manages a consumer discretionary equity portfolio through in-depth fundamental and macro analysis. As Research Head, he leads the research team, reviewing weekly market news and investment insights and providing feedback to junior researchers to strengthen their quality. Combining hands-on portfolio management with research leadership, Jackie is well prepared for a career in the finance industry.</p>
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -630,7 +630,7 @@
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/content/img/team-members-pic/Rebant-PATODI.jpeg"/>
+          <img class="team-member-pfp" src="../../img/team-members-pic/Rebant-PATODI.jpeg"/>
           <h3 class="team-member-name">Rebant PATODI </h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Healthcare</h4>
@@ -639,7 +639,7 @@
           <div class="team-member-pad"></div>
     </div> 
     <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/content/img/team-members-pic/Nicholas-Nathanael-LAURENT.png"/>
+          <img class="team-member-pfp" src="../../img/team-members-pic/Nicholas-Nathanael-LAURENT.png"/>
           <h3 class="team-member-name">Nicholas Nathanael LAURENT </h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Materials</h4>
