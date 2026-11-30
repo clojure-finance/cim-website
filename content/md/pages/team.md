@@ -24,24 +24,6 @@
 
 <div class="our-team">
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Sophia-Cheng.jpg"/>
-        <h3 class="team-member-name">Sophia CHENG Ka Ki</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Energy</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Sophia is a Data Science student pursuing a second major in Finance. She is committed to exploring financial markets and investment management through a data-driven and analytical approach. Her interests lie in developing quantitative research skills and utilizing machine learning techniques to generate investment insights and optimize portfolio performance.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Selina-Deng.jpg"/>
-        <h3 class="team-member-name">Selina DENG Jiahui</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2024-25</h4>
-        <p class="team-member-description">Deng Jiahui is an economics and finance student with a strong interest in macro investing, portfolio management, and multi-asset allocation. She gains practical experience as a senior portfolio manager at CIM and through her own A-share investments. Her goal is to continuously integrate academic learning with hands-on practice to enhance her analytical and investment capabilities.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Rishabh-Khanna.jpeg"/>
         <h3 class="team-member-name">Rishabh KHANNA</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Head of Data Analysis 2026-27</h2>
@@ -75,15 +57,6 @@
         <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Sophie is a student double-majoring in Bachelor of Business Administration (International Business and Global Management) and Finance at the University of Hong Kong. Passionate about investments, Sophie has gained hands-on experience in M&A research analysis and stock trading through working at a brokerage firm. With a strong analytical and research background, Sophie is particularly interested in honing her skills on data analysis with Python and building different financial models to make more rational financial investments through quantitative means in the CIM.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/YIYANG-LU.jpg"/>
-        <h3 class="team-member-name">Louis LU Yiyang</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Financials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Louis LU Yiyang is a BEcon&Fin student with a double major in computer science. He is a part of CIM data analysis team. As a junior portfolio manager, he is mainly reponsible for investment of financials industry. Passionate about portfolio management and technology‑driven investing, he hopes to apply his analytical abilitie to real-world investment,   contributing to the CIM group's performances.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -485,15 +458,6 @@
         <p class="team-member-description">Adrian Ping is a BBA student majoring in Finance. He specializes in equity research and data-driven investment analysis, with experience developing investment theses, building financial models, and synthesizing insights from dynamic market data. He has led multiple research and consulting projects, demonstrating strong analytical rigor and the ability to integrate qualitative judgment with quantitative validation. Curious and intellectually driven, he continuously deepens his market understanding and refines disciplined research frameworks to support disciplined portfolio decisions.</p>
         <div class="team-member-pad"></div>
      </div>
-     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Lucy-Zhou.jpeg"/>
-        <h3 class="team-member-name">Lucy ZHOU Zihan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Lucy Zhou is an Economics and Finance student at the University of Hong Kong. As a junior portfolio manager at CIM, she is eager to learn how to conduct in-depth analysis of the stock market and enhance her investment management skills. Lucy is now a part of the research team and is also responsible for tracking industrial stocks. She is willing to integrate her knowledge of economics and finance with real-world stock market movements to contribute to the team, sharing her insights into the stock market and learning from others’ unique and profound perspectives.</p>
-        <div class="team-member-pad"></div>
-      </div>
       <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/April-Wang.JPG"/>
         <h3 class="team-member-name">April WANG Chang</h3>
