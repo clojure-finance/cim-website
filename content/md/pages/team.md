@@ -123,15 +123,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Rebecca-Li.jpg"/>
-        <h3 class="team-member-name">Rebecca LI Jiarui</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Materials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Rebecca LI Jiarui is an Accounting and Finance student at the University of Hong Kong and a member of the Data Analysis Team at CIM. Serving as a Junior Portfolio Manager, she is deeply enthusiastic about investment management. Through this program, she aims to develop highly practical skills in data analytics to formulate strategic investment recommendations, as well as to build up her collaborative abilities and teamwork within a professional setting. </p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Sophie-Ng.jpg"/>
         <h3 class="team-member-name">Sophie NG Shui Yee</h3>
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
@@ -539,15 +530,6 @@
         <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Adrian Ping is a BBA student majoring in Finance. He specializes in equity research and data-driven investment analysis, with experience developing investment theses, building financial models, and synthesizing insights from dynamic market data. He has led multiple research and consulting projects, demonstrating strong analytical rigor and the ability to integrate qualitative judgment with quantitative validation. Curious and intellectually driven, he continuously deepens his market understanding and refines disciplined research frameworks to support disciplined portfolio decisions.</p>
-        <div class="team-member-pad"></div>
-     </div>
-     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Tiffany-Zhang.jpeg"/>
-        <h3 class="team-member-name">Tiffany ZHANG Difei</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Tiffany Zhang, a FinTech student at the University of Hong Kong and a Junior Portfolio Manager at CIM, is dedicated to the industrials industry. Functionally focused on research, she thrives on deep analytical tasks to uncover investment opportunities and support portfolio strategy. She is driven by a profound curiosity and a desire to learn continuously, aiming to build a career in investment management grounded in rigorous, research-based analysis.</p>
         <div class="team-member-pad"></div>
      </div>
      <div class="team-member">

@@ -4,6 +4,27 @@
 :navbar? true
 :to-root "../.."}
 
+## Joined Academic Year 2025-26
+
+<div class="our-team">
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Rebecca-Li.jpg"/>
+        <h3 class="team-member-name">Rebecca LI Jiarui</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Materials</h4>
+        <p class="team-member-description">Rebecca LI Jiarui is an Accounting and Finance student at the University of Hong Kong and a member of the Data Analysis Team at CIM. Serving as a Junior Portfolio Manager, she is deeply enthusiastic about investment management. Through this program, she aims to develop highly practical skills in data analytics to formulate strategic investment recommendations, as well as to build up her collaborative abilities and teamwork within a professional setting. </p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/team-members-pic/Tiffany-Zhang.jpeg"/>
+        <h3 class="team-member-name">Tiffany ZHANG Difei</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Industrials</h4>
+        <p class="team-member-description">Tiffany Zhang, a FinTech student at the University of Hong Kong and a Junior Portfolio Manager at CIM, is dedicated to the industrials industry. Functionally focused on research, she thrives on deep analytical tasks to uncover investment opportunities and support portfolio strategy. She is driven by a profound curiosity and a desire to learn continuously, aiming to build a career in investment management grounded in rigorous, research-based analysis.</p>
+        <div class="team-member-pad"></div>
+    </div>
+</div>
+
 ## Joined Academic Year 2024-25
 
 <div class="our-team">
