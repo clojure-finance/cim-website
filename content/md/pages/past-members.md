@@ -335,7 +335,7 @@
       <div class="team-member">
          <img class="team-member-pfp" src="../../img/past-members-pic/Fan-Rongshuo.JPG"/>
          <h3 class="team-member-name">David FAN Rongshuo</h3>
-         <h2 class="team-member-position">Senior Portfolio Manager</h2>
+         <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
          <h4 class="team-member-group">Industry Group: Financials</h4>
          <p class="team-member-description">David FAN Rongshuo was a senior portfolio manager in CIM, he is a student. David is interested in both traditional and quantitative trading. He's into macro trading, taking macro events and companies’ announcements into consideration. Besides, David is also interested in momentum trading as well, seeking the optimal moment to “get on the boat” and “get off at the proper time”.</p>
          <div class="team-member-pad"></div>
@@ -343,7 +343,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Cindy-Tang.jpg"/>
         <h3 class="team-member-name">Cindy TANG Xin</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <p class="team-member-description">Cindy Tang is a student double-majoring in Economics and Finance and AMPB. She joined CIM because of her interest in investment and asset management. Cindy enjoys analyzing market trends, managing portfolios, and designing macro investment strategies. She’s eager to learn more about using programming to analyze data since digitization is the trend in the financial industry.</p>
         <div class="team-member-pad"></div>
@@ -351,7 +351,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Elvis-Lui.jpg"/>
         <h3 class="team-member-name">Elvis LUI Yu On</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <p class="team-member-description">Elvis is a highly motivated and driven second-year student with a passion for technology and finance. With majors in Systems Analytics and AMPB, he possesses a comprehensive knowledge of the intersection between technology and business value. He has traded cryptocurrencies and US stocks since 2020 and is currently exploring opportunities in the Hong Kong and China shares market.</p>
         <div class="team-member-pad"></div>
