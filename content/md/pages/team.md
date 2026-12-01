@@ -336,15 +336,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/David-Lu.jpeg"/>
-        <h3 class="team-member-name">David LU Chun Sen</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Energy</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-        <p class="team-member-description">David Lu is a first-year student majoring in Applied Artificial Intelligence at the University of Hong Kong. He is interested in the intersection of technology and finance, particularly how AI and data analysis can support investment research. Through CIM, he aims to develop his skills in equity research, portfolio management and risk analysis. He looks forward to learning from fellow members and contributing to the team’s research and investment discussions.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Maggie-Zheng.png"/>
         <h3 class="team-member-name">Maggie ZHENG Xueyue</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
