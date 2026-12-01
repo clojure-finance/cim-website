@@ -24,6 +24,14 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Patrick-Tsang.jpeg"/>
+        <h3 class="team-member-name">Patrick TSANG Chun Shing</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Real Estate</h4>
+        <p class="team-member-description">Patrick is a Quantitative Finance student with a strong passion for investing and financial analysis. As a member of the Data Analysis Team at CIM, he is focused on developing his skills in data-driven research and equity valuation. With a keen interest in quantitative modeling and portfolio construction, he aims to apply rigorous analytical techniques to uncover investment opportunities. Through collaborative learning and hands-on experience, he strives to deepen his understanding of financial markets and contribute meaningfully to the team’s investment strategies.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Tiffany-Zhang.jpeg"/>
         <h3 class="team-member-name">Tiffany ZHANG Difei</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
@@ -78,6 +86,14 @@
           <h4 class="team-member-group">Industry Group: Healthcare</h4>
           <p class="team-member-description">He Xu Doraa is an Economics and Finance student with a strong passion for the stock market and investment strategy. Her quantitative analysis skill is honed by a minor in mathematics and a research analyst internship. As the junior portfolio manager of the healthcare group, she is eager to leverage her rigorous financial acumen and analytical skills to identify and evaluate investment opportunities.</p>
           <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Molly-Liu.jpg"/>
+        <h3 class="team-member-name">Molly LIU Litong</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Technology</h4>
+        <p class="team-member-description">Molly is a sophomore majoring in Quantitative Finance, whose passion lies in industry research and stock pitching. She has set a clear career goal of pursuing a role in investment banking. Leveraging an interdisciplinary background spanning Mathematics, Programming, Statistics, and Finance, she is actively honing practical skills critical to her target field, including data analysis, rigorous stock pitching, and other core competencies for financial markets.</p>
+        <div class="team-member-pad"></div>
     </div>
     
  </div>

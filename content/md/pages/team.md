@@ -96,15 +96,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Patrick-Tsang.jpeg"/>
-        <h3 class="team-member-name">Patrick TSANG Chun Shing</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Real Estate</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Patrick is a Quantitative Finance student with a strong passion for investing and financial analysis. As a member of the Data Analysis Team at CIM, he is focused on developing his skills in data-driven research and equity valuation. With a keen interest in quantitative modeling and portfolio construction, he aims to apply rigorous analytical techniques to uncover investment opportunities. Through collaborative learning and hands-on experience, he strives to deepen his understanding of financial markets and contribute meaningfully to the team’s investment strategies.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Kitty-Ye.png"/>
           <h3 class="team-member-name">Kitty YE Yingqi</h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -466,15 +457,6 @@
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Sze-to Chun Yin is a student taking the business administration and law. Matthew joined CIM as a junior portfolio manager, aiming to learn more about world markets and investment. He is now responsible for managing portfolios, mostly for the technological industry. He is also part of the research group, constantly studying market trends and industries. Matthew hopes to be able to become a consistent contributor to gain more hands-on experience in investment.</p>
         <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Molly-Liu.jpg"/>
-          <h3 class="team-member-name">Molly LIU Litong</h3>
-          <h2 class="team-member-position">Junior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Technology</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">Molly is a sophomore majoring in Quantitative Finance, whose passion lies in industry research and stock pitching. She has set a clear career goal of pursuing a role in investment banking—an ambition supported by her strong academic foundation spanning Mathematics, Programming, Statistics, and Finance. Leveraging this interdisciplinary background, she is actively honing practical skills critical to her target field, including data analysis, rigorous stock pitching, and other core competencies for financial markets.</p>
-          <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Prisha-Singla.jpg"/>
