@@ -71,7 +71,6 @@
           <p class="team-member-description">Liu Haolin, Diana, a HKU BBA student major in Finance, is currently a Junior Portfolio Manager in the Research Team at the Center of Investment Management. She is interested in exploring how data and market trends shape investment decisions. By analyzing company fundamentals and economic indicators, she aims to develop a clearer understanding of portfolio construction and risk management. Through teamwork and research practice, she continues to strengthen her analytical mindset and interest in investment management.</p>
           <div class="team-member-pad"></div>
     </div>
-    </div>
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/past-members-pic/Doraa-He.jpg"/>
           <h3 class="team-member-name">Doraa HE Xu</h3>
@@ -80,6 +79,7 @@
           <p class="team-member-description">He Xu Doraa is an Economics and Finance student with a strong passion for the stock market and investment strategy. Her quantitative analysis skill is honed by a minor in mathematics and a research analyst internship. As the junior portfolio manager of the healthcare group, she is eager to leverage her rigorous financial acumen and analytical skills to identify and evaluate investment opportunities.</p>
           <div class="team-member-pad"></div>
     </div>
+    
  </div>
 
 ## Joined Academic Year 2024-25
