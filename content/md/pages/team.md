@@ -423,15 +423,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/DAI-Yingxi.jpg"/>
-        <h3 class="team-member-name">Daisy DAI Yingxi</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Healthcare</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Daisy DAI is a dedicated Accounting and Finance student driven by a strong passion for applying analytical skills to evaluate investment opportunities and assess corporate health. As a Junior Portfolio Manager of the Research Team, she demonstrates a keen eye for details when analysing complex financial data and is adept at performing rigorous financial modelling. Committed to continuous learning, Daisy excels at translating detailed financial information into actionable insights, aiming to make well-supported, data-driven decisions in a dynamic market environment and contribute a fresh, analytical perspective.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Cathy-Tam.jpg"/>
         <h3 class="team-member-name">Cathy TAM Tsz Ching</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -477,30 +468,12 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Doraa-He.jpg"/>
-          <h3 class="team-member-name">Doraa HE Xu</h3>
-          <h2 class="team-member-position">Junior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Healthcare</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">He Xu Doraa is an Economics and Finance student with a strong passion for the stock market and investment strategy. Her quantitative analysis skill is honed by a minor in mathematics and a research analyst internship. As the junior portfolio manager of the healthcare group, she is eager to leverage her rigorous financial acumen and analytical skills to identify and evaluate investment opportunities.</p>
-          <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Molly-Liu.jpg"/>
           <h3 class="team-member-name">Molly LIU Litong</h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Technology</h4>
           <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
           <p class="team-member-description">Molly is a sophomore majoring in Quantitative Finance, whose passion lies in industry research and stock pitching. She has set a clear career goal of pursuing a role in investment banking—an ambition supported by her strong academic foundation spanning Mathematics, Programming, Statistics, and Finance. Leveraging this interdisciplinary background, she is actively honing practical skills critical to her target field, including data analysis, rigorous stock pitching, and other core competencies for financial markets.</p>
-          <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Diana-Liu.jpg"/>
-          <h3 class="team-member-name">Diana LIU Haolin</h3>
-          <h2 class="team-member-position">Junior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Financials</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">Liu Haolin, Diana, a HKU BBA student major in Finance, is currently a Junior Portfolio Manager in the Research Team at the Center of Investment Management. She is interested in exploring how data and market trends shape investment decisions. By analyzing company fundamentals and economic indicators, she aims to develop a clearer understanding of portfolio construction and risk management. Through teamwork and research practice, she continues to strengthen her analytical mindset and interest in investment management.</p>
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
