@@ -69,15 +69,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Lena-Delafontenelle.jpg"/>
-        <h3 class="team-member-name">Lena Liv Emma DELAFONTENELLE</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Technology</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Lena is a student in the dual degree programme between Sciences Po Paris and the University of Hong Kong, majoring in Finance at HKU. She joined the Centre for Investment Management (CIM) because of her interest in investment management. At CIM, Lena has the opportunity to work on investment projects, manage portfolios, and deepen her understanding of investment strategies. Her aim as a junior portfolio manager is to learn more about financial markets, improve her market sense, and become more knowledgeable about investment strategies. She is eager to contribute to CIM with her skills and knowledge.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Josephine-Christanty.jpg"/>
         <h3 class="team-member-name">Josephine Marcela CHRISTANTY</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -103,15 +94,6 @@
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Patrick is a Quantitative Finance student with a strong passion for investing and financial analysis. As a member of the Data Analysis Team at CIM, he is focused on developing his skills in data-driven research and equity valuation. With a keen interest in quantitative modeling and portfolio construction, he aims to apply rigorous analytical techniques to uncover investment opportunities. Through collaborative learning and hands-on experience, he strives to deepen his understanding of financial markets and contribute meaningfully to the team’s investment strategies.</p>
         <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Kitty-Ye.png"/>
-          <h3 class="team-member-name">Kitty YE Yingqi</h3>
-          <h2 class="team-member-position">Junior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">Kitty Ye is a Junior Portfolio Manager in the Data Analysis team at CIM, currently majoring in Quantitative Finance. Passionate about applying quantitative models and computational methods to financial markets, she focuses on developing data-driven investment strategies to analyze trends and assess risks. By leveraging statistical techniques and programming, Kitty aims to enhance portfolio performance and deliver actionable insights to support the team’s strategic decision-making.</p>
-          <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Lucas-Yin.jpg"/>
@@ -438,15 +420,6 @@
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">April Wang Chang is a student majoring in Business Analytics at the University of Hong Kong. With hands-on experience in equity research and stock pitch competitions, she has developed a strong passion for investment and trading. Currently serving in the research function group at the Centre for Investment Management, she actively seeks to exchange insights with fellow members, deepen her industry knowledge, and refine her analytical skills through collaborative learning.</p>
-        <div class="team-member-pad"></div>
-      </div> 
-       <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Ling-Guo.JPG"/>
-        <h3 class="team-member-name">Ling GUO Yuling</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Utilities</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Guo Yuling is currently a BEcon & Fin student and a member of the Research Team at CIM. With a solid background in industry research and stock pitching, she has developed a strong interest and practical experience in asset allocation and portfolio management through her participation in various finance-focused summer camps. These experiences have not only honed her analytical and strategic thinking skills but also deepened her passion for the dynamic field of investment management. Guo Yuling is eager to continue exploring opportunities in portfolio management and is committed to applying her expertise to contribute meaningfully to the finance industry.</p>
         <div class="team-member-pad"></div>
       </div> 
     <div class="team-member">
