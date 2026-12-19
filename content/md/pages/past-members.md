@@ -32,11 +32,43 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Aryan-Arora.png"/>
+        <h3 class="team-member-name">Aryan ARORA</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Industrials</h4>
+        <p class="team-member-description">Aryan Arora is an undergraduate student majoring in Economics and Finance, with a strong passion for financial markets, investment strategy, and quantitative modeling. He serves as a Junior Portfolio Manager at CIM, where he applies analytical and research skills to support portfolio management initiatives. Fascinated by how data and economics drive real-world financial decisions, Aryan continually seeks to deepen his understanding of global markets and innovative financial solutions that create sustainable impact.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Lena-Delafontenelle.jpg"/>
+        <h3 class="team-member-name">Lena Liv Emma DELAFONTENELLE</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Technology</h4>
+        <p class="team-member-description">Lena is a student in the dual degree programme between Sciences Po Paris and the University of Hong Kong, majoring in Finance at HKU. She joined the Centre for Investment Management (CIM) because of her interest in investment management. At CIM, Lena has the opportunity to work on investment projects, manage portfolios, and deepen her understanding of investment strategies. Her aim as a junior portfolio manager is to learn more about financial markets, improve her market sense, and become more knowledgeable about investment strategies. She is eager to contribute to CIM with her skills and knowledge.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+          <img class="team-member-pfp" src="../../img/past-members-pic/Kitty-Ye.png"/>
+          <h3 class="team-member-name">Kitty YE Yingqi</h3>
+          <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
+          <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
+          <p class="team-member-description">Kitty Ye is a Junior Portfolio Manager in the Data Analysis team at CIM, currently majoring in Quantitative Finance. Passionate about applying quantitative models and computational methods to financial markets, she focuses on developing data-driven investment strategies to analyze trends and assess risks. By leveraging statistical techniques and programming, Kitty aims to enhance portfolio performance and deliver actionable insights to support the team’s strategic decision-making.</p>
+          <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Arya-Rajesh.jpeg"/>
         <h3 class="team-member-name">Arya RAJESH</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <p class="team-member-description">Arya is a double degree student pursuing Computer Engineering and Finance at the University of Hong Kong. She joined The Center for Investment Management to deepen her understanding of the markets and apply her skills in a real-world context. She is eager to learn more about fintech integration and data analysis in investment management while contributing her technical skills to support CIM and grow her abilities in a practical setting.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Carrie-Chan.jpeg"/>
+        <h3 class="team-member-name">Carrie CHAN Tsz Tung</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Energy</h4>
+        <p class="team-member-description">Carrie is currently a student majoring in Accounting and Finance at HKU. She joined CIM because of her keen interest in investment and her desire to explore more in the finance field. She is passionate about enhancing her investing skills and gaining practical experience in finance. Her eagerness to further understand investment strategies makes CIM an ideal fit for her aspirations. </p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -117,6 +149,22 @@
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Molly is a sophomore majoring in Quantitative Finance, whose passion lies in industry research and stock pitching. She has set a clear career goal of pursuing a role in investment banking. Leveraging an interdisciplinary background spanning Mathematics, Programming, Statistics, and Finance, she is actively honing practical skills critical to her target field, including data analysis, rigorous stock pitching, and other core competencies for financial markets.</p>
+        <div class="team-member-pad"></div>
+    </div>
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Ling-Guo.JPG"/>
+        <h3 class="team-member-name">Ling GUO Yuling</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Utilities</h4>
+        <p class="team-member-description">Guo Yuling is currently a BEcon & Fin student and a member of the Research Team at CIM. With a solid background in industry research and stock pitching, she has developed a strong interest and practical experience in asset allocation and portfolio management through her participation in various finance-focused summer camps. These experiences have not only honed her analytical and strategic thinking skills but also deepened her passion for the dynamic field of investment management. Guo Yuling is eager to continue exploring opportunities in portfolio management and is committed to applying her expertise to contribute meaningfully to the finance industry.</p>
+        <div class="team-member-pad"></div>
+    </div> 
+    <div class="team-member">
+        <img class="team-member-pfp" src="../../img/past-members-pic/Cathy-Tam.jpg"/>
+        <h3 class="team-member-name">Cathy TAM Tsz Ching</h3>
+        <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
+        <h4 class="team-member-group">Industry Group: Telecommunications</h4>
+        <p class="team-member-description">Cathy is a BBA (IBGM) student at the University of Hong Kong. She oversees the Telecommunications portfolio and works closely with peers to conduct weekly analyses of the telecommunications market and stock trends. In addition, as a dedicated member of the Research Team, she is actively expanding her skills and knowledge in stock analysis, equity research and report writting. </p>
         <div class="team-member-pad"></div>
     </div>
     
