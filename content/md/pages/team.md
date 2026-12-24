@@ -60,33 +60,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Josephine-Christanty.jpg"/>
-        <h3 class="team-member-name">Josephine Marcela CHRISTANTY</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Technology</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Cella is an Asset Management and Private Banking student pursuing a second major in Global and Area Studies. Serving as a junior portfolio manager in the data analysis group, she hopes to deepen her financial knowledge and develop the analytical abilities needed to perform better trades and investments.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Jason-Lin.jpeg"/>
-        <h3 class="team-member-name">Jason LIN Shu Kuen</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Real Estate</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Jason Lin is a Fintech and Finance double major student at HKU. He is a junior portfolio manager in the data analysis group who specialises in real estate. By joining CIM, he hopes to broaden his understanding of diverse asset classes and sharpen his analytical skills through exposure to real‑world investment strategies. Jason aims to leverage this experience to enhance his portfolio management capabilities and contribute meaningfully to the team’s research and decision‑making processes.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Lucas-Yin.jpg"/>
-          <h3 class="team-member-name">Lukas YIN Yat</h3>
-          <h2 class="team-member-position">Junior Portfolio Manager</h2>
-          <h4 class="team-member-group">Industry Group: Materials</h4>
-          <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-          <p class="team-member-description">Lukas is currently pursuing EDI, Law, and Economics at HKU. He is now a junior portfolio manager in the materials sector and a member of the data analytics team. He is passionate about finance with a solid foundation in various disciplines and looks forward to crafting investment approaches aided by data and analytical instruments. By being a part of CIM, he seeks to build a keener market awareness and execute more strategic trades.</p>
-          <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Esther-Tung.JPG"/>
           <h3 class="team-member-name">Esther OR Yuet Tung</h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -246,15 +219,6 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Henry-Li.jpg"/>
-        <h3 class="team-member-name">Henry LI Yan Heng</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Telecommunications</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Henry is a student pursuing a Bachelor of Finance in Asset Management and Private Banking. He is a critical thinker who has a strong passion for problem-solving, the stock market and portfolio construction. With the aim of learning more about the financial markets and applying his theoretical knowledge to real-life scenarios, he joined CIM. </p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Cleo-Sunaryo.jpg"/>
         <h3 class="team-member-name">Cleo Audrea SUNARYO</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
@@ -357,15 +321,6 @@
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Mabel is currently majoring in Asset Management and Private Banking, eager to explore the finance industry, with profolio management being a main focus.  By facing real-life market scenarios, she hopes to gain practical experience in researching and applying various investment strategies, and collect insights in investing in different industries on the stock market.</p>
-        <div class="team-member-pad"></div>
-    </div>
-    <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Matthew-Szeto.jpeg"/>
-        <h3 class="team-member-name">Matthew SZE-TO Chun Yin</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager</h2>
-        <h4 class="team-member-group">Industry Group: Technology</h4>
-        <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Sze-to Chun Yin is a student taking the business administration and law. Matthew joined CIM as a junior portfolio manager, aiming to learn more about world markets and investment. He is now responsible for managing portfolios, mostly for the technological industry. He is also part of the research group, constantly studying market trends and industries. Matthew hopes to be able to become a consistent contributor to gain more hands-on experience in investment.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
