@@ -12,7 +12,7 @@
         <h3 class="team-member-name">Jason LIN Shu Kuen</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Real Estate</h4>
-        <p class="team-member-description">Jason Lin is a Fintech and Finance double major student at HKU. He is a junior portfolio manager in the data analysis group who specialises in real estate. By joining CIM, he hopes to broaden his understanding of diverse asset classes and sharpen his analytical skills through exposure to real‑world investment strategies. Jason aims to leverage this experience to enhance his portfolio management capabilities and contribute meaningfully to the team’s research and decision‑making processes.</p>
+        <p class="team-member-description">Jason Lin is a Fintech and Finance double major student at HKU. He is a junior portfolio manager in the data analysis group who specialises in real estate. By joining CIM, he hopes to broaden his understanding of diverse asset classes and sharpen his analytical skills through exposure to real-world investment strategies. Jason aims to leverage this experience to enhance his portfolio management capabilities and contribute meaningfully to the team's research and decision-making processes.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -44,7 +44,7 @@
         <h3 class="team-member-name">Louis LU Yiyang</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
-        <p class="team-member-description">Louis LU Yiyang is a BEcon&Fin student with a double major in computer science. He is a part of CIM data analysis team. As a junior portfolio manager, he is mainly reponsible for investment of financials industry. Passionate about portfolio management and technology‑driven investing, he hopes to apply his analytical abilitie to real-world investment,   contributing to the CIM group's performances.</p>
+        <p class="team-member-description">Louis LU Yiyang is a BEcon&Fin student with a double major in computer science. He is a part of CIM data analysis team. As a junior portfolio manager, he is mainly responsible for investment of financials industry. Passionate about portfolio management and technology-driven investing, he hopes to apply his analytical abilities to real-world investment,   contributing to the CIM group's performances.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -52,7 +52,7 @@
         <h3 class="team-member-name">Patrick TSANG Chun Shing</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Real Estate</h4>
-        <p class="team-member-description">Patrick is a Quantitative Finance student with a strong passion for investing and financial analysis. As a member of the Data Analysis Team at CIM, he is focused on developing his skills in data-driven research and equity valuation. With a keen interest in quantitative modeling and portfolio construction, he aims to apply rigorous analytical techniques to uncover investment opportunities. Through collaborative learning and hands-on experience, he strives to deepen his understanding of financial markets and contribute meaningfully to the team’s investment strategies.</p>
+        <p class="team-member-description">Patrick is a Quantitative Finance student with a strong passion for investing and financial analysis. As a member of the Data Analysis Team at CIM, he is focused on developing his skills in data-driven research and equity valuation. With a keen interest in quantitative modeling and portfolio construction, he aims to apply rigorous analytical techniques to uncover investment opportunities. Through collaborative learning and hands-on experience, he strives to deepen his understanding of financial markets and contribute meaningfully to the team's investment strategies.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -76,7 +76,7 @@
           <h3 class="team-member-name">Kitty YE Yingqi</h3>
           <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
           <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-          <p class="team-member-description">Kitty Ye is a Junior Portfolio Manager in the Data Analysis team at CIM, currently majoring in Quantitative Finance. Passionate about applying quantitative models and computational methods to financial markets, she focuses on developing data-driven investment strategies to analyze trends and assess risks. By leveraging statistical techniques and programming, Kitty aims to enhance portfolio performance and deliver actionable insights to support the team’s strategic decision-making.</p>
+          <p class="team-member-description">Kitty Ye is a Junior Portfolio Manager in the Data Analysis team at CIM, currently majoring in Quantitative Finance. Passionate about applying quantitative models and computational methods to financial markets, she focuses on developing data-driven investment strategies to analyze trends and assess risks. By leveraging statistical techniques and programming, Kitty aims to enhance portfolio performance and deliver actionable insights to support the team's strategic decision-making.</p>
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -140,7 +140,7 @@
         <h3 class="team-member-name">Lucy ZHOU Zihan</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <p class="team-member-description">Lucy Zhou is an Economics and Finance student at the University of Hong Kong. As a junior portfolio manager at CIM, she is eager to learn how to conduct in-depth analysis of the stock market and enhance her investment management skills. Lucy is now a part of the research team and is also responsible for tracking industrial stocks. She is willing to integrate her knowledge of economics and finance with real-world stock market movements to contribute to the team, sharing her insights into the stock market and learning from others’ unique and profound perspectives.</p>
+        <p class="team-member-description">Lucy Zhou is an Economics and Finance student at the University of Hong Kong. As a junior portfolio manager at CIM, she is eager to learn how to conduct in-depth analysis of the stock market and enhance her investment management skills. Lucy is now a part of the research team and is also responsible for tracking industrial stocks. She is willing to integrate her knowledge of economics and finance with real-world stock market movements to contribute to the team, sharing her insights into the stock market and learning from others' unique and profound perspectives.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -204,7 +204,7 @@
         <h3 class="team-member-name">Cathy TAM Tsz Ching</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
-        <p class="team-member-description">Cathy is a BBA (IBGM) student at the University of Hong Kong. She oversees the Telecommunications portfolio and works closely with peers to conduct weekly analyses of the telecommunications market and stock trends. In addition, as a dedicated member of the Research Team, she is actively expanding her skills and knowledge in stock analysis, equity research and report writting. </p>
+        <p class="team-member-description">Cathy is a BBA (IBGM) student at the University of Hong Kong. She oversees the Telecommunications portfolio and works closely with peers to conduct weekly analyses of the telecommunications market and stock trends. In addition, as a dedicated member of the Research Team, she is actively expanding her skills and knowledge in stock analysis, equity research and report writing. </p>
         <div class="team-member-pad"></div>
     </div>
     
@@ -447,7 +447,7 @@
          <h3 class="team-member-name">Jonathan CHEN Junliang</h3>
          <h2 class="team-member-position">Senior Portfolio Manager, Research Team Member</h2>
          <h4 class="team-member-group">Industry Group: Energy</h4>
-         <p class="team-member-description">Double majoring in Economics and Computer Science has equipped me with the ability to conduct in-depth macro fundamental analysis and a solid coding skill set. I am interesed in quantitative research, to combine financial insights with technical capabilities and analyze market trends from multiple perspectives and develop data-driven strategies for investment and financial analysis.</p>
+         <p class="team-member-description">Double majoring in Economics and Computer Science has equipped me with the ability to conduct in-depth macro fundamental analysis and a solid coding skill set. I am interested in quantitative research, to combine financial insights with technical capabilities and analyze market trends from multiple perspectives and develop data-driven strategies for investment and financial analysis.</p>
          <div class="team-member-pad"></div>
      </div>
      <div class="team-member">
@@ -542,7 +542,7 @@
         <img class="team-member-pfp" src="../../img/past-members-pic/Lin-Ronghan.jpg"/>
         <h3 class="team-member-name">Kevin LIN Ronghan</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Deputy Head of Data Analysis Team 2023-24</h2>
-        <h4 class="team-member-group">Industry Group: Technology</h4>  
+        <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Kevin Lin is the deputy leader in the Data Analysis Division of the CIM. He is a quantitative finance student with a double major in mathematics and a minor in computer science. His research ambitions are focused on advancing risk management strategies and developing innovative quantitative investment techniques.</p>
         <div class="team-member-pad"></div>
     </div>
@@ -551,7 +551,7 @@
         <h3 class="team-member-name">Peter LIU Hong Zhi</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
-        <p class="team-member-description">Liu Peter Hong Zhi is a BEng(DS&E) student who currently works as a junior portfolio manager at CIM. He is a member of the web development team and enjoys coding, particularly in the areas of data analysis, web development, and machine learning. Despite having limited experience, Liu Peter Hong Zhi is intrigued by the financial market and is eager to expand his knowledge and learn more about the finance industry. He is excited about the opportunity to gain experience in investment through CIM.</p>
+        <p class="team-member-description">Liu Peter Hong Zhi is a BEng(DS&E) student who currently works as a junior portfolio manager at CIM. He is a member of the web development team and enjoys coding, particularly in the areas of data analysis, web development, and machine learning. Despite having limited experience, he is intrigued by the financial market and is eager to expand his knowledge and learn more about the finance industry. He is excited about the opportunity to gain experience in investment through CIM.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -580,7 +580,7 @@
          <h3 class="team-member-name">David FAN Rongshuo</h3>
          <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
          <h4 class="team-member-group">Industry Group: Financials</h4>
-         <p class="team-member-description">David FAN Rongshuo was a senior portfolio manager in CIM, he is a student. David is interested in both traditional and quantitative trading. He's into macro trading, taking macro events and companies’ announcements into consideration. Besides, David is also interested in momentum trading as well, seeking the optimal moment to “get on the boat” and “get off at the proper time”.</p>
+         <p class="team-member-description">David FAN Rongshuo was a senior portfolio manager in CIM, he is a student. David is interested in both traditional and quantitative trading. He's into macro trading, taking macro events and companies' announcements into consideration. Besides, David is also interested in momentum trading as well, seeking the optimal moment to "get on the boat" and "get off at the proper time".</p>
          <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -588,7 +588,7 @@
         <h3 class="team-member-name">Cindy TANG Xin</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
-        <p class="team-member-description">Cindy Tang is a student double-majoring in Economics and Finance and AMPB. She joined CIM because of her interest in investment and asset management. Cindy enjoys analyzing market trends, managing portfolios, and designing macro investment strategies. She’s eager to learn more about using programming to analyze data since digitization is the trend in the financial industry.</p>
+        <p class="team-member-description">Cindy Tang is a student double-majoring in Economics and Finance and AMPB. She joined CIM because of her interest in investment and asset management. Cindy enjoys analyzing market trends, managing portfolios, and designing macro investment strategies. She's eager to learn more about using programming to analyze data since digitization is the trend in the financial industry.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">

@@ -119,7 +119,7 @@
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-        <p class="team-member-description">Yixuan is a BEng(AI&amp;DataSc) student at the University of Hong Kong. As a member of CIM’s Data Analysis Team, he is interested in applying analytical methods and programming skills to equity research. With a keen interest in asset management and the secondary market, Yixuan hopes to deepen their understanding of market dynamics, strengthen ability to interpret financial data, and develop a thoughtful, data-driven approach to identifying investment opportunities.</p>
+        <p class="team-member-description">Yixuan is a BEng(AI&amp;DataSc) student at the University of Hong Kong. As a member of CIM's Data Analysis Team, he is interested in applying analytical methods and programming skills to equity research. With a keen interest in asset management and the secondary market, Yixuan hopes to deepen their understanding of market dynamics, strengthen ability to interpret financial data, and develop a thoughtful, data-driven approach to identifying investment opportunities.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -206,7 +206,7 @@
         <h2 class="team-member-position">Senior Portfolio Manager, Head of Web Development 2026-27</h2>
         <h4 class="team-member-group">Industry Group: Healthcare</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Nicholas Fedlim, a Data Science student pursuing a double major in Finance, is passionate about acquiring practical skills in stock portfolio management. As a Senior Portfolio Manager in CIM, he aims to bridge his theoretical knowledge with real-world investment scenarios. He further supports this data-driven mission on the Web Development team, where he applies his programming skills to maintain and enhance the CIM’s digital platforms. He is committed to bridging his technical expertise with financial awareness to contribute to the team's analytical rigor. </p>
+        <p class="team-member-description">Nicholas Fedlim, a Data Science student pursuing a double major in Finance, is passionate about acquiring practical skills in stock portfolio management. As a Senior Portfolio Manager in CIM, he aims to bridge his theoretical knowledge with real-world investment scenarios. He further supports this data-driven mission on the Web Development team, where he applies his programming skills to maintain and enhance the CIM's digital platforms. He is committed to bridging his technical expertise with financial awareness to contribute to the team's analytical rigor. </p>
         <div class="team-member-pad"></div>
     </div>
      <div class="team-member">
@@ -233,7 +233,7 @@
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-        <p class="team-member-description">Akshay Thanipet Padmanabhan is a Computer Engineering student at the University of Hong Kong, pursuing a minor in Computational and Financial Mathematics. As a Junior Portfolio Manager in CIM’s Utilities Group, he is interested in applying quantitative methods and financial analysis to investment decisions. His experience building financial models and trading systems informs his approach to company and market research. At CIM, he aims to deepen his understanding of the utilities sector and contribute thoughtful investment insights. </p>
+        <p class="team-member-description">Akshay Thanipet Padmanabhan is a Computer Engineering student at the University of Hong Kong, pursuing a minor in Computational and Financial Mathematics. As a Junior Portfolio Manager in CIM's Utilities Group, he is interested in applying quantitative methods and financial analysis to investment decisions. His experience building financial models and trading systems informs his approach to company and market research. At CIM, he aims to deepen his understanding of the utilities sector and contribute thoughtful investment insights. </p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -269,7 +269,7 @@
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-        <p class="team-member-description">Daniel is a Year 2 Computer Engineering student at the University of Hong Kong with an interest in technology and financial markets. Through personal experience in stock trading and investing, he has developed an interest in combining fundamental research with data-driven methods to support investment decisions. As a Junior Portfolio Manager in CIM’s Telecommunications group and a member of the Web Development team, he hopes to contribute his programming skills to CIM’s digital platforms while gaining practical investment experience.</p>
+        <p class="team-member-description">Daniel is a Year 2 Computer Engineering student at the University of Hong Kong with an interest in technology and financial markets. Through personal experience in stock trading and investing, he has developed an interest in combining fundamental research with data-driven methods to support investment decisions. As a Junior Portfolio Manager in CIM's Telecommunications group and a member of the Web Development team, he hopes to contribute his programming skills to CIM's digital platforms while gaining practical investment experience.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -278,7 +278,7 @@
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-        <p class="team-member-description">Andrew is an AI &amp; Data Science student at the University of Hong Kong and a Junior Portfolio Manager in CIM’s Financials Industry Group. He focuses on combining fundamental research with data-driven analysis to evaluate financial sector stocks. Through CIM, Andrew hopes to sharpen his market intuition, apply machine learning and analytical tools to investment decisions, and build disciplined, systematic strategies for long-term portfolio management.</p>
+        <p class="team-member-description">Andrew is an AI &amp; Data Science student at the University of Hong Kong and a Junior Portfolio Manager in CIM's Financials Industry Group. He focuses on combining fundamental research with data-driven analysis to evaluate financial sector stocks. Through CIM, Andrew hopes to sharpen his market intuition, apply machine learning and analytical tools to investment decisions, and build disciplined, systematic strategies for long-term portfolio management.</p>
         <div class="team-member-pad"></div>
     </div>
 
@@ -320,7 +320,7 @@
         <h2 class="team-member-position">Senior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Materials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
-        <p class="team-member-description">Mabel is currently majoring in Asset Management and Private Banking, eager to explore the finance industry, with profolio management being a main focus.  By facing real-life market scenarios, she hopes to gain practical experience in researching and applying various investment strategies, and collect insights in investing in different industries on the stock market.</p>
+        <p class="team-member-description">Mabel is currently majoring in Asset Management and Private Banking, eager to explore the finance industry, with portfolio management being a main focus.  By facing real-life market scenarios, she hopes to gain practical experience in researching and applying various investment strategies, and collect insights in investing in different industries on the stock market.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
