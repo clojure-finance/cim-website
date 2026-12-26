@@ -24,7 +24,7 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-          <img class="team-member-pfp" src="../../img/team-members-pic/Lucas-Yin.jpg"/>
+          <img class="team-member-pfp" src="../../img/past-members-pic/Lucas-Yin.jpg"/>
           <h3 class="team-member-name">Lukas YIN Yat</h3>
           <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
           <h4 class="team-member-group">Industry Group: Materials</h4>
@@ -104,7 +104,7 @@
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
-        <img class="team-member-pfp" src="../../img/team-members-pic/Matthew-Szeto.jpeg"/>
+        <img class="team-member-pfp" src="../../img/past-members-pic/Matthew-Szeto.jpeg"/>
         <h3 class="team-member-name">Matthew SZE-TO Chun Yin</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>
