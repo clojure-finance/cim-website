@@ -229,7 +229,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Akshay-Padmanabhan.jpg"/>
-        <h3 class="team-member-name">Akshay THANIPET PADMANABHAN</h3>
+        <h3 class="team-member-name">Akshay (Ash) THANIPET PADMANABHAN</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
@@ -256,7 +256,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Ether-LIANG-jiacheng.jpeg"/>
-        <h3 class="team-member-name">Ether LIANG jiacheng</h3>
+        <h3 class="team-member-name">Ether LIANG Jiacheng</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Energy</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
@@ -265,7 +265,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Daniel-Deng-Yuan.jpg"/>
-        <h3 class="team-member-name">Daniel Deng Yuan</h3>
+        <h3 class="team-member-name">Daniel DENG Yuan</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
@@ -274,7 +274,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Andrew-Lukmantara.jpg"/>
-        <h3 class="team-member-name">Andrew Carsten LUKMANTARA</h3>
+        <h3 class="team-member-name">Andrew (Drew) Carsten LUKMANTARA</h3>
         <h2 class="team-member-position">Junior Portfolio Manager</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
@@ -370,7 +370,7 @@
     </div>
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Leo-Yang.jpg"/>
-          <h3 class="team-member-name">LEO YANG Fengming</h3>
+          <h3 class="team-member-name">Leo YANG Fengming</h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Healthcare</h4>
           <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
@@ -379,7 +379,7 @@
     </div>
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Estel-Wei.jpg"/>
-          <h3 class="team-member-name">Estel WEI Shu Xian</h3>
+          <h3 class="team-member-name">Estel WEI Shuxian</h3>
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Energy</h4>
           <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>

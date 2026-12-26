@@ -279,7 +279,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Yinsheng-Yang.JPG"/>
-        <h3 class="team-member-name">Yinsheng Yang</h3>
+        <h3 class="team-member-name">Vincent YANG Yinsheng</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <p class="team-member-description">Vincent Yang is a Bachelor of Business Administration (International Business and Global Management) student at the University of Hong Kong. Passionate about finance and investment, Vincent has gained hands-on experience in investment banking, ESG research, and private equity. He has developed skills in financial modelling, equity research, and market analysis, and is eager to apply these skills to contribute to the Centre for Investment Management. Vincent is particularly interested in exploring the intersection of technology and finance, as well as sustainable investment strategies. He looks forward to collaborating with peers and mentors to deepen his understanding of global markets and investment management.</p>
@@ -319,7 +319,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Chuck-Lam.JPG"/>
-        <h3 class="team-member-name">Chuck Lam Chak Yu</h3>
+        <h3 class="team-member-name">Chuck LAM Chak Yu</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
         <p class="team-member-description">Lam Chak Yu, Chuck. Chuck is a Student studying at the University of Hong Kong, double-majoring in Finance and Computer Science. With a strong blend of financial and technical expertise, Chuck has participated in various internships and case competitions. In CIM, he was in the telecommunications team and currently in the technology sector team, focusing on research. He is eager to expand his knowledge and learn more about trading. He is excited about the opportunity to gain experience in investment through CIM.</p>
@@ -420,7 +420,7 @@
     </div>
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Haley-Yap.jpg"/>
-        <h3 class="team-member-name">Haley Nicholas Aidden Gotan Yap</h3>
+        <h3 class="team-member-name">Haley Nicholas Aidden Gotan YAP</h3>
         <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Web Development 2024-25</h2>
         <h4 class="team-member-group">Industry Group: Utilities</h4>
         <p class="team-member-description">Haley Yap is a Economics and Finance student from the Philippines with a deep passion for the financial sector and investments in various opportunities, ranging from stocks, ETFs, cryptocurrencies, and much more.</p>
