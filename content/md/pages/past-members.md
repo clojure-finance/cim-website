@@ -541,7 +541,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/past-members-pic/Lin-Ronghan.jpg"/>
         <h3 class="team-member-name">Kevin LIN Ronghan</h3>
-        <h2 class="team-member-position">Junior Portfolio Manager, Deputy Head of Data Analysis Team 2023-24</h2>
+        <h2 class="team-member-position">Junior Portfolio Manager, Deputy Head of Data Analysis 2023-24</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>
         <p class="team-member-description">Kevin Lin is the deputy leader in the Data Analysis Division of the CIM. He is a quantitative finance student with a double major in mathematics and a minor in computer science. His research ambitions are focused on advancing risk management strategies and developing innovative quantitative investment techniques.</p>
         <div class="team-member-pad"></div>
