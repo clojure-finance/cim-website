@@ -1,5 +1,5 @@
 .hku {
-    background: linear-gradient(to top, var(--main-color), rgba(0, 0, 0, 0) 100%), url("/Dummy-Website-Test/img/hku.jpg"); 
+    background: linear-gradient(to top, var(--main-color), rgba(0, 0, 0, 0) 100%), url("../img/hku.jpg"); 
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;

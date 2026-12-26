@@ -10,7 +10,7 @@ This is the website for Center of Investment Management.
 ~$ clojure -X:serve
 ```
 
-Then access `localhost:3000/Dummy-Website-Test/index.html`
+Then access `localhost:3000/`
 
 To compile the website: use 
 ```
@@ -19,7 +19,7 @@ rm -rf public/ && lein clean && lein run
 
 ## Importants
 
-After building the webpage, copy the `.htaccess` file under `/public/` to `/public/Dummy-Website-Test/` to disable caching.
+The compiled site is written to `public/`; upload the contents of that folder to the root of the web server. To disable caching on the server, add the `.htaccess` file to `public/` after building.
 
 ## Useful materials
 

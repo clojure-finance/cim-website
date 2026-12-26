@@ -1,5 +1,3 @@
-const BLOG_PREFIX = "/Dummy-Website-Test";
-
 function setTheme(theme) {
     const themeStyleLink = document.getElementById('theme-style');
     const BLOG_PREFIX = themeStyleLink.getAttribute('href').split('/')[0] == ".."?"../../":"./";
