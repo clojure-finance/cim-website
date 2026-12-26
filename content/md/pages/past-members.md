@@ -445,7 +445,7 @@
     <div class="team-member">
          <img class="team-member-pfp" src="../../img/past-members-pic/Jonathan Chen.jpg"/>
          <h3 class="team-member-name">Jonathan CHEN Junliang</h3>
-         <h2 class="team-member-position">Senior Portfolio Manager, Research Team Member</h2>
+         <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Publicity 2023-24</h2>
          <h4 class="team-member-group">Industry Group: Energy</h4>
          <p class="team-member-description">Double majoring in Economics and Computer Science has equipped me with the ability to conduct in-depth macro fundamental analysis and a solid coding skill set. I am interested in quantitative research, to combine financial insights with technical capabilities and analyze market trends from multiple perspectives and develop data-driven strategies for investment and financial analysis.</p>
          <div class="team-member-pad"></div>
@@ -453,7 +453,7 @@
      <div class="team-member">
          <img class="team-member-pfp" src="../../img/past-members-pic/Dacian-Deng.jpeg"/>
          <h3 class="team-member-name">Dacian DENG Shen</h3>
-         <h2 class="team-member-position">Senior Portfolio Manager, Research Team Member</h2>
+         <h2 class="team-member-position">Senior Portfolio Manager, Head of Publicity 2023-24</h2>
          <h4 class="team-member-group">Industry Group: Energy</h4>
          <p class="team-member-description">DENG Shen Dacian is a BSc(QFin) student with a keen interest in equity investment. Having served as a senior portfolio manager at CIM, Shen is eager to enhance his understanding of equity investment through his association with CIM. Shen views CIM as an invaluable platform that offers him the opportunity to expand his knowledge in this field.</p>
          <div class="team-member-pad"></div>
