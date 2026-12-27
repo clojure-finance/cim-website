@@ -4,7 +4,7 @@
 :navbar? true
 :to-root "../.."}
 
-These reports are prepared by students for educational purposes only and do not constitute investment advice or a recommendation to buy or sell any securities. The views expressed on this platform are solely those of the individual authors and contributors and do not necessarily represent the official views or policies of CIM, its director, HKUBS (The University of Hong Kong Business School), or HKU (The University of Hong Kong).
+These reports are prepared by students for educational purposes only and do not constitute investment advice or a recommendation to buy or sell any securities. CIM does not manage real money; any portfolios or trades mentioned are paper trades. The views expressed on this platform are solely those of the individual authors and contributors and do not necessarily represent the official views or policies of CIM, its director, HKUBS (The University of Hong Kong Business School), or HKU (The University of Hong Kong). We make no warranties regarding the accuracy or completeness of the content, and readers rely on it at their own risk. See the [full disclaimer](../../pages-output/disclaimer/index.html).
 
 ## Headlines
 
