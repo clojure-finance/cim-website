@@ -84,7 +84,7 @@ _Written by Shiksha SRIVASTAVA_
 
 ### Hong Kong and Mainland China
 
-_Written by KONG Ce_
+_Written by Cyrus KONG Ce_
 
 #### Weekly Key Data:
 
@@ -234,7 +234,7 @@ The Energy Select Sector SPDR ETF (XLE) gained 5.42% for the week to $64.96, eve
 
 ### Hong Kong and Mainland China
 
-_Written by Norah YU Jin Nuo_
+_Written by Norah YU Jinnuo_
 
 #### Weekly Key Data:
 
