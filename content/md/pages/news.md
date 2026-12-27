@@ -22,30 +22,26 @@ _Written by Nicholas Nathanael LAURENT_
 2. Dow Jones Industrial Average: 48,147.33 (−8.02% weekly)
 3. Nasdaq Composite: 22,617.73 (−10.02% weekly)
 4. Russell 2000: 2,581.79 (−7.48% weekly)
-5. US 10-Year Treasury Yield: 4.92% (−23 basis points weekly)
+5. US 10-Year Treasury Yield: 4.92% (−23 bps weekly)
 
 #### Sector News:
 
-**Technology and Semiconductors:** Information technology was among the two weakest-performing S&P 500 sectors, alongside communication services. The PHLX Semiconductor Index plunged 17.10% over the week as investors questioned elevated valuations and the sustainability of debt-funded AI infrastructure spending. Concerns over financing conditions and tighter restrictions on advanced semiconductor exports added further pressure.
+**Technology and semiconductors:** Information technology was among the two weakest S&P 500 sectors alongside communication services, and the PHLX Semiconductor Index plunged 17.10% over the week. Investors questioned high valuations and the sustainability of debt-funded AI infrastructure spending, while financing concerns and trade-policy uncertainty for advanced semiconductors added pressure. Anthropic's record US$81.3 billion initial public offering failed to revive confidence: after surging 17% on its Thursday debut to close at US$97.17 from its US$83 offer price, shares fell 8.5% on Friday to US$88.91 amid profit-taking and broader AI sector selling. NVIDIA also slid roughly 23% over the week—including a 14.01% drop on Friday—despite beating quarterly estimates, as investors focused on sequential gross-margin compression. The equity sell-off drove demand for safer government bonds, pushing the US 10-year Treasury yield down 23 basis points to 4.92% (T. Rowe Price, 2026; U.S. Department of the Treasury, 2026).
 
-Anthropic’s high-profile US$81.3 billion initial public offering failed to restore confidence in the sector. Although its shares surged 17% on Thursday, closing at US$97.17 against an offer price of US$83, they fell 8.5% on Friday to US$88.91 amid profit-taking and broader selling across AI-related stocks.
-
-NVIDIA also declined approximately 23% over the week, including a 14.01% drop on Friday, despite reporting quarterly results above market expectations. Investors remained concerned about sequential gross-margin compression. The technology-led sell-off prompted a flight to safer government bonds, pushing the US 10-year Treasury yield down 23 basis points to 4.92% (T. Rowe Price, 2026; U.S. Department of the Treasury, 2026).
-
-**Consumer Staples:** Consumer staples recorded the smallest weekly decline among the S&P 500’s 11 sectors. Companies in this sector provide everyday necessities, resulting in relatively stable demand and more predictable earnings throughout economic cycles. These defensive characteristics supported the sector’s relative resilience as investors became more cautious during the technology sell-off. Although consumer staples declined over the full week, it was the only S&P 500 sector to finish higher on Friday (T. Rowe Price, 2026).
+**Consumer Staples:** Consumer staples recorded the smallest weekly decline among the S&P 500’s 11 sectors. Consumer staples businesses sell everyday necessities, giving them relatively stable demand and more predictable earnings through economic cycles. These defensive characteristics help explain the sector’s resilience as investors became more cautious during the technology sell-off. Although consumer staples declined over the full week, it was the only S&P 500 sector to finish higher on Friday (T. Rowe Price, 2026).
 
 #### Single Stock News:
 
-1. **NVIDIA (NASDAQ: NVDA):** Shares fell approximately 23% over the week, including a 14.01% decline on Friday, closing at US$125.53. The sell-off reflected investors’ broader retreat from AI hardware stocks despite the company’s strong quarterly performance. On 17 November, NVIDIA reported fiscal Q3 revenue of US$115.8 billion, up 103% year on year, while data-centre revenue increased 110% to US$107.6 billion on sustained demand for AI computing. Management guided for Q4 revenue of US$130 billion, plus or minus 3%. However, projected Q4 gross margins of 71.0%–72.0% were lower than Q3’s 74.8% (74.9% on a non-GAAP basis), indicating potential pressure on profitability per dollar of sales. The company also anticipated no data-centre compute revenue from China (NVIDIA Corporation, 2026).
+1. **NVIDIA (NASDAQ: NVDA):** Shares plunged roughly 23% over the week, including a 14.01% drop on Friday to US$125.53, as investors sold AI hardware leaders despite strong quarterly results. On 17 November, NVIDIA reported fiscal Q3 revenue of US$115.8 billion, up 103% year on year, with data centre revenue rising 110% to US$107.6 billion on sustained AI computing demand. While management guided Q4 revenue to US$130 billion (±3%), projected Q4 gross margins of 71.0%–72.0% stepped down from Q3's 74.8% (74.9% non-GAAP), signalling lower profitability per dollar of sales alongside expectations of zero Mainland China data-centre compute revenue (NVIDIA Corporation, 2026).
 
-2. **Walmart (NYSE: WMT):** Shares edged down 0.11% over the week to close at US$127.95 on Friday, although they gained 1.52% during that session, outperforming the broader market. On 19 November, Walmart reported Q3 revenue growth of 5.2% year on year to US$188.8 billion, or 4.5% in constant currency. Net sales increased 4.4% in constant currency, while adjusted EPS reached US$0.65. Global e-commerce sales rose 17%, with Walmart US e-commerce increasing 23%. Global membership fee revenue also grew 17% year on year. Supported by continued momentum in its digital and membership businesses, management raised its full-year adjusted EPS forecast to US$2.84–2.89 (Walmart Inc., 2026).
+2. **Walmart (NYSE: WMT):** Shares edged down 0.11% over the week to close at US$127.95 on Friday (+1.52% on the day), outperforming the broader market sell-off. On 19 November, Walmart reported Q3 revenue growth of 5.2% YoY (4.5% in constant currency; net sales up 4.4% in constant currency) to US$188.8 billion and adjusted EPS of US$0.65. Global e-commerce sales increased 17% (with Walmart U.S. e-commerce up 23%), while global membership fee revenue rose 17% YoY. Management raised its full-year adjusted EPS forecast to US$2.84–2.89, supported by momentum across its digital and membership businesses (Walmart Inc., 2026).
 
 #### Sources:
 
-- NVIDIA Corporation. (2026, November 17). _NVIDIA announces financial results for third quarter fiscal 2027_ (Press release). NVIDIA Investor Relations. [https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/)
-- T. Rowe Price. (2026, November 20). _Global markets weekly update_ (Market report). T. Rowe Price. [https://www.troweprice.com/en/us/insights/global-markets-weekly-update](https://www.troweprice.com/en/us/insights/global-markets-weekly-update)
-- U.S. Department of the Treasury. (2026, November 20). _Daily Treasury par yield curve rates_ (Data set). U.S. Department of the Treasury. [https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve)
-- Walmart Inc. (2026, November 19). _Walmart reports third quarter results_ (Earnings release). Walmart Investor Relations. [https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000168/earningsreleasefy27q3.htm](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000168/earningsreleasefy27q3.htm)
+- NVIDIA Corporation. (2026, November 17). NVIDIA announces financial results for third quarter fiscal 2027. [https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/)
+- T. Rowe Price. (2026, November 20). Global markets weekly update. [https://www.troweprice.com/en/us/insights/global-markets-weekly-update](https://www.troweprice.com/en/us/insights/global-markets-weekly-update)
+- U.S. Department of the Treasury. (2026, November 20). Daily Treasury par yield curve rates (Data set). [https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve](https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value_month=202611&type=daily_treasury_yield_curve)
+- Walmart Inc. (2026, November 19). Walmart reports third quarter results. [https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000168/earningsreleasefy27q3.htm](https://stock.walmart.com/sec-filings/all-sec-filings/content/0000104169-26-000168/earningsreleasefy27q3.htm)
 
 ### Europe
 
@@ -53,42 +49,38 @@ _Written by Shiksha SRIVASTAVA_
 
 #### Weekly Key Data:
 
-1. STOXX Europe 600: 625.65 (−5.80% weekly; −2.00%, or 12.76 points, on Friday; six-week closing low and steepest weekly decline since late March 2025)
-2. DAX: 24,802.78 (−7.28% weekly; −2.60% on Friday)
-3. CAC 40: 7,927.75 (−5.27% weekly; −1.89%, or 152.99 points, on Friday)
-4. Euro area HICP inflation, October final: +4.0% YoY (September: +3.8%)
-5. Euro area energy inflation: +21.0% (September: +19.0%)
-6. Euro area services inflation: +3.3% (September: +3.2%)
+1. STOXX Europe 600: 625.65 (−5.80% weekly; −2.00% or −12.76 pts Friday; six-week closing low and steepest weekly decline since late March 2025)
+2. DAX: 24,802.78 (−7.28% weekly; −2.60% Friday)
+3. CAC 40: 7,927.75 (−5.27% weekly; −1.89% or −152.99 pts Friday)
+4. Euro area HICP inflation, October final: +4.0% YoY (September: +3.8%) — energy: +21.0% (September: +19.0%); services: +3.3% (September: +3.2%)
 
 #### Sector News:
 
-**Technology and Semiconductors:** European technology stocks came under significant pressure, with the sector falling 5.4% on Friday, its steepest single-day decline since October 2025. Investors reduced their exposure to AI-related stocks amid concerns about the returns on substantial debt-funded AI investments and the possibility that slower AI spending could weigh on economic growth. Anthropic’s high-profile US listing also failed to restore confidence after its initial share-price gains reversed (Reuters, 2026c).
+**Technology and semiconductors:** The sector fell 5.4% on Friday, its steepest one-day drop since October 2025. Reuters attributed this to investors unwinding AI-linked positions amid doubts over returns on heavy, debt-funded AI spending and the risk that slower AI investment could weigh on growth, while Anthropic's high-profile US listing failed to restore confidence after reversing its debut gains (Reuters, 2026c). Ahead of that listing on Thursday, ASML had risen 2.2% and STMicroelectronics 2.0% before both trimmed their gains by the close (Reuters, 2026b).
 
-Before the listing on Thursday, ASML gained 2.2% and STMicroelectronics advanced 2.0%, although both stocks gave back some of their gains by the market close (Reuters, 2026b).
+**Basic resources:** On 18 November, London-listed miners fell sharply, with Antofagasta down 7.8%, Anglo American 7.2%, Glencore 6.1% and Rio Tinto 4.7%. Copper slid on a stronger dollar and concerns about demand from AI investment, and gold fell to its lowest level in more than a year. Miners' earnings track metal prices, so lower prices feed directly into lower share prices (Reuters, 2026a).
 
-**Basic Resources:** On 18 November, London-listed mining companies recorded substantial losses. Antofagasta fell 7.8%, Anglo American declined 7.2%, Glencore dropped 6.1% and Rio Tinto lost 4.7%. Copper prices weakened amid a stronger US dollar and concerns about demand associated with AI investment, while gold fell to its lowest level in more than a year. As mining companies’ earnings are closely linked to commodity prices, lower metal prices placed additional pressure on the sector (Reuters, 2026a).
-
-**Healthcare and Defensive Sectors:** Defensive sectors that had previously recorded double-digit quarterly gains as investors sought protection from AI-related market volatility experienced some profit-taking on Thursday. Healthcare declined 1.8%, while food and beverage stocks fell 2.1% (Reuters, 2026b). However, defensive stocks regained support on Friday as investors shifted away from riskier assets. Nestlé, Unilever and British American Tobacco advanced, while banks, defence companies and luxury stocks were among the largest laggards (Reuters, 2026c).
+**Healthcare and defensives:** Defensive sectors that had built double-digit quarterly gains as investors sought shelter from AI-trade volatility gave some back on Thursday, with healthcare down 1.8% and food and beverage down 2.1% (Reuters, 2026b). On Friday the rotation into defensives resumed, with Nestlé, Unilever and British American Tobacco rising while banks, defence and luxury shares were among the biggest laggards (Reuters, 2026c).
 
 #### Single Stock News:
 
-1. **Novartis (SIX: NOVN):** On 19 November, Novartis updated its long-term guidance for 2026–2031, targeting annual constant-currency sales growth of 5% and a core operating margin of at least 40% by 2029. The company also raised its peak-sales forecasts for several key treatments, including Kesimpta to US$6–8 billion and Scemblix and Leqvio to US$4–5 billion each (Novartis, 2026). Despite the upgraded product forecasts, shares declined 3.2%, as the revised overall sales-growth target was at the lower end of the range previously anticipated by investors (Reuters, 2026b).
+1. **Novartis (SIX: NOVN):** On 19 November it rolled guidance forward to 2026–2031, targeting 5% annual constant-currency sales growth and a core margin of 40% or more by 2029, and raised peak sales guidance for Kesimpta (USD 6 billion to 8 billion), Scemblix and Leqvio (each USD 4 billion to 5 billion) (Novartis, 2026). Shares fell 3.2% as the new sales target sits at the lower end of the range previously projected (Reuters, 2026b).
 
-2. **Soitec (EPA: SOI):** Soitec reported first-half revenue of €317 million, representing growth of 39% at constant currency and scope. Gross margin reached 33.3%, while EBITDA totalled €103 million. Its net loss narrowed to €45 million from €67 million in the corresponding period. Photonics-SOI revenue reached approximately US$125 million, and management expects FY2027 revenue to increase by around 40% year on year at constant currency and scope. Photonics-SOI revenue is now expected to exceed US$300 million (Soitec, 2026). Shares rose 12% after the company’s FY2027 outlook exceeded market expectations (Reuters, 2026b).
+2. **Soitec (EPA: SOI):** First-half revenue was €317 million, up 39% at constant currency and scope, with a gross margin of 33.3% and EBITDA of €103 million. The net loss narrowed to €45 million from €67 million. Photonics-SOI H1 revenue “reached approximately $125m”, and management expects FY27 revenue to be “up around 40% y/y at constant currency and scope”, with Photonics-SOI revenue “now expected above $300m” (Soitec, 2026). Shares rose 12% after the FY2027 forecast beat market expectations (Reuters, 2026b).
 
-3. **Vallourec (EPA: VK):** Vallourec reported third-quarter revenue of US$956 million, down 10% from US$1.068 billion a year earlier. Group EBITDA declined 26% to US$181 million from US$244 million, while the EBITDA margin fell to 18.9% from 22.9%. Net income attributable to the Group decreased to US$66 million from US$152 million. Management highlighted additional regional costs, which are expected to be largely reimbursed over the coming quarters, as well as a less favourable business mix and challenging conditions in the Mine & Forest market. EBITDA in that segment fell 27% to US$30 million amid lower iron ore prices and volumes (Vallourec, 2026). Shares declined 14.6% (Reuters, 2026c).
+3. **Vallourec (EPA: VK):** Third-quarter revenue was USD 956 million, down 10% from USD 1,068 million. Group EBITDA was USD 181 million, down 26% from USD 244 million, an 18.9% margin against 22.9% a year earlier, and net income Group share was USD 66 million against USD 152 million. The CEO pointed to additional regional costs expected to be largely reimbursed over the coming quarters, a less favorable mix and a challenging Mine & Forest market, where EBITDA fell 27% to USD 30 million on lower iron ore prices and volumes (Vallourec, 2026). Shares fell 14.6% (Reuters, 2026c).
 
 #### Sources:
 
-- STOXX. (2026, November 20). _DAX_ (Index data). STOXX. [https://stoxx.com/index/dax/](https://stoxx.com/index/dax/)
-- Euronext. (2026, November 20). _CAC 40 index data_ (Closing data, 20 November 2026, 17:50 CET). Euronext. [https://live.euronext.com/de/product/indices/FR0003500008-XPAR](https://live.euronext.com/de/product/indices/FR0003500008-XPAR)
-- Eurostat. (2026, November 18). _Annual inflation up to 4.0% in the euro area_ (News release). European Commission. [https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-18112026-ap](https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-18112026-ap)
-- Novartis. (2026, November 19). _Novartis projects +5% cc sales CAGR through 2031 and sustained mid-single-digit growth over the long term_ (Press release, Form 6-K). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/0001114448/000117184326007584/f6k_111926.htm](https://www.sec.gov/Archives/edgar/data/0001114448/000117184326007584/f6k_111926.htm)
-- Reuters. (2026a, November 18). _FTSE 100 slips as commodity-linked stocks weigh; UK inflation at one-year high_ (News article). Reuters. [https://www.reuters.com/world/uk/uk-inflation-one-year-high-weighs-ftse-100-2026-11-18/](https://www.reuters.com/world/uk/uk-inflation-one-year-high-weighs-ftse-100-2026-11-18/)
-- Reuters. (2026b, November 19). _European shares extend losses as Anthropic debut tests AI trade_ (News article). Reuters. [https://www.reuters.com/markets/europe/european-stocks-rebound-tech-climbs-ai-optimism-2026-11-19/](https://www.reuters.com/markets/europe/european-stocks-rebound-tech-climbs-ai-optimism-2026-11-19/)
-- Reuters. (2026c, November 20). _European shares post worst week in over a year as AI trade unravels_ (News article). Reuters. [https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/](https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/)
-- Soitec. (2026, November 18). _Soitec reports second quarter revenue and half-year results of fiscal year 2027_ (Press release). Soitec. [https://www.soitec.com/home/group/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027](https://www.soitec.com/home/group/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027)
-- Vallourec. (2026, November 20). _Vallourec's third quarter 2026 results_ (Press release). Vallourec. [https://www.vallourec.com/app/uploads/2026/11/Vallourec-Q3-2026-Results-Press-Release.pdf](https://www.vallourec.com/app/uploads/2026/11/Vallourec-Q3-2026-Results-Press-Release.pdf)
+- STOXX. (2026, November 20). DAX (Index data). [https://stoxx.com/index/dax/](https://stoxx.com/index/dax/)
+- Euronext. (2026, November 20). CAC 40 index data (Closing data, 20 November 2026, 17:50 CET). [https://live.euronext.com/de/product/indices/FR0003500008-XPAR](https://live.euronext.com/de/product/indices/FR0003500008-XPAR)
+- Eurostat. (2026, November 18). Annual inflation up to 4.0% in the euro area (News release). [https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-18112026-ap](https://ec.europa.eu/eurostat/web/products-euro-indicators/-/2-18112026-ap)
+- Novartis. (2026, November 19). Novartis projects +5% cc sales CAGR through 2031 and sustained mid-single-digit growth over the long term (Press release, Form 6-K). U.S. Securities and Exchange Commission. [https://www.sec.gov/Archives/edgar/data/0001114448/000117184326007584/f6k_111926.htm](https://www.sec.gov/Archives/edgar/data/0001114448/000117184326007584/f6k_111926.htm)
+- Reuters. (2026a, November 18). FTSE 100 slips as commodity-linked stocks weigh; UK inflation at one-year high. [https://www.reuters.com/world/uk/uk-inflation-one-year-high-weighs-ftse-100-2026-11-18/](https://www.reuters.com/world/uk/uk-inflation-one-year-high-weighs-ftse-100-2026-11-18/)
+- Reuters. (2026b, November 19). European shares extend losses as Anthropic debut tests AI trade. [https://www.reuters.com/markets/europe/european-stocks-rebound-tech-climbs-ai-optimism-2026-11-19/](https://www.reuters.com/markets/europe/european-stocks-rebound-tech-climbs-ai-optimism-2026-11-19/)
+- Reuters. (2026c, November 20). European shares post worst week in over a year as AI trade unravels. [https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/](https://www.reuters.com/markets/europe/european-shares-head-steepest-weekly-drop-since-march-2026-11-20/)
+- Soitec. (2026, November 18). Soitec reports second quarter revenue and half-year results of fiscal year 2027 (Press release). [https://www.soitec.com/home/group/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027](https://www.soitec.com/home/group/newsroom/press-releases/content/2026/11/18/soitec-reports-second-quarter-revenue-and-half-year-results-of-fiscal-year-2027)
+- Vallourec. (2026, November 20). Vallourec's third quarter 2026 results (Press release). [https://www.vallourec.com/app/uploads/2026/11/Vallourec-Q3-2026-Results-Press-Release.pdf](https://www.vallourec.com/app/uploads/2026/11/Vallourec-Q3-2026-Results-Press-Release.pdf)
 
 ### Hong Kong and Mainland China
 
@@ -96,41 +88,39 @@ _Written by KONG Ce_
 
 #### Weekly Key Data:
 
-1. Hang Seng Index: 22,410.80 (−5.19% weekly; −1.9% on Friday, reaching its lowest close in 19 months)
-2. Hang Seng Tech Index: 3,511.14 (−7.92% weekly; −3.8% on Friday)
-3. Shanghai Composite: 3,533.79 (−2.77% weekly; −1.22% on Friday)
-4. CSI 300: 3,954.57 (−1.54% weekly; −0.76% on Friday)
-5. Mainland China industrial value added, October: +4.8% YoY (September: +5.5%)
-6. Mainland China retail sales, October: +0.4% YoY (September: +1.1%)
-7. Mainland China fixed-asset investment, January–October: −8.1% YoY (January–September: −7.2%)
-8. China Loan Prime Rate, 20 November: 1-year rate at 3.0% and 5-year rate at 3.5%, unchanged for the 18th consecutive month
+1. Hang Seng Index: 22,410.80 (−5.19% weekly; −1.9% Friday, lowest close in 19 months)
+2. Hang Seng Tech Index: 3,511.14 (−7.92% weekly; −3.8% Friday)
+3. Shanghai Composite: 3,533.79 (−2.77% weekly; −1.22% Friday)
+4. CSI 300: 3,954.57 (−1.54% weekly; −0.76% Friday)
+5. Mainland China Industrial Value Added, October: +4.8% YoY (September: +5.5%)
+6. Mainland China Retail Sales, October: +0.4% YoY (September: +1.1%)
+7. Mainland China Fixed-Asset Investment, January–October: −8.1% YoY (January–September: −7.2%)
+8. Mainland China Loan Prime Rate, 20 November: 1-year 3.0%, 5-year 3.5% (unchanged for 18th consecutive month)
 
 #### Sector News:
 
-**Technology:** The Hang Seng Tech Index declined 7.92% over the week as regulatory and industry developments added to the pressure on Chinese technology stocks. New US restrictions on Chinese companies’ remote access to data centres powered by NVIDIA chips, TSMC’s suspension of certain previously permitted advanced orders for Chinese chip designers, and NVIDIA’s halt to shipments of licensed Hopper data-centre products to China all weighed on sentiment (South China Morning Post, 2026; Reuters, 2026a).
+**Technology:** The Hang Seng Tech Index lost 7.92% over the week as tighter export controls on advanced AI chips and related supplier decisions repriced the sector (South China Morning Post, 2026; Reuters, 2026a), alongside the global AI sell-off and concerns over valuations and capital spending. MiniMax fell 10.8% on Friday to a record low and more than 30% over the week, Z.AI lost 7.2% on Friday and 18.2% over the week, and the semiconductor sub-index fell 3.9% on Friday (RTHK, 2026). OCBC attributed the pressure to expensive valuations and concern about the scale of capital spending, which it said kept optimism from lifting the whole sector (RTHK, 2026).
 
-These developments coincided with the global AI-related sell-off and broader concerns about technology valuations and capital expenditure. MiniMax fell 10.8% on Friday and more than 30% over the week, while Z.AI declined 7.2% on Friday and 18.2% over the week. The semiconductor sub-index also dropped 3.9% on Friday. OCBC attributed the weakness partly to expensive valuations and concerns about the scale of capital spending, which limited the positive impact of continued optimism surrounding AI (RTHK, 2026).
+**Property:** Investment fell 21.6% year on year in January–October, with new starts down 24.4% and new-home sales area down 13.7% (National Bureau of Statistics, 2026). Weaker property sales can constrain developers' cash flow and investment capacity. The loan prime rate remained unchanged in November, providing no additional easing through that benchmark (People’s Bank of China, 2026).
 
-**Property:** China's property sector remained under pressure. Property investment fell 21.6% year on year during January–October, while new housing starts declined 24.4% and new-home sales area decreased 13.7% (National Bureau of Statistics of China, 2026). Weak property sales can constrain developers’ cash flow and limit their capacity to invest in new projects. Meanwhile, the Loan Prime Rate remained unchanged in November, providing no additional easing through this benchmark (People’s Bank of China, 2026).
-
-**Gold:** Spot gold declined approximately 3% on Friday to around US$3,514.08 per troy ounce late in the session, after touching an intraday low of US$3,502.49, its lowest level since September 2025. Bullion lost approximately 9.4% over the full week, marking its steepest weekly decline since the week ended 20 March 2026. A stronger US dollar, more hawkish interest-rate expectations and widespread liquidation linked to the AI-led equity sell-off contributed to the decline (Reuters, 2026b).
+**Gold:** Spot gold fell about 3% on Friday to around US$3,514.08 per troy ounce late in the session, after touching an intraday low of US$3,502.49, its lowest since September 2025. Over the full week, bullion shed about 9.4%, marking its worst weekly decline since the week ended 20 March 2026, as a firmer US dollar, hawkish interest-rate expectations and broad AI-led equity liquidation weighed on precious metals (Reuters, 2026b).
 
 #### Single Stock News:
 
-1. **Tencent (HKEX: 0700):** Tencent reported third-quarter revenue growth of 8% to RMB207.3 billion. However, operating profit declined 7% to RMB59.1 billion, while non-IFRS operating profit fell 6% to RMB68.1 billion (Tencent Holdings, 2026). Shares slipped 1.3% to HK$344 on Friday, extending a decline that had taken the stock to its lowest level since July 2024. Investor concerns centred on the impact of AI-related spending on earnings and cash flow (South China Morning Post, 2026).
+1. **Tencent (HKEX: 0700):** Third-quarter revenue rose 8% to RMB207.3bn, but operating profit fell 7% to RMB59.1bn and non-IFRS operating profit fell 6% to RMB68.1bn (Tencent Holdings, 2026). The shares slipped 1.3% to HK$344 on Friday, extending a decline that took them to their lowest level since July 2024, as AI spending ate into earnings and cash flow (South China Morning Post, 2026).
 
-2. **Alibaba (HKEX: 9988):** Shares gained 3.48% on Friday to close at HK$83.35, following the company's results announcement on 19 November. September-quarter adjusted EBITA increased 260% year on year, making Alibaba a relative outperformer amid the broader technology-sector decline (Alibaba Group Holding, 2026; South China Morning Post, 2026).
+2. **Alibaba (HKEX: 9988):** The shares closed up 3.48% at HK$83.35 on Friday, following its 19 November results release in which September-quarter adjusted EBITA rose 260% from a year earlier, bucking the wider technology sector's decline (Alibaba Group Holding, 2026; South China Morning Post, 2026).
 
 #### Sources:
 
-- Alibaba Group Holding. (2026, November 19). _Alibaba Group announces September quarter 2026 results_ (Filing with The Stock Exchange of Hong Kong). HKEXnews. [https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202611192026111900873/2026111900873.pdf](https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202611192026111900873/2026111900873.pdf)
-- National Bureau of Statistics of China. (2026, November 16). _2026年10月份国民经济运行情况_ (Economic statistics release). National Bureau of Statistics of China. [https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html](https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html)
-- People’s Bank of China. (2026, November 20). _Announcement on Loan Prime Rate (November 20, 2026)_ (Policy announcement). People’s Bank of China. [https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html](https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html)
-- Reuters. (2026a, November 18). _Nvidia stops shipping US-approved AI chips to China_ (News article). Reuters. [https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/](https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/)
-- Reuters. (2026b, November 20). _Gold set for worst week in eight months as firm dollar, Fed hike bets weigh_ (News article). Reuters. [https://www.reuters.com/world/india/gold-set-worst-week-eight-months-firm-dollar-fed-hike-bets-weigh-2026-11-20/](https://www.reuters.com/world/india/gold-set-worst-week-eight-months-firm-dollar-fed-hike-bets-weigh-2026-11-20/)
-- RTHK. (2026, November 20). _HK, mainland slip as tech stocks take brunt of fears_ (News article). Radio Television Hong Kong. [https://news.rthk.hk/rthk/en/component/k2/1878603-20261120.htm](https://news.rthk.hk/rthk/en/component/k2/1878603-20261120.htm)
-- South China Morning Post. (2026, November 20). _Hong Kong stocks fall near 19-month low as Anthropic’s debut fails to soothe AI jitters_ (News article). South China Morning Post. [https://www.scmp.com/business/china-business/article/3375145/hong-kong-stocks-head-19-month-low-anthropics-debut-fails-reinvigorate-ai-trade](https://www.scmp.com/business/china-business/article/3375145/hong-kong-stocks-head-19-month-low-anthropics-debut-fails-reinvigorate-ai-trade)
-- Tencent Holdings. (2026, November 18). _Announcement of the results for the three and nine months ended 30 September 2026_ (Filing with The Stock Exchange of Hong Kong). HKEXnews. [https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf)
+- Alibaba Group Holding. (2026, November 19). Alibaba Group announces September quarter 2026 results (Filing with The Stock Exchange of Hong Kong). HKEXnews. [https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202611192026111900873/2026111900873.pdf](https://data.alibabagroup.com/ir_filings/HKEX/09988/en/202611192026111900873/2026111900873.pdf)
+- National Bureau of Statistics of China. (2026, November 16). 2026年10月份国民经济运行情况. [https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html](https://www.stats.gov.cn/sj/zxfb/202611/t20261116_1965844.html)
+- People’s Bank of China. (2026, November 20). Announcement on Loan Prime Rate (November 20, 2026). [https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html](https://www.pbc.gov.cn/en/3688229/3688335/3730276/3883798/2026112015142928273/index.html)
+- Reuters. (2026a, November 18). Nvidia stops shipping US-approved AI chips to China. [https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/](https://www.reuters.com/world/china/nvidia-stops-shipping-us-approved-ai-chips-china-2026-11-18/)
+- Reuters. (2026b, November 20). Gold set for worst week in eight months as firm dollar, Fed hike bets weigh. [https://www.reuters.com/world/india/gold-set-worst-week-eight-months-firm-dollar-fed-hike-bets-weigh-2026-11-20/](https://www.reuters.com/world/india/gold-set-worst-week-eight-months-firm-dollar-fed-hike-bets-weigh-2026-11-20/)
+- RTHK. (2026, November 20). HK, mainland slip as tech stocks take brunt of fears. [https://news.rthk.hk/rthk/en/component/k2/1878603-20261120.htm](https://news.rthk.hk/rthk/en/component/k2/1878603-20261120.htm)
+- South China Morning Post. (2026, November 20). Hong Kong stocks fall near 19-month low as Anthropic’s debut fails to soothe AI jitters. [https://www.scmp.com/business/china-business/article/3375145/hong-kong-stocks-head-19-month-low-anthropics-debut-fails-reinvigorate-ai-trade](https://www.scmp.com/business/china-business/article/3375145/hong-kong-stocks-head-19-month-low-anthropics-debut-fails-reinvigorate-ai-trade)
+- Tencent Holdings. (2026, November 18). Announcement of the results for the three and nine months ended 30 September 2026 (Filing with The Stock Exchange of Hong Kong). HKEXnews. [https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1118/2026111800448.pdf)
 
 ### Japan
 
@@ -140,31 +130,31 @@ _Written by Sunny ZHAO Xiaoyu_
 
 1. Nikkei 225: 56,436.65 (−7.70% weekly)
 2. TOPIX: 3,674.22 (−6.78% weekly)
-3. 10-year Japanese government bond yield: 2.78% (−9 basis points weekly)
-4. Japan real GDP QoQ annualised, Q3 first preliminary estimate: −0.1%
-5. Japan core CPI, October: +2.2% YoY (excluding fresh food)
+3. 10-year Japanese government bond yield: 2.78% (−9 bps weekly)
+4. Japan real GDP QoQ annualized, Q3 (first preliminary): −0.1%
+5. Japan core CPI, October: +2.2% YoY (ex-fresh food)
 
 #### Sector News:
 
-**Technology and Semiconductors:** Japanese AI and semiconductor stocks weakened as selling pressure in overseas chip stocks spread to Tokyo. The Nikkei 225 declined 7.70% over the week, while TOPIX fell 6.78%. The broader decline in TOPIX suggests that the sell-off extended beyond a small number of technology-heavy index constituents. Tokio Marine Asset Management attributed the market weakness partly to declines in US semiconductor shares and continued uncertainty surrounding AI-related stocks (Tokio Marine Asset Management, 2026).
+**Technology and semiconductors:** Japanese AI and semiconductor shares weakened as selling in overseas chip stocks carried into Tokyo. The Nikkei 225 lost 7.70% during the week and TOPIX lost 6.78%; the wider TOPIX decline shows that the sell-off extended beyond a few index-heavy technology names. Tokio Marine Asset Management attributed the move partly to weakness in US semiconductor shares and uncertainty around AI-related stocks (Tokio Marine Asset Management, 2026).
 
-**Non-Life Insurance:** First-half net profit declined 17.3% to ¥363.7 billion at MS&AD and 40.7% to ¥213.8 billion at Sompo. In contrast, Tokio Marine reported a 7.9% increase in net profit to ¥478.4 billion. Jiji Press linked the declines at MS&AD and Sompo to prior-year valuation gains, losses on bond valuations and higher catastrophe-related claims. Tokio Marine benefited from fewer large fire-related claims. The contrasting results highlight how investment portfolio performance and claims experience affected insurers differently during the reporting period (Jiji Press, 2026).
+**Non-life insurance:** First-half net profit fell 17.3% to ¥363.7 billion at MS&AD and 40.7% to ¥213.8 billion at Sompo, while Tokio Marine reported a 7.9% rise to ¥478.4 billion. Jiji Press linked the declines to prior-year valuation gains, bond valuation losses and higher catastrophe claims; Tokio Marine benefited from fewer large fire claims. The differing results show how investment portfolios and claims experience affected insurers in the same reporting period (Jiji Press, 2026).
 
 #### Single Stock News:
 
-1. **Advantest Corporation (TYO: 6857):** Advantest closed at ¥24,255 on 20 November, representing a 10.32% decline for the day. The sharp fall coincided with the broader semiconductor sell-off. As a manufacturer of semiconductor testing equipment, including automated test equipment used for AI and high-performance computing chips, Advantest is particularly sensitive to changes in investor sentiment towards AI-chip demand (Advantest Corporation, 2025, 2026; Tokio Marine Asset Management, 2026).
+1. **Advantest Corporation (TYO: 6857):** The semiconductor test-equipment maker closed at ¥24,255 on 20 November, down 10.32% that day. Its sharp fall coincided with the broader semiconductor sell-off described above. Advantest derives most of its revenue from test systems, including automated test equipment for AI and high-performance computing chips, making the stock sensitive to shifts in AI-chip sentiment (Advantest Corporation, 2025, 2026; Tokio Marine Asset Management, 2026).
 
-2. **Tokio Marine Holdings (TYO: 8766):** Shares declined 3.28% over the week to close at ¥577.5 on Friday, despite rebounding 2.03% during the session following its earnings announcement. In results released on 19 November, first-half adjusted net income increased 9% year on year to ¥524.7 billion, while total business volume rose 13% to ¥4,896.8 billion. The company also raised its full-year adjusted net income forecast from ¥950 billion to ¥970 billion. These adjusted figures differ from the statutory net profit of ¥478.4 billion cited in the sector comparison above (Tokio Marine Holdings, 2026).
+2. **Tokio Marine Holdings (TYO: 8766):** Shares fell 3.28% over the week to close at ¥577.5 on Friday, despite rebounding 2.03% on the session following its earnings release. In results released on 19 November, adjusted net income for the first half rose 9% year-on-year to ¥524.7 billion and total business volume rose 13% to ¥4,896.8 billion. The company raised its full-year adjusted net income forecast from ¥950 billion to ¥970 billion. These are adjusted figures, distinct from the ¥478.4 billion statutory net profit reported in the sector comparison (Tokio Marine Holdings, 2026).
 
 #### Sources:
 
-- Advantest Corporation. (2025). _Integrated annual report 2025_ (Annual report). Advantest Corporation. [https://www.advantest.com/document/en/investors/ir-library/annual/E_01_IAR2025.pdf](https://www.advantest.com/document/en/investors/ir-library/annual/E_01_IAR2025.pdf)
-- Advantest Corporation. (2026). _Share prices for Advantest (6857)_ (Share-price data). Advantest Corporation. [https://www.advantest.com/en/investors/shares-and-corporate-bonds/price/](https://www.advantest.com/en/investors/shares-and-corporate-bonds/price/)
-- Cabinet Office, Government of Japan. (2026, November 16). _On the release of the quarterly estimates of GDP for July–September 2026 (first preliminary estimates)_ (Government statement). Cabinet Office, Government of Japan. [https://www5.cao.go.jp/keizai1/261116_statement.pdf](https://www5.cao.go.jp/keizai1/261116_statement.pdf)
-- Jiji Press. (2026, November 20). _1st-half profit falls at 2 of 3 major Japan nonlife insurers_ (News article). Jiji Press. [https://jen.jiji.com/business/industry/2026112000416/](https://jen.jiji.com/business/industry/2026112000416/)
-- Statistics Bureau of Japan. (2026, November 20). _Consumer price index: October 2026_ (Statistical release). Statistics Bureau of Japan. [https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html)
-- Tokio Marine Asset Management. (2026, November 20). _TMAM market weekly (16–20 November 2026)_ (Weekly market report). Tokio Marine Asset Management. [https://www.tokiomarineam.co.jp/market/market_report/2026/oaf2cp000000082d-att/F_20261120_TMAM_Weekly_Report.pdf](https://www.tokiomarineam.co.jp/market/market_report/2026/oaf2cp000000082d-att/F_20261120_TMAM_Weekly_Report.pdf)
-- Tokio Marine Holdings, Inc. (2026, November 19). _Overview of FY2026 results and full-year projections_ (Financial results presentation). Tokio Marine Holdings. [https://www.tokiomarinehd.com/en/ir/event/presentation/2026/f5hrqd000000gexe-att/Tokio_Marine_2026Q2_Results_Presentation_e.pdf](https://www.tokiomarinehd.com/en/ir/event/presentation/2026/f5hrqd000000gexe-att/Tokio_Marine_2026Q2_Results_Presentation_e.pdf)
+- Advantest Corporation. (2025). Integrated annual report 2025. [https://www.advantest.com/document/en/investors/ir-library/annual/E_01_IAR2025.pdf](https://www.advantest.com/document/en/investors/ir-library/annual/E_01_IAR2025.pdf)
+- Advantest Corporation. (2026). Share prices for Advantest (6857). [https://www.advantest.com/en/investors/shares-and-corporate-bonds/price/](https://www.advantest.com/en/investors/shares-and-corporate-bonds/price/)
+- Cabinet Office, Government of Japan. (2026, November 16). On the release of the quarterly estimates of GDP for July–September 2026 (first preliminary estimates). [https://www5.cao.go.jp/keizai1/261116_statement.pdf](https://www5.cao.go.jp/keizai1/261116_statement.pdf)
+- Jiji Press. (2026, November 20). 1st-half profit falls at 2 of 3 major Japan nonlife insurers. [https://jen.jiji.com/business/industry/2026112000416/](https://jen.jiji.com/business/industry/2026112000416/)
+- Statistics Bureau of Japan. (2026, November 20). Consumer price index: October 2026. [https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html](https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html)
+- Tokio Marine Asset Management. (2026, November 20). TMAM market weekly (16–20 November 2026). [https://www.tokiomarineam.co.jp/market/market_report/2026/oaf2cp000000082d-att/F_20261120_TMAM_Weekly_Report.pdf](https://www.tokiomarineam.co.jp/market/market_report/2026/oaf2cp000000082d-att/F_20261120_TMAM_Weekly_Report.pdf)
+- Tokio Marine Holdings, Inc. (2026, November 19). Overview of FY2026 results and full-year projections. [https://www.tokiomarinehd.com/en/ir/event/presentation/2026/f5hrqd000000gexe-att/Tokio_Marine_2026Q2_Results_Presentation_e.pdf](https://www.tokiomarinehd.com/en/ir/event/presentation/2026/f5hrqd000000gexe-att/Tokio_Marine_2026Q2_Results_Presentation_e.pdf)
 
 ### India
 
@@ -175,39 +165,33 @@ _Written by Oscar CHEUNG Cheuk Yin_
 1. NIFTY 50: 25,800.60 (+2.61% weekly; +1.12% on 20 November)
 2. SENSEX 30: 83,919.71 (+2.85% weekly; +1.08% on 20 November)
 3. NIFTY Bank: 64,635.20 (+5.90% weekly; record intraday high of 64,680.80)
-4. USD/INR: INR 92.675 (Indian rupee appreciated 0.67% on 20 November)
-5. India 10-Year Government Securities Yield: 7.19% (−23 basis points month to date in November)
-6. RBI Repo Rate: 5.50% (increased by 25 basis points on 7 October)
+4. USD/INR: INR 92.675 (rupee rose 0.67% on 20 November)
+5. India 10-Year G-Sec Yield: 7.19% (−23 bps month-to-date in November)
+6. RBI Repo Rate: 5.50% (+25 bps on 7 October)
 7. India CPI, October: +6.09% YoY (September: +5.54%)
-8. FIIs, 16–20 November: Net purchases of INR 32,647 crore (US$3.52 billion)
-9. DIIs, 16–20 November: Net sales of INR 12,698 crore (US$1.37 billion)
+8. FIIs, 16–20 November: net bought INR 32,647 crore (US$3.52 billion)
+9. DIIs, 16–20 November: net sold INR 12,698 crore (US$1.37 billion)
 
 #### Sector News:
 
-**Financials:** Financial stocks led the Indian equity market’s 2.61% weekly advance as foreign portfolio investors (FPIs) shifted capital away from global AI-related stocks and increased their exposure to Indian equities. Cumulative FPI inflows reached INR 1.15 trillion (US$12.41 billion) in November through 20 November, building on inflows of INR 1.01 trillion during the first half of the month. More than half of these investments were directed towards the financial sector (NSDL, 2026; Business Standard, 2026c).
+**Financials:** Financials drove a 2.61% weekly advance in Indian equities as foreign portfolio investors (FPIs) rotated out of global AI stocks. Cumulative FPI inflows reached INR 1.15 trillion (US$12.41 billion) in November through 20 November—building on INR 1.01 trillion in the first fortnight—with over half flowing into financials (NSDL, 2026; Business Standard, 2026c). Softer crude oil and the Reserve Bank of India's (RBI) special dollar window lifted the rupee by 0.67% on 20 November to INR 92.675 per US dollar and pulled 10-year bond yields down 23 bps month-to-date in November to 7.19% (Business Standard, 2026d), helping banks add INR 3.22 trillion (US$34.75 billion) in market capitalisation, accounting for 89.4% of the INR 3.60 trillion total market-capitalisation gain across all NSE-listed companies for the week (Business Standard, 2026c).
 
-Lower crude oil prices and the Reserve Bank of India’s special dollar window supported the rupee, which appreciated 0.67% on 20 November to INR 92.675 per US dollar. Meanwhile, India's 10-year government bond yield declined by 23 basis points month to date to 7.19% (Business Standard, 2026d). These developments supported banking stocks, which added INR 3.22 trillion (US$34.75 billion) in market capitalisation during the week. This represented 89.4% of the INR 3.60 trillion increase in the combined market capitalisation of NSE-listed companies (Business Standard, 2026c).
-
-**Healthcare, Metals and Other Sectors:** Healthcare outperformed the broader market, while metals, media and small-cap stocks lagged. The BSE Hospitals Index gained 3.0% on 20 November to close at 5,251.85, supported by 37% year-on-year Q2 FY2027 sales growth (Business Standard, 2026a).
-
-In contrast, the Nifty Metal Index declined 3.0% on 20 November, the Nifty Media Index fell 1.68%, and the Nifty Smallcap 100 recorded a weekly decline of 0.13%. A US Dollar Index at a 20-month high weighed on commodity-related stocks. Domestic institutional investors recorded net sales of INR 12,698 crore, while the India VIX rose 7.54% to 17.33, suggesting that the market rally was concentrated around foreign investor inflows. October CPI inflation of 6.09% also kept the RBI's monetary policy meeting scheduled for 2–4 December in focus (Business Standard, 2026c).
-
-USD equivalents use INR 92.675 per US$1.
+**Healthcare outperformed while metals, media, and smallcaps lagged:** The BSE Hospitals index closed 3.0% higher on 20 November at 5,251.85 on 37% YoY Q2 FY27 sales growth (Business Standard, 2026a), whereas Nifty Metal (−3.0% on 20 November), Nifty Media (−1.68% on 20 November), and Nifty Smallcap 100 (−0.13% weekly) fell as a 20-month-high US Dollar Index weighed on commodities. DII net selling (INR 12,698 crore) and a rising India VIX (+7.54% to 17.33) indicate the rally was concentrated in foreign liquidity flows, while October CPI (6.09%) keeps the 2–4 December RBI policy meeting live (Business Standard, 2026c). USD equivalents use INR 92.675 per US$1.
 
 #### Single Stock News:
 
-1. **HDFC Bank (BSE: 500180):** Shares reached an eight-month intraday high of INR 846.60, gaining 3.0% on the BSE on 20 November and rising 22.0% month to date. Its market capitalisation increased to INR 13.06 trillion (US$140.92 billion). The gains were supported by strong FPI inflows, stabilisation in Q2 margins and the appointment of Anup Bagchi as Managing Director and CEO. Deposit mobilisation and margin recovery remain important factors to monitor as the bank executes its growth strategy (Business Standard, 2026b).
+1. **HDFC Bank (BSE: 500180):** Shares reached an eight-month intraday high of INR 846.60 (+3.0% on BSE on 20 November; +22.0% month-to-date in November), lifting market capitalisation to INR 13.06 trillion (US$140.92 billion) on strong FPI inflows, Q2 margin stabilisation, and Anup Bagchi's appointment as MD & CEO; deposit mobilisation and margin recovery remain the key execution tests (Business Standard, 2026b).
 
-2. **Max Healthcare Institute (NSE: MAXHEALTH) and Market Laggards:** Max Healthcare gained 14.14% over the week, including a 5.0% rise on 20 November, after Macquarie upgraded the stock twice to Outperform from Underperform, citing the company's expanding bed capacity. The positive outlook outweighed concerns over a 15.6% year-on-year decline in Q2 net profit (Business Standard, 2026a). Conversely, Tata Motors Passenger Vehicles (NSE: TMPV) fell 7.32% over the week, Tata Steel (NSE: TATASTEEL) declined 4.65%, and Titan (NSE: TITAN) lost 4.64%, amid a stronger US dollar and lower gold prices (Business Standard, 2026c).
+2. **Max Healthcare Institute (NSE: MAXHEALTH) & Laggards:** Max Healthcare surged 14.14% weekly (+5.0% on 20 November) after Macquarie double-upgraded it to Outperform from Underperform on ramping bed capacity, looking past a 15.6% YoY Q2 net profit dip (Business Standard, 2026a). Conversely, Tata Motors Passenger Vehicles (NSE: TMPV; −7.32% weekly), Tata Steel (NSE: TATASTEEL; −4.65% weekly), and Titan (NSE: TITAN; −4.64% weekly) fell amid a firmer US dollar and lower gold prices (Business Standard, 2026c).
 
 #### Sources:
 
-- Business Standard. (2026a, November 20). _BSE Hospitals index soars 3%; Apollo, Max, Narayana Hrudayalaya surge 5%_ (Market news article). Business Standard. [https://www.business-standard.com/markets/news/bse-hospitals-index-soars-3-apollo-max-narayana-hrudayalaya-surge-5-126112000298_1.html](https://www.business-standard.com/markets/news/bse-hospitals-index-soars-3-apollo-max-narayana-hrudayalaya-surge-5-126112000298_1.html)
-- Business Standard. (2026b, November 20). _HDFC Bank regains INR 13 trillion market-cap; stock hits 8-month high_ (Market news article). Business Standard. [https://www.business-standard.com/markets/news/hdfc-bank-regains-13-trillion-market-cap-stock-hits-8-month-high-126112000503_1.html](https://www.business-standard.com/markets/news/hdfc-bank-regains-13-trillion-market-cap-stock-hits-8-month-high-126112000503_1.html)
-- Business Standard. (2026c, November 20). _Markets gain 2.6% on FPI inflows, rupee rally and cooling crude oil prices_ (Market news article). Business Standard. [https://www.business-standard.com/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html](https://www.business-standard.com/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html)
-- Business Standard. (2026d, November 20). _Rupee looks set for best monthly gains in 8 years; bond yields soften_ (Market news article). Business Standard. [https://www.business-standard.com/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html](https://www.business-standard.com/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html)
-- National Securities Depository Limited (NSDL). (2026, November 20). _Foreign portfolio investment (FPI) statistics_ (Investment data). NSDL. [https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx](https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx)
-- Reserve Bank of India. (2026, October 7). _Monetary Policy Statement, 2026–27: Resolution of the Monetary Policy Committee, October 5 to 7, 2026_ (Monetary policy statement). Reserve Bank of India. [https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742)
+- Business Standard. (2026, November 20a). BSE Hospitals index soars 3%; Apollo, Max, Narayana Hrudayalaya surge 5%. [https://www.business-standard.com/markets/news/bse-hospitals-index-soars-3-apollo-max-narayana-hrudayalaya-surge-5-126112000298_1.html](https://www.business-standard.com/markets/news/bse-hospitals-index-soars-3-apollo-max-narayana-hrudayalaya-surge-5-126112000298_1.html)
+- Business Standard. (2026, November 20b). HDFC Bank regains INR 13 trillion market-cap; stock hits 8-month high. [https://www.business-standard.com/markets/news/hdfc-bank-regains-13-trillion-market-cap-stock-hits-8-month-high-126112000503_1.html](https://www.business-standard.com/markets/news/hdfc-bank-regains-13-trillion-market-cap-stock-hits-8-month-high-126112000503_1.html)
+- Business Standard. (2026, November 20c). Markets gain 2.6% on FPI inflows, rupee rally and cooling crude oil prices. [https://www.business-standard.com/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html](https://www.business-standard.com/markets/news/markets-gain-2-6-on-fpi-inflows-rupee-rally-and-cooling-crude-oil-prices-126112000973_1.html)
+- Business Standard. (2026, November 20d). Rupee looks set for best monthly gains in 8 years; bond yields soften. [https://www.business-standard.com/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html](https://www.business-standard.com/markets/news/rupee-set-for-best-monthly-gain-in-8-years-on-strong-foreign-fund-inflows-126112001061_1.html)
+- National Securities Depository Limited (NSDL). (2026, November 20). Foreign portfolio investment (FPI) statistics. [https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx](https://www.fpi.nsdl.co.in/web/Reports/Latest.aspx)
+- Reserve Bank of India. (2026, October 7). Monetary Policy Statement, 2026–27: Resolution of the Monetary Policy Committee, October 5 to 7, 2026. [https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742](https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742)
 
 </x-accordion>
 
@@ -237,7 +221,7 @@ The Energy Select Sector SPDR ETF (XLE) gained 5.42% for the week to $64.96, eve
 
 #### Single Stock News:
 
-1. **NVIDIA (NVDA)**: NVIDIA fell 12.75% for the week to $162.85. The board accepted co-founder Jensen Huang’s resignation as president, CEO and director on November 11, effective immediately, and announced it November 12. CFO Colette Kress became interim CEO while retaining her finance role, and Harvey C. Jones became board chair. Prior to the announcement, the board had initiated an independent investigation.
+1. **NVIDIA (NVDA)**: NVIDIA fell 12.75% for the week to $162.85. On November 12, the board announced co-founder Jensen Huang’s resignation as president, CEO and director, effective immediately. CFO Colette Kress became interim CEO while retaining her finance role, and Harvey C. Jones became board chair.
 
 #### Sources:
 
@@ -267,7 +251,7 @@ _Written by Norah YU Jin Nuo_
 
 #### Sector News:
 
-Hong Kong and Mainland equities diverged from global peers over the week ended November 13, with the Hang Seng Index falling 3.45% to 23,637.60 and the Hang Seng China Enterprises Index declining 4.07% to 7,937.53 even as U.S., Japanese, and European benchmarks rebounded. Losses were concentrated in the second half of the week as the NVIDIA developments prompted broad selling across regional technology stocks, according to RTHK. Specifically, the developments weighed on Hong Kong and Mainland AI software and model developers amid concerns over tighter U.S. chip-access restrictions, while pressuring Mainland optical-module and data-center hardware suppliers closely tied to U.S. hyperscaler demand.
+Hong Kong and Mainland equities diverged from global peers over the week ended November 13, with the Hang Seng Index falling 3.45% to 23,637.60 and the Hang Seng China Enterprises Index declining 4.07% to 7,937.53 even as U.S., Japanese, and European benchmarks rebounded. Losses were concentrated in the second half of the week as the NVIDIA developments prompted broad selling across regional technology stocks, according to RTHK. Specifically, the developments weighed on Hong Kong and Mainland AI software and model developers amid concerns over access to advanced chips, while pressuring Mainland optical-module and data-center hardware suppliers closely tied to U.S. hyperscaler demand.
 
 On the Mainland, the Shanghai Composite fell 0.59% to 3,634, the Shenzhen Component dropped 2.05% to 10,968, and the tech-heavy ChiNext Index sank 3.32% to 2,426 on Friday. Market breadth remained narrow across A-shares: film and cinema stocks were a rare bright spot, among only six of the 90 Tonghuashun industry indices that closed higher on Friday.
 
@@ -463,16 +447,16 @@ _Written by Rebant PATODI_
 6. Hang Seng Index: 24,481.86 (+5.10% weekly)
 7. Hang Seng TECH: 4,078.23 (approximately +8.6% weekly)
 8. Hang Seng China Enterprises Index: 8,274.10 (+5.24% weekly)
-9. China CPI, September 2026: +0.9% YoY; PPI: +5.0% YoY
-10. China Q3 2026 GDP: +4.5% YoY (Q2: +4.3%)
-11. China official manufacturing PMI, October: 49.3 (September: 50.1)
+9. Mainland China CPI, September 2026: +0.9% YoY; PPI: +5.0% YoY
+10. Mainland China Q3 2026 GDP: +4.5% YoY (Q2: +4.3%)
+11. Mainland China official manufacturing PMI, October: 49.3 (September: 50.1)
 12. Hong Kong retail sales, September: +6.4% YoY to HK$33.4 billion
 13. One-month HIBOR: 2.59% (−0.09 percentage points weekly)
 14. Hong Kong unemployment: 3.9% (July–September); CPI: +1.9% YoY (September)
 
 #### Sector News:
 
-Hong Kong and mainland markets rose over the week despite Friday’s technology-led pullback. The Hang Seng advanced 5.10% and the STAR 50 rose 7.96%. On 4 November the People’s Bank of China lowered the rate on its share-buyback and shareholding-increase relending facility by 25 basis points to 1%. A State Council report supported a stabilisation role for Central Huijin, and a State Council executive meeting called for improving capital-market stabilisation mechanisms.
+Hong Kong and Mainland markets rose over the week despite Friday’s technology-led pullback. The Hang Seng advanced 5.10% and the STAR 50 rose 7.96%. On 4 November the People’s Bank of China lowered the rate on its share-buyback and shareholding-increase relending facility by 25 basis points to 1%. A State Council report supported a stabilisation role for Central Huijin, and a State Council executive meeting called for improving capital-market stabilisation mechanisms.
 
 AI hardware led the midweek rebound: the Hang Seng TECH index rose 5.55% on Thursday, with NetEase, Xiaomi, Alibaba and Tencent (0700.HK) among the gainers. On Friday, Hang Seng TECH dropped 1.83%, ChiNext 3.96% and STAR 50 2.60%, following an overnight sell-off in US AI hardware stocks.
 
