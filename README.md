@@ -115,9 +115,13 @@ Each member is one HTML block inside a `<div class="our-team">` group:
 
 - Photos of current members go in `content/img/team-members-pic/`, named
   `First-Last.jpg`.
+- On `team.md`, members are grouped by functional team (section headings).
 - When a member leaves, move the block from `team.md` to `past-members.md`
   and the photo to `content/img/past-members-pic/`, then update the `src`
-  path. Past members are grouped by the academic year in which they joined.
+  path. Past members are grouped by the academic year in which they joined,
+  so place the block under that heading and delete its "Joined" line. Add
+  the functional team to the position line, for example
+  `Junior Portfolio Manager, Research Team Member`.
 
 ### Page metadata
 
