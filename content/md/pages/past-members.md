@@ -68,7 +68,7 @@
         <h3 class="team-member-name">Lena Liv Emma DELAFONTENELLE</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Technology</h4>
-        <p class="team-member-description">Lena is a student in the dual degree programme between Sciences Po Paris and the University of Hong Kong, majoring in Finance at HKU. She joined the Centre for Investment Management (CIM) because of her interest in investment management. At CIM, Lena has the opportunity to work on investment projects, manage portfolios, and deepen her understanding of investment strategies. Her aim as a junior portfolio manager is to learn more about financial markets, improve her market sense, and become more knowledgeable about investment strategies. She is eager to contribute to CIM with her skills and knowledge.</p>
+        <p class="team-member-description">Lena is a student in the dual degree programme between Sciences Po Paris and the University of Hong Kong, majoring in Finance at HKU. She joined the Center for Investment Management (CIM) because of her interest in investment management. At CIM, Lena has the opportunity to work on investment projects, manage portfolios, and deepen her understanding of investment strategies. Her aim as a junior portfolio manager is to learn more about financial markets, improve her market sense, and become more knowledgeable about investment strategies. She is eager to contribute to CIM with her skills and knowledge.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -124,7 +124,7 @@
         <h3 class="team-member-name">April WANG Chang</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-        <p class="team-member-description">April Wang Chang is a student majoring in Business Analytics at the University of Hong Kong. With hands-on experience in equity research and stock pitch competitions, she has developed a strong passion for investment and trading. Currently serving in the research function group at the Centre for Investment Management, she actively seeks to exchange insights with fellow members, deepen her industry knowledge, and refine her analytical skills through collaborative learning.</p>
+        <p class="team-member-description">April Wang Chang is a student majoring in Business Analytics at the University of Hong Kong. With hands-on experience in equity research and stock pitch competitions, she has developed a strong passion for investment and trading. Currently serving in the research function group at the Center for Investment Management, she actively seeks to exchange insights with fellow members, deepen her industry knowledge, and refine her analytical skills through collaborative learning.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -282,7 +282,7 @@
         <h3 class="team-member-name">Vincent YANG Yinsheng</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Data Analysis Team Member</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
-        <p class="team-member-description">Vincent Yang is a Bachelor of Business Administration (International Business and Global Management) student at the University of Hong Kong. Passionate about finance and investment, Vincent has gained hands-on experience in investment banking, ESG research, and private equity. He has developed skills in financial modelling, equity research, and market analysis, and is eager to apply these skills to contribute to the Centre for Investment Management. Vincent is particularly interested in exploring the intersection of technology and finance, as well as sustainable investment strategies. He looks forward to collaborating with peers and mentors to deepen his understanding of global markets and investment management.</p>
+        <p class="team-member-description">Vincent Yang is a Bachelor of Business Administration (International Business and Global Management) student at the University of Hong Kong. Passionate about finance and investment, Vincent has gained hands-on experience in investment banking, ESG research, and private equity. He has developed skills in financial modelling, equity research, and market analysis, and is eager to apply these skills to contribute to the Center for Investment Management. Vincent is particularly interested in exploring the intersection of technology and finance, as well as sustainable investment strategies. He looks forward to collaborating with peers and mentors to deepen his understanding of global markets and investment management.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -370,7 +370,7 @@
         <h3 class="team-member-name">Rachel HU Xinyue</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Research Team Member</h2>
         <h4 class="team-member-group">Industry Group: Consumer Staples</h4>
-        <p class="team-member-description">Rachel Hu is a Quantitative Finance student with a strong interest in the stock market and investment strategies. As part of the research team at the Centre for Investment Management, she monitors market trends, tracks macroeconomic shifts, and analyzes investment opportunities. Though new to finance, she is eager to apply her skills and contribute meaningful insights. Committed to continuous learning, she aims to develop market intuition and make informed investment decisions in the future.</p>
+        <p class="team-member-description">Rachel Hu is a Quantitative Finance student with a strong interest in the stock market and investment strategies. As part of the research team at the Center for Investment Management, she monitors market trends, tracks macroeconomic shifts, and analyzes investment opportunities. Though new to finance, she is eager to apply her skills and contribute meaningful insights. Committed to continuous learning, she aims to develop market intuition and make informed investment decisions in the future.</p>
         <div class="team-member-pad"></div>
     </div>
      <div class="team-member">
@@ -519,7 +519,7 @@
         <h3 class="team-member-name">Justin HUANG Yiyang</h3>
         <h2 class="team-member-position">Junior Portfolio Manager, Web Development Team Member</h2>
         <h4 class="team-member-group">Industry Group: Telecommunications</h4>
-        <p class="team-member-description">Justin H. is an undergraduate in Quantitative Finance. He is passionate about closely following market trends, participating in different projects, and gaining exposure to various asset classes and finance practitioners. He has shouldered different responsibilities across front desks and middle offices at well-known Chinese investment banks. Being detail-oriented, flexible, and open, Justin wishes to be an active part of the Centre for Investment Management, where he hopes to accumulate a well-rounded set of technical skills, market sense, and experience in all kinds of industry practices.</p>
+        <p class="team-member-description">Justin H. is an undergraduate in Quantitative Finance. He is passionate about closely following market trends, participating in different projects, and gaining exposure to various asset classes and finance practitioners. He has shouldered different responsibilities across front desks and middle offices at well-known Chinese investment banks. Being detail-oriented, flexible, and open, Justin wishes to be an active part of the Center for Investment Management, where he hopes to accumulate a well-rounded set of technical skills, market sense, and experience in all kinds of industry practices.</p>
         <div class="team-member-pad"></div>
     </div>
     <div class="team-member">

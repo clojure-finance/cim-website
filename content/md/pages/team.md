@@ -329,7 +329,7 @@
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
           <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-          <p class="team-member-description">Prisha Singla is an Economics and Finance student at the University of Hong Kong with a keen interest in global financial markets and investment research. Her experience in data analytics and consulting has strengthened her analytical thinking and ability to approach complex problems from different perspectives. As part of the Research Team at the Centre for Investment Management, she hopes to build a deeper understanding of market dynamics while applying her skills to produce insightful research and make informed investment decisions.</p>
+          <p class="team-member-description">Prisha Singla is an Economics and Finance student at the University of Hong Kong with a keen interest in global financial markets and investment research. Her experience in data analytics and consulting has strengthened her analytical thinking and ability to approach complex problems from different perspectives. As part of the Research Team at the Center for Investment Management, she hopes to build a deeper understanding of market dynamics while applying her skills to produce insightful research and make informed investment decisions.</p>
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
@@ -374,7 +374,7 @@
           <h2 class="team-member-position">Junior Portfolio Manager</h2>
           <h4 class="team-member-group">Industry Group: Healthcare</h4>
           <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
-          <p class="team-member-description">Leo Yang is a Biomedical Engineering undergraduate at the University of Hong Kong with a strong interest in finance and investment management. His interdisciplinary background has fostered analytical and problem-solving skills, alongside a particular interest in healthcare investing and equity research. As a Junior Portfolio Manager at the Centre for Investment Management, he looks forward to deepening his understanding of financial markets, exploring investment opportunities in the healthcare sector, and collaborating with like-minded peers.</p>
+          <p class="team-member-description">Leo Yang is a Biomedical Engineering undergraduate at the University of Hong Kong with a strong interest in finance and investment management. His interdisciplinary background has fostered analytical and problem-solving skills, alongside a particular interest in healthcare investing and equity research. As a Junior Portfolio Manager at the Center for Investment Management, he looks forward to deepening his understanding of financial markets, exploring investment opportunities in the healthcare sector, and collaborating with like-minded peers.</p>
           <div class="team-member-pad"></div>
     </div>
     <div class="team-member">
