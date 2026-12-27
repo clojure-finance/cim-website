@@ -1,100 +1,246 @@
 # CIM Website
 
-## Info
+Source of [cim.hkubs.hku.hk](https://cim.hkubs.hku.hk/), the website of the
+Center for Investment Management (CIM) at HKU Business School. CIM is a
+student-run investment programme; its members publish weekly market news and
+longer Investment Insights here.
 
-This is the website for Center of Investment Management.
+The site is static. It is generated from Markdown files with
+[Cryogen](https://cryogenweb.org/), a static site generator written in
+Clojure.
 
-## To run/build
+## Quick start
+
+### Prerequisites
+
+- Java 11 or newer
+- [Leiningen](https://leiningen.org/) (to build the site)
+- [Clojure CLI](https://clojure.org/guides/install_clojure) (to run the
+  preview server)
+- Python 3 (the preview server calls it on startup)
+
+### Preview locally
 
 ```
-~$ clojure -X:serve
+clojure -X:serve
 ```
 
-Then access `localhost:3000/`
+Open `http://localhost:3000/`. The server watches `content/` and `themes/`
+and rebuilds the site when a file changes; reload the browser to see the
+result.
 
-To compile the website: use 
+### Build
+
 ```
 rm -rf public/ && lein clean && lein run
 ```
 
-## Importants
+The finished site is written to `public/`. This folder is not tracked by git.
 
-The compiled site is written to `public/`; upload the contents of that folder to the root of the web server. To disable caching on the server, add the `.htaccess` file to `public/` after building.
+## Repository layout
 
-## Useful materials
+| Path | Contents |
+|------|----------|
+| `content/config.edn` | Site configuration (title, URL, theme) |
+| `content/md/pages/` | One Markdown file per page |
+| `content/img/` | Images, including member photos |
+| `themes/nucleus_customized/` | The theme: HTML templates, CSS, JavaScript |
+| `src/cryogen/` | Build entry point (`core.clj`) and preview server (`server.clj`) |
+| `preprocessing-scripts/` | Optional Python helpers, see [Preprocessing scripts](#preprocessing-scripts) |
+| `public/` | Build output (generated, not tracked) |
 
-- [Cryogen's Website](https://cryogenweb.org/docs/home.html)
-- [Selmer Documentation](https://github.com/yogthos/Selmer)
-- [Clojure Cheatsheet](https://clojure.org/api/cheatsheet)
+## Editing content
 
-## Documentation of changes (needs update)
+### Workflow
 
-The following will be the documentation of changes made/features added based on the `nucleus` theme of cryogen.
+1. `git pull`
+2. Edit the page in `content/md/pages/`
+3. Preview with `clojure -X:serve` and check the page in the browser
+4. Commit with a short, descriptive message and push to `main`
 
-1. [Added easier color configuration](#added-easier-color-configuration)
-2. [Added theme selection](#added-theme-selection)
-3. [Added a way to 'unlink' pages](#added-a-way-to-unlink-pages)
-4. [Included LaTeX support](#included-latex-support)
-5. [Dates and Authors for pages](#dates-and-authors-for-pages)
-6. [Styling](#styling)
-7. [Note](#note)
+Pushing does not publish anything. The site goes live only after it has been
+built and uploaded, see [Deploying](#deploying).
 
-### Added easier color configuration
+### Pages
 
-Instead of changing the color manually in every `css` file, you can now just do all the configurations in `css/dark-theme.css` and `css/light-theme.css`. And here is the list of all parameters:
+| File | Page |
+|------|------|
+| `welcome.md` | Home |
+| `news.md` | Market News |
+| `insights.md` | Investments Insights |
+| `strategy.md` | Strategy |
+| `team.md` | Our Team |
+| `past-members.md` | Past Members |
+| `contact.md` | Contact Us |
+| `settings.md` | Settings (theme selection) |
 
-|Parameters               |Description                                     |
-|-------------------------|------------------------------------------------|
-|`--background`           |Background color (`<div id="right">`)           |
-|`--main-color`           |Primary color                                   |
-|`--text-color`           |Color of normal text                            |
-|`--hover-color`          |Color of text when mouse is hovered over        |
-|`--menu-background`      |Background color of the menu (`<div id="left">`)|
-|`--footer-text-color`    |Color of the footer text                        |
-|`--header-color`         |Color of the headers                            |
-|`--blockquote-color`     |Color of text in blockquotes                    |
-|`--blockquote-background`|Color of the blockquote background              |
-|`--table-even-row`       |Color of the even rows of the table             |
+### Market News and Investments Insights
 
-### Added theme selection
+Each issue is one collapsible block. Add the newest issue at the top of the
+page, directly below the `## Headlines` heading:
 
-Now there is a settings page where you can select between dark and light theme, or you can choose follow system. There can also be other custom themes, by simply including a `<theme-name>-theme.css` file under the `css/` folder. Then you can include a button `<a class="button" data-type="theme-button" data-theme="<theme-name>"></a>` so users can selected the newly added theme. 
-
-### Added a way to 'unlink' pages
-
-By default, all pages are unlinked, but if you specify `:link` to be `true` in the page metadata, you can unlink pages, while the linked pages are not affected. It is recommended to set `:page-index` to be negative and `:navbar?` to be `true`. Note linked pages will be displayed first, and unlinked pages will be displayed in the order of `:page-index`, in other words, a page with `:page-index ` set to `-2` will be displayed on top of a page with `:page-index` set to `-1` in the navigation bar.
-
-### Included table customisation
-
-Included `css/table.css` so customizing tables are possible. 
-
-### Included LaTeX support
-
-Using `katex` to render LaTeX, simply put the paragraph(s) in the element `<katex-container>`.
-
-**Note**: Due to how cryogen handles superscripts during compilation of markdown files, it will compile any `^` into the `<sup>` tags, resulting in the buggy rendering of latex (`$a^b$` becomes `<p>$a<sup>b</sup>$</p>`). A workaround is to escape any superscripts, if all the files onl contain latex, run the `latex.py` file first, which converts any `^` in `<katex-container>` into `\^`. If any markdown files needs to be ignored when running `latex.py`, include it in the `EXCLUDE` list. Smarter handling script will be added in the future. Hence, when editing `md` files in vscode, the normal functionality of `\^` will be replaced by `\hatxtd`, and `^` will function the same way as `\^`, see `.vscode/settings.json` for more info.
-
-### More metadata for pages
-
-- Specify the date and author of a page with `:date` and `:last-edited-by` in the metadata for the page. Dates should be in the format of `YYYY-MM-DD`. 
-- `:navbar-name` to specify the name that will be on the navbar, which can be different to the title
-- `:notitle` to disable titles
-
-### Styling
-
-Just look at the CSS files, theres too much to say. Recommended: learn css.
-
-### Note
-
-#### Edits in `src/cryogen/server.clj`
-
-1. As we are still figuring out and learning the clojure language, we used python files to preprocess [latex](#included-latex-support) in markdown files and generate the javascript dealing with theme-selection for now. These files can be seen in `preprocessin-scripts/`, and is ran in the `cryogen.server/preprocess` function (see `src/cryogen/server.clj`).
-2. To deal with the rendering of dates in pages, a filter is added in `src/cryogen/server.clj`, called `parseDate`, which parses a string with the format `YYYY-MM-DD` to a `java.util.Date` object, which then can be fed to the [`date` filter](https://github.com/yogthos/Selmer?tab=readme-ov-file#date).
-
-#### Beyond Capabilities of Markdown (Life Hack!)
-
-You can go beyond capabilities of markdown by including **raw** html in the markdown, like 
 ```html
-<iframe width="640" height="400" src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+<x-accordion summary="Week of 20/11/2026">
+
+_Published by First LAST_
+
+### United States
+
+_Written by First LAST_
+
+Text in normal Markdown.
+
+</x-accordion>
 ```
-in the markdown file to render the video
+
+Keep an empty line after the opening tag and before the closing tag, so that
+the Markdown in between is rendered. Use the latest existing issue as the
+template for headings, bylines and source lists.
+
+### Team and past members
+
+Each member is one HTML block inside a `<div class="our-team">` group:
+
+```html
+<div class="team-member">
+    <img class="team-member-pfp" src="../../img/team-members-pic/First-Last.jpg"/>
+    <h3 class="team-member-name">First LAST</h3>
+    <h2 class="team-member-position">Junior Portfolio Manager</h2>
+    <h4 class="team-member-group">Industry Group: Technology</h4>
+    <h4 class="team-member-joined">Joined Academic Year 2026-27</h4>
+    <p class="team-member-description">Short biography.</p>
+    <div class="team-member-pad"></div>
+</div>
+```
+
+- Photos of current members go in `content/img/team-members-pic/`, named
+  `First-Last.jpg`.
+- When a member leaves, move the block from `team.md` to `past-members.md`
+  and the photo to `content/img/past-members-pic/`, then update the `src`
+  path. Past members are grouped by the academic year in which they joined.
+
+### Page metadata
+
+Every page starts with a metadata map:
+
+```clojure
+{:title "Our Team"
+ :layout :page
+ :page-index 1
+ :navbar? true
+ :to-root "../.."}
+```
+
+| Key | Meaning |
+|-----|---------|
+| `:title` | Page title, shown at the top of the page |
+| `:layout` | Always `:page` |
+| `:to-root` | Relative path to the site root: `"../.."` for all pages, `"."` for the home page |
+| `:home?` | `true` on the home page only |
+| `:notitle` | `true` hides the title |
+| `:date` | Optional creation date (`YYYY-MM-DD`), shown below the title |
+| `:last-edited-by` | Optional name, shown below the title |
+
+### Adding a page
+
+1. Create `content/md/pages/<name>.md` with the metadata map above.
+2. Add a menu entry in `themes/nucleus_customized/html/base.html`. The menu
+   is written out twice there, once for the home page and once for all other
+   pages; add the entry to both lists.
+
+### Beyond Markdown
+
+Raw HTML can be used anywhere in a Markdown file, for example to embed a
+video:
+
+```html
+<iframe width="640" height="400" src="https://www.youtube.com/embed/VIDEO_ID"></iframe>
+```
+
+### Formulas
+
+Formulas are rendered with [KaTeX](https://katex.org/). Wrap the paragraphs
+that contain formulas in `<katex-container>`:
+
+```html
+<katex-container>
+
+The present value is $PV = \frac{C}{(1+r)\^t}$.
+
+</katex-container>
+```
+
+Write every `^` inside a formula as `\^`. Otherwise the Markdown compiler
+turns it into a `<sup>` tag and the formula breaks. The `latex` preprocessing
+script can do this escaping automatically.
+
+## Deploying
+
+The maintainer builds the site and uploads the contents of `public/` to the
+root of the web server. Changes pushed to `main` appear on the live site
+after the next upload.
+
+## Theme
+
+The theme in `themes/nucleus_customized/` is based on Cryogen's `nucleus`
+theme, with the following additions.
+
+### Colours and theme selection
+
+All colours are CSS variables defined in `css/light-theme.css` and
+`css/dark-theme.css`:
+
+| Variable | Used for |
+|----------|----------|
+| `--background` | Page background |
+| `--main-color` | Primary colour |
+| `--text-color` | Normal text |
+| `--hover-color` | Text under the mouse pointer |
+| `--menu-background` | Menu background |
+| `--footer-text-color` | Footer text |
+| `--header-color` | Headings |
+| `--blockquote-color` | Text in block quotes |
+| `--blockquote-background` | Background of block quotes |
+| `--secondary`, `--secondary-hover` | Secondary colour and its hover state (tables, team pages) |
+| `--strat-bg` | Accent colour, for example the photo frames on the team pages |
+
+The Settings page lets visitors choose the light theme, the dark theme, or
+the system setting. To add another theme:
+
+1. Add `css/<name>-theme.css` with the same variables.
+2. Add a button to `settings.md`:
+   `<a class="button" data-type="theme-button" data-theme="<name>">Name</a>`
+3. Regenerate `js/theme-selector.js` with the `theme_selector` preprocessing
+   script.
+
+### Other additions
+
+- `<x-accordion>`: collapsible block, defined in `js/accordion.js` and styled
+  in `css/accordion.css`
+- `css/table.css`: table styling
+- `css/team.css`: layout of the team and past-members pages
+- KaTeX support, see [Formulas](#formulas)
+
+## Preprocessing scripts
+
+`preprocessing-scripts/` holds two optional Python helpers. The preview
+server runs every script listed under `:preprocessing-py-scripts` in
+`content/config.edn` when it starts. The list is empty by default, so
+nothing runs.
+
+| Script | What it does |
+|--------|--------------|
+| `latex` | Escapes `^` inside `<katex-container>` blocks. It rewrites the Markdown files in place. |
+| `theme_selector` | Regenerates `js/theme-selector.js` from the `*-theme.css` files |
+
+To use one, install the dependency with `pip install edn_format` and add the
+script name to the list, for example
+`:preprocessing-py-scripts ["theme_selector"]`. The scripts run only with
+`clojure -X:serve`, not with `lein run`.
+
+## Useful links
+
+- [Cryogen documentation](https://cryogenweb.org/docs/home.html)
+- [Selmer](https://github.com/yogthos/Selmer), the template language used in
+  the theme
+- [Clojure cheatsheet](https://clojure.org/api/cheatsheet)
