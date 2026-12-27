@@ -1,6 +1,6 @@
-(defproject cryogen "0.1.0"
-            :description "Simple static site generator"
-            :url "https://github.com/lacarmen/cryogen"
+(defproject cim-website "0.1.0"
+            :description "Website of the Center for Investment Management (CIM) at HKU Business School"
+            :url "https://github.com/clojure-finance/cim-website"
             :license {:name "Eclipse Public License"
                       :url "http://www.eclipse.org/legal/epl-v10.html"}
             :dependencies [[org.clojure/clojure "1.11.1"]
