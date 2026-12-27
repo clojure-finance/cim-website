@@ -153,7 +153,9 @@
     {% block content %}
     {% endblock %}
 <hr/>
-<div id="footercont" class="clearfix">Copyright &copy; {{today|date:yyyy}} {{author}}
+<div id="footercont" class="clearfix">
+    <p class="footer-disclaimer">Content on this website is prepared by students for educational purposes only and is not investment advice. All portfolios are paper trades. Views are those of the authors and not of HKU Business School or The University of Hong Kong. <a href="{% if home %}./{% else %}../../{% endif %}pages-output/disclaimer/index.html">Full disclaimer</a></p>
+    Copyright &copy; {{today|date:yyyy}} {{author}}
     <p>Powered by <a href="http://cryogenweb.org">Cryogen</a></p>
 
 </div>

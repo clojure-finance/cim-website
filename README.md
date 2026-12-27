@@ -73,6 +73,7 @@ built and uploaded, see [Deploying](#deploying).
 | `past-members.md` | Past Members |
 | `contact.md` | Contact Us |
 | `settings.md` | Settings (theme selection) |
+| `disclaimer.md` | Disclaimer (linked from the footer of every page) |
 
 ### Market News and Investments Insights
 

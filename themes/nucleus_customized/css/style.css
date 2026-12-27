@@ -218,6 +218,13 @@ img.imgfull {
     letter-spacing: 1.4px;
 }
 
+#footercont p.footer-disclaimer {
+    margin: 0 0 10px 0;
+    text-transform: none;
+    letter-spacing: normal;
+    line-height: 1.4;
+}
+
 /* ==================================================
    Responsive Media Queries - Tablets
 ================================================== */
