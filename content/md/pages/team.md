@@ -290,7 +290,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Arman-Abilkassym.jpg"/>
         <h3 class="team-member-name">Arman ABILKASSYM</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Head of Research 2026-27</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Research 2026-27 (Semester 1), Head of Research 2026-27 (Semester 2)</h2>
         <h4 class="team-member-group">Industry Group: Industrials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Arman Abilkassym, a first-year Economics and Finance student, is actively pursuing his passion for investments as a Senior Portfolio Manager at CIM. He is keenly focused on bridging the gap between theoretical finance and practical application. By analyzing market trends, evaluating potential assets, and assisting in the management of investment portfolios, Arman is rapidly acquiring the skills and insights necessary for a successful career in financial markets.</p>
@@ -299,7 +299,7 @@
     <div class="team-member">
         <img class="team-member-pfp" src="../../img/team-members-pic/Emilie-Pou.jpg"/>
         <h3 class="team-member-name">Emilie POU Ho Yuet</h3>
-        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Research 2026-27</h2>
+        <h2 class="team-member-position">Senior Portfolio Manager, Deputy Head of Research 2026-27 (Semester 2)</h2>
         <h4 class="team-member-group">Industry Group: Financials</h4>
         <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
         <p class="team-member-description">Emilie is a motivated student taking the BBA(Law)&LLB double-degree program. She is interested in investment management and passionate to learn about the financial market. As a member of the research team, she is also constantly following news and trends in finance, as well as learning to be a better investor and portfolio manager.</p>
@@ -308,7 +308,7 @@
     <div class="team-member">
           <img class="team-member-pfp" src="../../img/team-members-pic/Jacky-Lui.jpg"/>
           <h3 class="team-member-name">Jackie LUI Ching Ho</h3>
-          <h2 class="team-member-position">Senior Portfolio Manager</h2>
+          <h2 class="team-member-position">Senior Portfolio Manager, Head of Research 2026-27 (Semester 1)</h2>
           <h4 class="team-member-group">Industry Group: Consumer Discretionary</h4>
           <h4 class="team-member-joined">Joined Academic Year 2025-26</h4>
           <p class="team-member-description">Jackie is an Accounting and Finance student who is passionate about investing and portfolio management. As Senior Portfolio Manager at CIM, he manages a consumer discretionary equity portfolio through in-depth fundamental and macro analysis. As Head of Research in the first semester of 2026-27, he led the research team, reviewing weekly market news and investment insights and providing feedback to junior researchers to strengthen their quality. Combining hands-on portfolio management with research leadership, Jackie is well prepared for a career in the finance industry.</p>
